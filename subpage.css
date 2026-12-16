@@ -1094,3 +1094,58 @@ body.research-topics-page .topic-directory-card h2::after { display: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Topic directory and full bibliography share a single research page. */
+.publications-page #layout-content { padding-top: clamp(36px, 4vw, 64px); }
+.publications-page #layout-content #toptitle { margin-bottom: 30px; padding-bottom: 22px; }
+.publications-page #layout-content #toptitle h1 { font-size: clamp(2.15rem, 5.2vw, 3.8rem) !important; text-wrap: balance; }
+.publications-page #layout-content [id] { scroll-margin-top: 98px; }
+.research-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px clamp(18px, 3vw, 38px);
+  margin-top: 24px;
+  font-size: .86rem;
+  font-weight: 600;
+}
+.research-links .scholar-link { margin-left: auto; }
+.research-links a:not(.scholar-link):is(:hover, :focus-visible) { text-decoration: underline; border: 0; }
+#layout-content #research-topics-heading { margin: 0 0 18px; border: 0; padding: 0; font-size: 1.48rem !important; }
+#layout-content #research-topics-heading::after { display: none; }
+.research-topics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.research-topics a {
+  display: block;
+  padding: 19px 21px;
+  border-radius: 9px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  text-decoration: none;
+}
+.research-topics a:is(:hover, :focus-visible) { border-color: var(--teal); background: var(--aqua); }
+.research-topics .topic-name {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--ink);
+  font: 500 1.06rem/1.23 var(--serif);
+  text-wrap: balance;
+}
+.topic-name span { color: var(--teal); }
+.research-topics .topic-detail { display: block; margin-top: 9px; color: #4a6068; font: 400 .8rem/1.45 var(--sans); }
+.publications-page #layout-content .research-overview + .publication-section > h2 { margin-top: 36px; }
+@media (max-width: 930px) {
+  .research-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .research-links { gap: 12px 18px; }
+  .research-links .scholar-link { margin-left: 0; }
+  .research-topics { grid-template-columns: 1fr; gap: 8px; }
+  .research-topics a { padding: 13px 15px; }
+  .publications-page #layout-content .publication-section > h2 { font-size: 1.18rem !important; gap: 8px; padding: 14px 12px; }
+}
