@@ -1149,3 +1149,31 @@ body.research-topics-page .topic-directory-card h2::after { display: none; }
   .research-topics a { padding: 13px 15px; }
   .publications-page #layout-content .publication-section > h2 { font-size: 1.18rem !important; gap: 8px; padding: 14px 12px; }
 }
+
+/* Keep the expanded topic names readable on small screens. */
+.research-topic-page #layout-content { padding-top: clamp(26px, 4vw, 56px); }
+.research-topic-page #layout-content #toptitle {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border: 0;
+}
+.research-topic-page #layout-content div#toptitle h1 {
+  margin: 0;
+  font-size: clamp(1.82rem, 5vw, 3.6rem) !important;
+  line-height: 1.1 !important;
+  text-wrap: balance;
+}
+.research-topic-page .topics-back {
+  display: inline-block;
+  margin-bottom: 18px;
+  font: 600 .85rem/1.5 var(--sans);
+  text-decoration: none;
+}
+.research-topic-page .topics-back:is(:hover, :focus-visible) { text-decoration: underline; }
+@media (max-width: 680px) {
+  .research-topic-page #layout-content .infoblock > .blockcontent { padding: 18px; }
+  .research-topic-page #layout-content .infoblock .topic-summary-paragraph { font-size: 1rem !important; line-height: 1.55 !important; }
+  .research-topic-page #layout-content div#toptitle h1 {
+    font-size: clamp(1.82rem, 10.1vw, 2.85rem) !important;
+  }
+}

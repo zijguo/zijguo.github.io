@@ -161,6 +161,7 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
 .section-intro.dark { color: var(--ink); }
 .research-statement { max-width: 880px; margin: -22px 0 42px; color: #d8e4df; font: 400 .98rem/1.68 var(--sans); }
 .research-statement p { margin: 0; }
+#research-heading { scroll-margin-top: 110px; }
 .research-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .research-card { position: relative; display: flex; min-height: 215px; flex-direction: column; justify-content: center; padding: 32px; overflow: hidden; border: 1px solid rgba(255,255,255,.22); border-radius: 10px; background: linear-gradient(145deg, rgba(255,255,255,.07), rgba(255,255,255,.018)); box-shadow: inset 0 1px 0 rgba(255,255,255,.08); text-decoration: none; transition: background .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease; }
 .research-card::after { content: "↗"; position: absolute; top: 22px; right: 24px; color: #ffe0a3; font: 500 1rem/1 var(--sans); opacity: 0; transform: translate(-5px, 5px); transition: opacity .2s ease, transform .2s ease; }
@@ -168,7 +169,7 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
 .research-card:hover::after, .research-card:focus-visible::after { opacity: 1; transform: translate(0, 0); }
 .research-card-application { border-color: rgba(255,255,255,.28); background: linear-gradient(145deg, rgba(255,255,255,.105), rgba(255,255,255,.025)); box-shadow: inset 3px 0 0 rgba(231,190,109,.78), inset 0 1px 0 rgba(255,255,255,.1); }
 .research-card-application:hover, .research-card-application:focus-visible { border-color: rgba(255,255,255,.42); background: linear-gradient(145deg, rgba(255,255,255,.14), rgba(255,255,255,.05)); }
-.research-card h3 { margin: 0 0 10px; font: 500 1.42rem/1.25 var(--serif); }
+.research-card h3 { text-wrap: balance; margin: 0 0 10px; font: 500 1.42rem/1.25 var(--serif); }
 .research-card p { max-width: 370px; margin: 0; color: #d8e4df; font-size: .9rem; }
 .text-link { display: inline-block; margin-top: 34px; color: var(--green); font-size: .8rem; font-weight: 600; text-decoration: none; text-transform: uppercase; letter-spacing: .07em; }
 .text-link span { display: inline-block; margin-left: 8px; transition: transform .18s ease; }

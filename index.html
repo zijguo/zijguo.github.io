@@ -42,7 +42,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="homepage.css?v=20261216">
+  <link rel="stylesheet" href="homepage.css?v=20261217">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -134,18 +134,22 @@
           <h2 id="research-heading">Research</h2>
         </div>
         <div>
-          <p class="section-intro">My research develops statistical foundations for reliable and generalizable inference in modern data settings where classical assumptions often fail.</p>
+          <p class="section-intro">I draw on statistics and causal inference to build AI systems that learn from limited data and generalize to new populations.</p>
           <div class="research-statement">
-            <p>I study how to make statistical conclusions stable and trustworthy under hidden confounding, invalid instruments, multi-source heterogeneity, distribution shift, and nonregularity. Across these areas, I use tools from optimization and machine learning to define robust statistical targets, design computable procedures, and develop valid uncertainty quantification when standard Wald-style approximations become unreliable. I am also interested in applications to genetics, proteomics, and multi-center health data.</p>
+            <p>I study how tabular foundation models learn from synthetic data and how to quantify uncertainty in their estimates. I use distributionally robust optimization to combine evidence across studies when populations differ. My work also addresses hidden confounding, invalid instruments, and statistical inference when standard approximations fail, with applications in genetics, proteomics, and health.</p>
           </div>
           <div class="research-grid">
-            <a class="research-card" href="research/research_by_topic/res_causal.html">
-              <h3>Reliable causal inference</h3>
-              <p>Identification and causal-effect inference under invalid instruments, endogeneity, and hidden confounding.</p>
+            <a class="research-card" href="research/research_by_topic/res_tabular.html">
+              <h3>Tabular foundation models</h3>
+              <p>How models learn from synthetic tables and how to quantify uncertainty when labeled data are scarce.</p>
             </a>
             <a class="research-card" href="research/research_by_topic/res_multisource.html">
               <h3>Multi-source learning</h3>
-              <p>Transfer, federation, and stable learning across heterogeneous populations and environments.</p>
+              <p>Combining evidence across studies and adapting to new populations with distributionally robust optimization (DRO).</p>
+            </a>
+            <a class="research-card" href="research/research_by_topic/res_causal.html">
+              <h3>Reliable causal inference</h3>
+              <p>Identification and causal-effect inference under invalid instruments, endogeneity, and hidden confounding.</p>
             </a>
             <a class="research-card" href="research/research_by_topic/res_nonstandard.html">
               <h3>Nonstandard inference</h3>
@@ -158,10 +162,6 @@
             <a class="research-card research-card-application" href="research/research_by_topic/res_ai4science.html">
               <h3>Genetics and health data</h3>
               <p>Methods driven by genomics, proteomics, biomarkers, and multi-center clinical data.</p>
-            </a>
-            <a class="research-card" href="research/research_by_topic/res_optimization.html">
-              <h3>Distributionally Robust Learning and Optimization</h3>
-              <p>Statistical formulations and algorithms for distributional robustness and structured nonconvex problems.</p>
             </a>
           </div>
         </div>
@@ -424,7 +424,7 @@
           <h2 id="opportunities-heading">Opportunities</h2>
         </div>
         <div>
-          <p class="section-intro dark">I welcome students and research interns interested in causal inference, multi-source learning, distributionally robust learning and optimization, and uncertainty quantification.</p>
+          <p class="section-intro dark">I welcome students and research interns interested in tabular foundation models, multi-source learning, causal inference, or uncertainty quantification.</p>
           <div class="opportunity-grid">
             <div><h3>PhD applicants</h3><p>Send your CV and transcripts by email after reviewing <a href="lab/">CASI Lab’s research areas</a>.</p></div>
             <div><h3>Research interns</h3><p>Strong preparation in probability, statistics, and scientific computing is especially welcome.</p></div>
