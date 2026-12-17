@@ -24,7 +24,7 @@
 <link rel="icon" href="../photos/bio.jpg" type="image/jpeg">
     <link href="../homepage.css?v=20261216" rel="stylesheet" type="text/css">
 
-    <link href="../subpage.css?v=20261217" rel="stylesheet" type="text/css">
+    <link href="../subpage.css?v=20261217-rows" rel="stylesheet" type="text/css">
 </head>
 <body class="publications-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -72,32 +72,44 @@
                 </div>
                 <section aria-labelledby="research-topics-heading" class="research-overview">
                     <h2 id="research-topics-heading">Research by topic</h2>
-                    <div class="research-topics">
-                    <a href="research_by_topic/res_tabular.html">
-                        <span class="topic-name">Tabular foundation models <span aria-hidden="true">→</span></span>
-                        <span class="topic-detail">How models learn from synthetic tables and how to quantify uncertainty when labeled data are scarce.</span>
-                    </a>
-                    <a href="research_by_topic/res_multisource.html">
-                        <span class="topic-name">Multi-source learning <span aria-hidden="true">→</span></span>
-                        <span class="topic-detail">Combining evidence across studies and adapting to new populations with distributionally robust optimization (DRO).</span>
-                    </a>
-                    <a href="research_by_topic/res_causal.html">
-                        <span class="topic-name">Reliable causal inference <span aria-hidden="true">→</span></span>
-                        <span class="topic-detail">Identification and causal-effect inference under invalid instruments, endogeneity, and hidden confounding.</span>
-                    </a>
-                    <a href="research_by_topic/res_nonstandard.html">
-                        <span class="topic-name">Nonstandard inference <span aria-hidden="true">→</span></span>
-                        <span class="topic-detail">Valid confidence statements after selection, slow nuisance estimation, and other nonregular behavior.</span>
-                    </a>
-                    <a href="research_by_topic/res_highdim.html">
-                        <span class="topic-name">High-dimensional uncertainty quantification <span aria-hidden="true">→</span></span>
-                        <span class="topic-detail">Confidence intervals and testing when parameters rival or exceed observations.</span>
-                    </a>
-                    <a href="research_by_topic/res_ai4science.html">
-                        <span class="topic-name">Genetics and health data <span aria-hidden="true">→</span></span>
-                        <span class="topic-detail">Methods driven by genomics, proteomics, biomarkers, and multi-center clinical data.</span>
-                    </a>
-                    </div>
+                    <nav class="research-topics" aria-labelledby="research-topics-heading">
+                        <a href="research_by_topic/res_tabular.html">
+                            <span class="topic-index" aria-hidden="true"></span>
+                            <span class="topic-name">Tabular foundation models</span>
+                            <span class="topic-detail">Pretraining on synthetic data and quantifying uncertainty.</span>
+                            <svg class="topic-arrow" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M2 12h19m-6-6 6 6-6 6"/></svg>
+                        </a>
+                        <a href="research_by_topic/res_multisource.html">
+                            <span class="topic-index" aria-hidden="true"></span>
+                            <span class="topic-name">Multi-source learning</span>
+                            <span class="topic-detail">Combining studies with distributionally robust optimization (DRO).</span>
+                            <svg class="topic-arrow" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M2 12h19m-6-6 6 6-6 6"/></svg>
+                        </a>
+                        <a href="research_by_topic/res_causal.html">
+                            <span class="topic-index" aria-hidden="true"></span>
+                            <span class="topic-name">Reliable causal inference</span>
+                            <span class="topic-detail">Causal effects with invalid instruments or hidden confounding.</span>
+                            <svg class="topic-arrow" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M2 12h19m-6-6 6 6-6 6"/></svg>
+                        </a>
+                        <a href="research_by_topic/res_nonstandard.html">
+                            <span class="topic-index" aria-hidden="true"></span>
+                            <span class="topic-name">Nonstandard inference</span>
+                            <span class="topic-detail">Confidence intervals after selection and for nonsmooth targets.</span>
+                            <svg class="topic-arrow" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M2 12h19m-6-6 6 6-6 6"/></svg>
+                        </a>
+                        <a href="research_by_topic/res_highdim.html">
+                            <span class="topic-index" aria-hidden="true"></span>
+                            <span class="topic-name">High-dimensional uncertainty quantification</span>
+                            <span class="topic-detail">Inference when variables outnumber observations.</span>
+                            <svg class="topic-arrow" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M2 12h19m-6-6 6 6-6 6"/></svg>
+                        </a>
+                        <a href="research_by_topic/res_ai4science.html">
+                            <span class="topic-index" aria-hidden="true"></span>
+                            <span class="topic-name">Genetics and health data</span>
+                            <span class="topic-detail">Finding reproducible biomarkers across biobanks and hospitals.</span>
+                            <svg class="topic-arrow" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M2 12h19m-6-6 6 6-6 6"/></svg>
+                        </a>
+                    </nav>
                 </section>
                 <section class="publication-section technical-reports" aria-labelledby="technical-reports-heading">
                 <h2 id="technical-reports-heading">Technical reports <span class="section-count" aria-label="19 technical reports">19 reports</span></h2>
