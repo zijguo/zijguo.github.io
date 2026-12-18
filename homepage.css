@@ -127,7 +127,8 @@ img { display: block; max-width: 100%; }
   font: 400 clamp(1.02rem, 1.67vw, 1.17rem)/1.42 var(--sans);
   text-wrap: pretty;
 }
-.lab-introduction strong { color: #fff; font-weight: 650; white-space: nowrap; }
+.lab-introduction strong { color: #fff; font-weight: 650; }
+.lab-introduction strong:last-of-type { white-space: nowrap; }
 .lab-introduction em { color: #ffda92; font-family: var(--serif); }
 .research-intro { background: var(--sage); border-bottom: 1px solid var(--line); }
 .research-intro .shell {
@@ -154,12 +155,12 @@ img { display: block; max-width: 100%; }
 .lab-illustration img { width: 96%; height: auto; justify-self: center; }
 .lab-illustration figcaption {
   display: grid;
-  grid-template-columns: 52% 48%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
   margin-bottom: 3px;
   color: #b0f3e5;
   text-align: center;
-  font: 500 clamp(14px, 1.4vw, 18.3px)/1.2 var(--serif);
+  font: 500 clamp(14px, 1.52vw, 20px)/1.2 var(--serif);
   letter-spacing: -.02em;
   text-wrap: balance;
 }
@@ -186,7 +187,7 @@ img { display: block; max-width: 100%; }
   padding: 0;
   margin: 5px 0 0;
   display: grid;
-  grid-template-columns: .92fr 1fr 1.16fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
   gap: 6px;
 }
@@ -199,7 +200,7 @@ img { display: block; max-width: 100%; }
   text-wrap: balance;
   color: #f8fffc;
 }
-.lab-domains svg { color: #b1f1e9; width: clamp(29px, 2.65vw, 37px); height: auto; }
+.lab-domains svg { color: #b1f1e9; width: clamp(31px, 2.95vw, 40px); height: auto; }
 .lab-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 30px; margin-top: 24px; }
 .lab-actions a {
   display: inline-flex;
@@ -478,7 +479,7 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
   .lab-introduction { font-size: clamp(17px, 2.1vw, 20px); }
   .lab-illustration { width: 103%; }
   .lab-illustration img { width: 100%; }
-  .lab-illustration figcaption { grid-template-columns: 1fr 1fr; font-size: clamp(14px, 1.74vw, 17px); }
+  .lab-illustration figcaption { font-size: clamp(14px, 1.74vw, 17px); }
   .research-intro .shell { display: block; }
   .research-intro h2 { margin-bottom: 12px; }
   .lab-overview { grid-template-columns: 160px minmax(0, 1fr); gap: 16px 25px; }
@@ -499,7 +500,7 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
   .lab-illustration figcaption { font-size: clamp(14px, 4.2vw, 17px); }
   .lab-domains { gap: 4px; }
   .lab-domains li { font-size: clamp(14px, 3.8vw, 16px); gap: 6px; }
-  .lab-domains svg { width: 30px; }
+  .lab-domains svg { width: 34px; }
   .lab-stage h1 { font-size: min(15vw, 4.8rem); margin: 17px 0 12px; }
   .campus { font-size: .7rem; }
   .lab-introduction { font-size: .96rem; max-width: none; margin-top: 16px; }
