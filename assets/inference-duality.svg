@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 354" fill="none">
 <title>Inference² Lab</title>
-<desc>A fitted curve and its uncertainty band represent statistical inference. A neural network represents AI inference. Arrows run in both directions between them.</desc>
+<desc>The same starting population is shown with and without an intervention. Bands indicate uncertainty and the distance between the curves illustrates the effect. Arrows link this comparison to a neural network in both directions.</desc>
 <defs>
 <linearGradient id="teal" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#4ab6bc" stop-opacity="0.32"/><stop offset="0.27" stop-color="#88f6d8"/><stop offset="0.63" stop-color="#e1fff2"/><stop offset="1" stop-color="#52d7cd" stop-opacity="0.8"/></linearGradient>
 <linearGradient id="goldR" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#ffd891" stop-opacity="0.84"/><stop offset="0.4" stop-color="#ffecb3"/><stop offset="0.76" stop-color="#ffc471"/><stop offset="1" stop-color="#ffbc78" stop-opacity="0.47"/></linearGradient>
@@ -92,47 +92,25 @@
 <g transform="translate(336 210) rotate(175) scale(1.36)">
 <path d="M-11 -7L9 0L-11 7L-6 0Z" fill="#cefff3" stroke="#cefff3" stroke-linejoin="round" stroke-width="1"/>
 </g>
-<g id="statistical-inference" transform="translate(166 180) scale(0.94)">
-<g stroke-linecap="round">
-<path d="M-100 -48H100M-100 -8H100M-100 32H100M-60 -78V76M0 -78V76M60 -78V76" stroke="#82edd8" stroke-width="1" opacity="0.14" stroke-dasharray="2 6"/>
-</g>
-<path d="M-102 75 H103 M-101 -68 V75" stroke="#b6efec" stroke-width="1.45" opacity="0.58"/>
-<path d="M-60 75v5M0 75v5M60 75v5M-106 32h5M-106 -8h5M-106 -48h5" stroke="#b6efec" stroke-width="1.4" opacity="0.6"/>
-<path d="M-95 20C-62 -15 -33 11 -2 -12S46 -80 98 -84L98 -30C46 -42 29 -12 -2 14S-62 28 -95 69Z" fill="url(#light)"/>
-<path d="M-95 20C-62 -15 -33 11 -2 -12S46 -80 98 -84" stroke="#82edd8" stroke-width="1.35" opacity="0.8"/>
-<path d="M-95 69C-62 28 -33 40 -2 14S46 -42 98 -30" stroke="#82edd8" stroke-width="1.35" opacity="0.8"/>
-<circle cx="-90" cy="54" r="3.2" fill="#edfff8" opacity="0.88"/>
-<circle cx="-88" cy="17" r="3.8" fill="#9cf1df" opacity="0.8"/>
-<circle cx="-81" cy="34" r="4.35" fill="#9cf1df"/>
-<circle cx="-75" cy="3" r="3.5" fill="#9cf1df" opacity="0.65"/>
-<circle cx="-73" cy="50" r="3.2" fill="#edfff8" opacity="0.95"/>
-<circle cx="-66" cy="29" r="3.8" fill="#9cf1df" opacity="0.88"/>
-<circle cx="-57" cy="12" r="4.35" fill="#9cf1df" opacity="0.8"/>
-<circle cx="-52" cy="-11" r="3.5" fill="#9cf1df"/>
-<circle cx="-48" cy="36" r="3.2" fill="#edfff8" opacity="0.65"/>
-<circle cx="-41" cy="10" r="3.8" fill="#9cf1df" opacity="0.95"/>
-<circle cx="-35" cy="24" r="4.35" fill="#9cf1df" opacity="0.88"/>
-<circle cx="-30" cy="50" r="3.5" fill="#9cf1df" opacity="0.8"/>
-<circle cx="-22" cy="-5" r="3.2" fill="#edfff8"/>
-<circle cx="-13" cy="21" r="3.8" fill="#9cf1df" opacity="0.65"/>
-<circle cx="-9" cy="-10" r="4.35" fill="#9cf1df" opacity="0.95"/>
-<circle cx="3" cy="12" r="3.5" fill="#9cf1df" opacity="0.88"/>
-<circle cx="4" cy="-23" r="3.2" fill="#edfff8" opacity="0.8"/>
-<circle cx="15" cy="-4" r="3.8" fill="#9cf1df"/>
-<circle cx="23" cy="-27" r="4.35" fill="#9cf1df" opacity="0.65"/>
-<circle cx="30" cy="-55" r="3.5" fill="#9cf1df" opacity="0.95"/>
-<circle cx="39" cy="-24" r="3.2" fill="#edfff8" opacity="0.88"/>
-<circle cx="41" cy="-48" r="3.8" fill="#9cf1df" opacity="0.8"/>
-<circle cx="54" cy="-56" r="4.35" fill="#9cf1df"/>
-<circle cx="60" cy="-18" r="3.5" fill="#9cf1df" opacity="0.65"/>
-<circle cx="65" cy="-41" r="3.2" fill="#edfff8" opacity="0.95"/>
-<circle cx="72" cy="-73" r="3.8" fill="#9cf1df" opacity="0.88"/>
-<circle cx="78" cy="-53" r="4.35" fill="#9cf1df" opacity="0.8"/>
-<circle cx="88" cy="-37" r="3.5" fill="#9cf1df"/>
-<circle cx="91" cy="-79" r="3.2" fill="#edfff8" opacity="0.65"/>
-<circle cx="95" cy="-62" r="3.8" fill="#9cf1df" opacity="0.95"/>
-<path d="M-95 46C-62 7 -33 26 -2 1S46 -61 98 -57" stroke="#95ffec" stroke-width="8" opacity="0.1"/>
-<path d="M-95 46C-62 7 -33 26 -2 1S46 -61 98 -57" stroke="#e2fff7" stroke-width="3.65" stroke-linecap="round"/>
+<g id="statistical-inference" transform="translate(165 177) scale(1)" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M-98 80H87 M-98 -50V80" stroke="#bce9e7" stroke-width="1.7" opacity=".66"/>
+ <path d="M-47 80v4M14 80v4M75 80v4M-103 40h5M-103 0h5M-103 -40h5" stroke="#bce9e7" stroke-width="1.6" opacity=".68"/>
+ <path d="M-96 40H96 M-96 0H96 M-96 -40H96 M14 -49V47 M75 -49V47" stroke="#a1eedf" opacity=".25" stroke-dasharray="2 6"/>
+ <path d="M-47 -50V47" stroke="#feeca7" opacity=".65" stroke-width="1.75" stroke-dasharray="4 5"/>
+ <path d="M-91 46C-77 42 -69 27 -47 23" stroke="#d4fff2" stroke-width="4"/>
+ <path d="M-47 23C-6 10 5 -51 83 -59L83 -23C13 -23 2 24 -47 23Z" fill="#6df2cd" fill-opacity=".29" stroke="#7cf9d5" stroke-opacity=".62" stroke-width="1.3"/>
+ <path d="M-47 23C-4 18 29 8 83 16V41C37 31 2 37 -47 23Z" fill="#9ad7ff" fill-opacity=".21" stroke="#95deff" stroke-opacity=".67" stroke-width="1.2"/>
+ <path d="M-47 23C-2 17 10 -36 83 -41" stroke="#fff2c5" stroke-width="4.3"/>
+ <path d="M-47 23C-3 29 30 18 83 28" stroke="#a6e3ff" stroke-width="3.9" stroke-dasharray="7 7"/>
+ <path d="M-47 -53V-10" stroke="#ffe0a2" stroke-width="2.8"/>
+ <path d="M-54 -12H-40L-47 2Z" fill="#ffe0a2"/>
+ <circle cx="-47" cy="23" r="13" fill="#ffda92" fill-opacity=".18"/>
+ <circle cx="-47" cy="23" r="6" fill="#ffda92" stroke="#fff4c2" stroke-width="1.6"/>
+ <circle cx="83" cy="-41" r="5" fill="#fff2c5"/>
+ <circle cx="83" cy="28" r="4.7" fill="#13535d" stroke="#a6e3ff" stroke-width="2.7"/>
+ <path d="M96 -40V28M90 -40H101M90 28H101" stroke="#fff1bd" stroke-width="2.4"/>
+ <text text-anchor="middle" x="0" y="-69" fill="#ffdf9a" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="25">Intervention</text>
+ <text text-anchor="middle" x="-4" y="68" fill="#bce9ff" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="24">No intervention</text>
 </g>
 <g id="ai-inference" transform="translate(510 178) scale(0.94)">
 <path d="M-96 -48L-32 -75" stroke="#ffce87" stroke-width="1.55" opacity="0.48"/>

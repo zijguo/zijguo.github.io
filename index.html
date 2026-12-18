@@ -12,14 +12,14 @@
     <meta property="og:title" content="Inference² Lab | Zijian Guo · Zhejiang University">
     <meta property="og:description" content="Led by Zijian Guo at Zhejiang University, Inference² Lab draws on statistics and causal inference to develop AI models for scientific discovery.">
     <meta property="og:url" content="https://zijguo.github.io/">
-    <meta property="og:image" content="https://zijguo.github.io/lab/inference-squared.png?v=2">
+    <meta property="og:image" content="https://zijguo.github.io/lab/inference-squared.png?v=3">
     <meta property="og:image:alt" content="Inference² Lab at Zhejiang University">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Inference² Lab | Zijian Guo · Zhejiang University">
     <meta name="twitter:description" content="Led by Zijian Guo at Zhejiang University, Inference² Lab draws on statistics and causal inference to develop AI models for scientific discovery.">
-    <meta name="twitter:image" content="https://zijguo.github.io/lab/inference-squared.png?v=2">
+    <meta name="twitter:image" content="https://zijguo.github.io/lab/inference-squared.png?v=3">
     <meta name="twitter:image:alt" content="Inference² Lab at Zhejiang University">
     <meta name="theme-color" content="#155f67">
     <script type="application/ld+json">
@@ -65,7 +65,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="homepage.css?v=inference2-2">
+  <link rel="stylesheet" href="homepage.css?v=inference2-3">
 </head>
 <body class="lab-home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -119,12 +119,27 @@
           </div>
         </div>
         <figure class="lab-illustration">
-          <img src="assets/inference-duality.svg" width="680" height="354" fetchpriority="high"
-               alt="A fitted curve with an uncertainty band and a neural network are connected by arrows pointing in both directions.">
           <figcaption>
-            <span>Statistical inference</span>
-            <span>AI inference</span>
+            <span>Statistical &amp; Causal Inference</span>
+            <span>AI Inference</span>
           </figcaption>
+          <img src="assets/inference-duality.svg?v=2" width="680" height="354" fetchpriority="high"
+               alt="The solid and dashed curves show possible outcomes for the same population with and without an intervention. Shaded bands indicate uncertainty. The gap at follow-up represents the intervention effect. Two arrows connect this comparison to a neural network in both directions.">
+          <p class="lab-applications" id="lab-applications">AI for Science</p>
+          <ul class="lab-domains" aria-labelledby="lab-applications">
+            <li>
+              <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 41C19 36 5 27 5 16C5 6 17 2 24 12C31 2 43 6 43 16C43 27 29 36 24 41Z" fill="currentColor" fill-opacity=".08"/><path d="M2 23H15L20 16L25 30L30 21L33 23H46" stroke="#ffdc97" stroke-width="2.6"/></svg>
+              <span>Medicine</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="14" r="7" stroke="#ffdc97" fill="#ffdc97" fill-opacity=".12"/><path d="M13 40V36C13 29 17 25 24 25S35 29 35 36V40" stroke="#ffdc97"/><path d="M12 12a5.8 5.8 0 1 0 0 11M36 12a5.8 5.8 0 1 1 0 11M2 37V35Q2 26 11 27M46 37V35Q46 26 37 27"/></svg>
+              <span>Public Health</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="24" rx="22.2" ry="8.5"/><ellipse cx="24" cy="24" rx="22.2" ry="8.5" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="22.2" ry="8.5" transform="rotate(-60 24 24)"/><circle cx="24" cy="24" r="3.7" stroke="none" fill="#ffdc97"/><circle cx="36" cy="7" r="2.6" stroke="none" fill="#ffdc97"/></svg>
+              <span>Natural Sciences</span>
+            </li>
+          </ul>
         </figure>
       </div>
     </section>
