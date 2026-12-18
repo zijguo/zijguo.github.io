@@ -187,7 +187,7 @@ img { display: block; max-width: 100%; }
   padding: 0;
   margin: 5px 0 0;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: 1fr 1.55fr .9fr;
   align-items: start;
   gap: 6px;
 }
@@ -195,7 +195,7 @@ img { display: block; max-width: 100%; }
   display: grid;
   justify-items: center;
   gap: 7px;
-  font: 500 clamp(14px, 1.35vw, 18px)/1.14 var(--sans);
+  font: 500 clamp(14px, 1.32vw, 17.5px)/1.2 var(--sans);
   text-align: center;
   text-wrap: balance;
   color: #f8fffc;
@@ -475,6 +475,7 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
   .profile-prose { font-size: .92rem; }
 }
 @media (max-width: 1000px) {
+  .lab-domains { grid-template-columns: 1fr 1.5fr .95fr; }
   .lab-stage { grid-template-columns: 54% 46%; }
   .lab-introduction { font-size: clamp(17px, 2.1vw, 20px); }
   .lab-illustration { width: 103%; }
