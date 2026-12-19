@@ -1177,3 +1177,22 @@ body.research-topics-page .topic-directory-card h2::after { display: none; }
     font-size: clamp(1.82rem, 10.1vw, 2.85rem) !important;
   }
 }
+
+/* The six methods share a grid. The application spans the row beneath them. */
+.research-topics > a.research-card-application {
+  grid-column: 1 / -1;
+  position: relative;
+  background: #f0f6f3;
+}
+@media (min-width: 681px) {
+  .research-topics > a.research-card-application {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 24px;
+    padding-right: 54px;
+  }
+  .research-topics > a.research-card-application .topic-name { margin: 0; }
+  .research-topics > a.research-card-application .topic-name span { position: absolute; right: 21px; }
+  .research-topics > a.research-card-application .topic-detail { margin: 0; flex: 1 1 320px; }
+}

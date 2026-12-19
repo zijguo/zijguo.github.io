@@ -542,3 +542,20 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* The six methods share a grid. The application spans the row beneath them. */
+.research-grid > .research-card-application {
+  grid-column: 1 / -1;
+  background: #f0f6f3;
+}
+@media (min-width: 681px) {
+  .research-grid > .research-card-application {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 24px;
+    padding-right: 54px;
+  }
+  .research-grid > .research-card-application h3 { margin: 0; }
+  .research-grid > .research-card-application p { margin: 0; flex: 1 1 320px; }
+}
