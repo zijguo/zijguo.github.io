@@ -83,10 +83,11 @@ img { display: block; max-width: 100%; }
   letter-spacing: -.025em;
   color: #b27612;
 }
+.lab-stage h1 sup, .lab-heading h1 sup { margin-left: .085em; }
 .lab-stage h1 sup { color: #ffda92; }
 .site-header .wordmark { white-space: nowrap; }
 
-/* Inference Squared Lab homepage */
+/* Infer Squared Lab homepage */
 .lab-home :is(section, h2, #profile)[id] { scroll-margin-top: 100px; }
 .lab-home .opportunities .section-grid, .lab-home .news.section-grid { padding-block: clamp(48px, 5.5vw, 82px); }
 .lab-home .opportunities .button { border-radius: 6px; }

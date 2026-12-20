@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 354" fill="none">
-<title>Inference² Lab</title>
+<title>Infer² Lab</title>
 <desc>The same starting population is shown with and without an intervention. Bands indicate uncertainty and the distance between the curves illustrates the effect. Arrows link this comparison to a neural network in both directions.</desc>
 <defs>
 <linearGradient id="teal" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#4ab6bc" stop-opacity="0.32"/><stop offset="0.27" stop-color="#88f6d8"/><stop offset="0.63" stop-color="#e1fff2"/><stop offset="1" stop-color="#52d7cd" stop-opacity="0.8"/></linearGradient>
