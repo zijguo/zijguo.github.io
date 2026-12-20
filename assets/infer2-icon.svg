@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-132 -908 960 960" role="img" aria-label="i squared"><style>@media (prefers-color-scheme:dark){.ink{fill:#a9eee5}.accent{fill:#ffcf79}}</style>
+<path class="ink" fill="#084F56" d="M0 -439L207 -488L233 -465L153 -142Q130 -49 254 -134L269 -102Q202 -1 90 11Q-5 11 20 -109L89 -388L-4 -400Z"/>
+<path class="accent" fill="#C17B15" d="M128 -651C128 -772 262 -860 409 -860C567 -860 671 -785 671 -665C671 -536 513 -474 365 -381H682L660 -283H288V-358C397 -464 538 -553 538 -679C538 -743 494 -799 408 -799C324 -799 272 -740 272 -651Z"/>
+<circle cx="200" cy="-651" r="72" class="accent" fill="#C17B15"/>
+</svg>
