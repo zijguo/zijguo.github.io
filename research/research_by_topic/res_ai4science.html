@@ -3,31 +3,31 @@
 <head>
     <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
     <link href="../../jemdoc.css" rel="stylesheet" type="text/css">
-    <title>Applications to Genetics and Health Data — Infer² Lab | Zijian Guo</title>
-    <meta name="description" content="Applications of Zijian Guo’s statistical research to genetics, proteomics, biomarkers, and multi-center health data.">
+    <title>AI for Science — Infer² Lab | Zijian Guo</title>
+    <meta name="description" content="Explore AI for Science at Infer² Lab, including women’s health, medical foundation models, AI for protein discovery, and applications to genetics and health data.">
     <link rel="canonical" href="https://zijguo.github.io/research/research_by_topic/res_ai4science.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Infer² Lab">
-    <meta property="og:title" content="Applications to Genetics and Health Data — Infer² Lab | Zijian Guo">
-    <meta property="og:description" content="Applications of Zijian Guo’s statistical research to genetics, proteomics, biomarkers, and multi-center health data.">
+    <meta property="og:title" content="AI for Science — Infer² Lab | Zijian Guo">
+    <meta property="og:description" content="Explore AI for Science at Infer² Lab, including women’s health, medical foundation models, AI for protein discovery, and applications to genetics and health data.">
     <meta property="og:url" content="https://zijguo.github.io/research/research_by_topic/res_ai4science.html">
-    <meta property="og:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=lab">
+    <meta property="og:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=topics-1">
     <meta property="og:image:alt" content="Infer² Lab at Zhejiang University">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Applications to Genetics and Health Data — Infer² Lab | Zijian Guo">
-    <meta name="twitter:description" content="Applications of Zijian Guo’s statistical research to genetics, proteomics, biomarkers, and multi-center health data.">
-    <meta name="twitter:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=lab">
+    <meta name="twitter:title" content="AI for Science — Infer² Lab | Zijian Guo">
+    <meta name="twitter:description" content="Explore AI for Science at Infer² Lab, including women’s health, medical foundation models, AI for protein discovery, and applications to genetics and health data.">
+    <meta name="twitter:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=topics-1">
     <meta name="twitter:image:alt" content="Infer² Lab at Zhejiang University">
     <meta name="theme-color" content="#176b73">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../../assets/infer2-icon.svg" type="image/svg+xml">
     <link href="../../homepage.css?v=infer2-9" rel="stylesheet" type="text/css">
 
-    <link href="../../subpage.css?v=20261012" rel="stylesheet" type="text/css">
+    <link href="../../subpage.css?v=topics-1" rel="stylesheet" type="text/css">
 </head>
-<body class="topic-publications" style="--paper-start: 6;">
+<body class="topic-publications research-topic-page" style="--paper-start: 6;">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" data-shared-shell="true">
     <div class="shell header-inner">
@@ -64,13 +64,25 @@
   <main id="main">
     <div id="layout-content">
                 <div id="toptitle">
-                    <h1>Applications to Genetics and Health Data</h1>
+                    <a class="topics-back" href="../pub.html#applications"><span aria-hidden="true">←</span> All applications</a>
+                    <h1>AI for Science</h1>
                 </div>
-                <div class="infoblock">
-                    <div class="blockcontent">
-                        <p class="topic-summary-paragraph">Genetic and clinical studies must often combine heterogeneous data while accommodating imperfect instruments, population differences, and limits on patient-level data sharing. My work brings robust causal inference, federated learning, and transfer learning to these problems, with the aim of producing biomarker findings and risk predictions that remain reproducible across biobanks, hospitals, and patient populations.</p>
-                    </div>
-                </div>
+                <section class="topic-question" id="womens-health" aria-labelledby="womens-health-title">
+                    <h2 id="womens-health-title">Women’s Health</h2>
+                    <p>Which patients are most likely to benefit from a treatment? With collaborators in gynecology, we study how to use health records to compare outcomes when patients differ in the treatments they receive and the length of follow-up.</p>
+                </section>
+                <section class="topic-question" id="medical-foundation-models" aria-labelledby="medical-foundation-models-title">
+                    <h2 id="medical-foundation-models-title">Medical Foundation Models</h2>
+                    <p>We study how models can learn from patient histories and adapt to a new hospital with few labeled cases. A central question is whether predictions and uncertainty estimates remain reliable as patient populations and clinical practice change. <a href="#clinical-transfer">Related work on clinical prediction</a></p>
+                </section>
+                <section class="topic-question" id="protein-discovery" aria-labelledby="protein-discovery-title">
+                    <h2 id="protein-discovery-title">AI for Protein Discovery</h2>
+                    <p>We use genetic evidence and AI predictions of protein structure to identify proteins that may play a role in disease. In our <a href="#protein-study">Cell Genomics study of Alzheimer’s disease</a>, we combined Mendelian randomization with structural predictions from AlphaFold 3.</p>
+                </section>
+                <section class="topic-question" id="genetics-health" aria-labelledby="genetics-health-title">
+                    <h2 id="genetics-health-title">Genetics and Health Data</h2>
+                    <p>How can researchers combine evidence across biobanks and hospitals with limited access to individual records? We use robust causal inference, federated learning, and transfer learning to study whether biomarker findings and risk predictions carry over to new populations.</p>
+                </section>
                 <h2 class="related-work-heading">Related work <span class="section-count" aria-label="5 related works">5</span></h2>
                 <ul>
                     <li>
@@ -87,14 +99,14 @@
                     </li>
                 </ul>
                 <ul>
-                    <li>
+                    <li id="clinical-transfer">
                         <p><u>Xiong, X.</u>, <b>Guo, Z.</b>, Zhu, H., Hong, C., Smoller, J. W., Cai, T., Liu, M.<sup>✉</sup> (2026).<br>
                         <a href="https://arxiv.org/abs/2601.11860">Adversarial Drift-Aware Predictive Transfer: Toward Durable Clinical AI.</a><br>
                         Technical Report</p>
                     </li>
                 </ul>
                 <ul>
-                    <li>
+                    <li id="protein-study">
                         <p><u>Yao, M.</u>, Miller, G., Vardarajan, B., Baccarelli, A., <b>Guo, Z.</b><sup>✉</sup>, and Liu, Z.<sup>✉</sup> (2024).<br>
                         <a href="https://zijguo.github.io/arxiv/2023.02.20.23286200v5.full.pdf">
                             Deciphering proteins in Alzheimer’s
