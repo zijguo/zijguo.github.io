@@ -49,7 +49,7 @@ img { display: block; max-width: 100%; }
   font: 600 1.4rem/1.1 var(--serif);
   letter-spacing: -.035em;
 }
-.site-header .wordmark img { display: block; width: 115px; height: auto; }
+.site-header .wordmark img { display: block; width: 176px; height: auto; }
 .site-header a:hover { border-bottom: 0; }
 .desktop-nav { display: flex; align-items: center; gap: clamp(18px, 1.8vw, 27px); font-size: .82rem; font-weight: 500; }
 .desktop-nav a { position: relative; text-decoration: none; }
@@ -73,21 +73,15 @@ img { display: block; max-width: 100%; }
 .site-header nav a.apply-link:is(:hover, :focus-visible) { background: #123e4b; }
 .apply-link span, .lab-actions span { font-size: 1.13em; line-height: 1; }
 
-/* Shared lab name */
-.wordmark sup, .lab-stage h1 sup, .lab-heading h1 sup {
-  position: relative;
-  top: -.68em;
-  vertical-align: baseline;
-  line-height: 0;
-  font-size: .57em;
-  letter-spacing: -.025em;
-  color: #b27612;
-}
-.lab-stage h1 sup, .lab-heading h1 sup { margin-left: .085em; }
-.lab-stage h1 sup { color: #ffda92; }
-.site-header .wordmark { white-space: nowrap; }
+/* One wordmark, with the light lettering on dark backgrounds. */
+.lab-stage h1 img, .lab-heading h1 img { width: 4em; height: auto; margin-left: -.04em; }
+.lab-name { white-space: nowrap; }
+#opportunities-heading img { display: inline-block; width: 4em; height: auto; vertical-align: -.06em; }
+.site-footer .footer-name a { display: block; width: fit-content; }
+.site-footer .footer-name img { width: 146px; height: auto; }
+.site-footer .footer-name a:hover { opacity: .86; border: 0; }
 
-/* Infer Squared Lab homepage */
+/* Infer² Lab homepage */
 .lab-home :is(section, h2, #profile)[id] { scroll-margin-top: 100px; }
 .lab-home .opportunities .section-grid, .lab-home .news.section-grid { padding-block: clamp(48px, 5.5vw, 82px); }
 .lab-home .opportunities .button { border-radius: 6px; }
@@ -293,8 +287,6 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
 .earlier-updates summary { color: var(--green-2); font-weight: 600; cursor: pointer; padding: 8px 0; font-size: .88rem; }
 .earlier-updates[open] summary { margin-bottom: 12px; }
 .join-team { margin-left: 18px; display: inline-block; padding-block: 10px; }
-.site-footer .footer-name a { color: #fff; text-decoration: none; }
-.site-footer .footer-name a:hover { text-decoration: underline; }
 
 .text-link { display: inline-block; margin-top: 34px; color: var(--green); font-size: .8rem; font-weight: 600; text-decoration: none; text-transform: uppercase; letter-spacing: .07em; }
 .text-link span { display: inline-block; margin-left: 8px; transition: transform .18s ease; }
@@ -388,7 +380,6 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
 .site-footer { padding-block: 60px; border-top: 4px solid var(--amber); background: radial-gradient(circle at 85% 0, rgba(49,125,130,.16), transparent 24rem), #173746; color: #d4e0e1; }
 .footer-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 50px; font-size: .8rem; }
 .footer-grid p { margin: 0 0 8px; }
-.footer-name { color: white; font: 500 1.35rem var(--serif); }
 .footer-grid div:last-child { text-align: right; }
 .footer-grid .site-visits {
   margin-top: 11px;
@@ -496,7 +487,7 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
   .lab-actions .explore { padding-inline: 14px; }
 }
 @media (max-width: 680px) {
-  .site-header .wordmark img { width: 97px; }
+  .site-header .wordmark img { width: 146px; }
   .lab-stage { grid-template-columns: minmax(0, 1fr); padding-block: 30px; }
   .lab-illustration { justify-self: center; width: min(100%, 420px); margin-top: 24px; }
   .lab-illustration figcaption { font-size: clamp(14px, 4.2vw, 17px); }

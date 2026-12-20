@@ -9,7 +9,7 @@
   border-bottom: 1px solid var(--line);
 }
 .lab-heading { grid-area: heading; align-self: end; }
-.lab-heading h1 { font-size: clamp(2.4rem, 7.6vw, 5.3rem); line-height: 1; }
+.lab-heading h1 { font-size: min(8vw, 5.3rem); line-height: 1; }
 #layout-content .lab-focus {
   max-width: 34em;
   margin: 28px 0 18px;
@@ -79,9 +79,11 @@
   #layout-content #pi-role { margin-top: 0; }
   #layout-content #pi-name { font-size: clamp(1.18rem, 5.5vw, 1.55rem); }
 }
+@media (max-width: 680px) {
+  .lab-heading h1 { font-size: min(15vw, 4.8rem); }
+}
 @media (max-width: 480px) {
   .group-page #layout-content { padding-top: 32px; }
-  .lab-heading h1 { font-size: 15vw; }
   #layout-content #pi-role { font-size: .66rem; letter-spacing: .06em; }
   #layout-content .pi-affiliation { font-size: .78rem; }
   .pi-links { margin-top: 8px; }
