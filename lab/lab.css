@@ -1,31 +1,24 @@
 /* The lab shares the site's typography, colors, navigation and member directory. */
-.group-page #layout-content { padding-top: clamp(40px, 5vw, 78px); }
+.group-page #layout-content { padding-top: clamp(32px, 3.5vw, 56px); }
 .lab-intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(244px, 25vw, 302px);
+  grid-template-columns: minmax(0, 1fr) clamp(225px, 20vw, 246px);
   grid-template-areas: "heading pi" "mission pi";
   column-gap: clamp(48px, 8vw, 116px);
-  padding-bottom: 48px;
+  padding-bottom: 36px;
   border-bottom: 1px solid var(--line);
 }
 .lab-heading { grid-area: heading; align-self: end; }
-.lab-heading h1 { font-size: min(8vw, 5.3rem); line-height: 1; }
-#layout-content .lab-focus {
-  max-width: 34em;
-  margin: 28px 0 18px;
-  font: 600 clamp(1.08rem, 1.8vw, 1.27rem)/1.34 var(--sans);
-  text-wrap: balance;
+.lab-heading h1 { font-size: clamp(2.8rem, 6vw, 3.8rem); line-height: 1.05; }
+#layout-content .group-label {
+  margin: 0 0 17px;
+  color: var(--green-2);
+  font: 600 14px/1.45 var(--sans);
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
-.lab-focus::before {
-  content: "";
-  display: block;
-  width: 42px;
-  height: 3px;
-  margin-bottom: 24px;
-  background: var(--amber);
-}
-.lab-mission { grid-area: mission; }
-#layout-content .lab-mission p { font-size: .95rem; line-height: 1.6; }
+.lab-mission { grid-area: mission; margin: 0; }
+#layout-content .lab-mission p { margin-top: 20px; max-width: 67ch; font-size: 1rem; line-height: 1.55; }
 #principal-investigator {
   grid-area: pi;
   align-self: center;
@@ -65,27 +58,39 @@
   vertical-align: .08em;
 }
 #layout-content .pi-affiliation { margin: 0; font-size: .84rem; line-height: 1.45; }
-.pi-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 12px; font-size: .8rem; font-weight: 600; }
+.pi-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 12px; font-size: 15px; font-weight: 600; }
 .group-page .group-section-nav { font-size: .85rem; }
 .group-page #layout-content > h2[id], .group-page .student-card[id] { scroll-margin-top: 105px; }
+.group-page .student-card:target { outline: 2px solid var(--green); outline-offset: 4px; }
+.group-page .student-card:target .student-name { color: var(--green-2); }
+.group-page .student-info .student-work {
+  align-self: center;
+  margin-top: 10px;
+  padding-block: 3px;
+  font: 600 max(.78rem, 15px)/1.35 var(--sans);
+  color: var(--green-2);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  text-decoration-color: #83aaa6;
+}
+.group-page .student-info .student-work:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
 .group-page #layout-content > h2:first-of-type { margin-top: 42px; }
 
 @media (max-width: 860px) {
   .lab-intro { grid-template-columns: 1fr; grid-template-areas: "heading" "pi" "mission"; row-gap: 24px; padding-bottom: 30px; }
-  #layout-content .lab-focus { margin: 20px 0 0; }
-  .lab-focus::before { margin-bottom: 18px; }
+  #layout-content .lab-mission p { margin-top: 0; }
   #principal-investigator { display: grid; grid-template-columns: min(36%, 178px) 1fr; align-items: center; gap: clamp(16px, 4vw, 30px); }
   #principal-investigator img { aspect-ratio: 4 / 5; }
   #layout-content #pi-role { margin-top: 0; }
   #layout-content #pi-name { font-size: clamp(1.18rem, 5.5vw, 1.55rem); }
 }
 @media (max-width: 680px) {
-  .lab-heading h1 { font-size: min(15vw, 4.8rem); }
+  .lab-heading h1 { font-size: clamp(2.4rem, 13vw, 3.1rem); }
 }
 @media (max-width: 480px) {
   .group-page #layout-content { padding-top: 32px; }
-  #layout-content #pi-role { font-size: .66rem; letter-spacing: .06em; }
-  #layout-content .pi-affiliation { font-size: .78rem; }
+  #layout-content #pi-role { font-size: 14px !important; letter-spacing: .04em; }
+  #layout-content .pi-affiliation { font-size: .9rem; }
   .pi-links { margin-top: 8px; }
   .group-page .group-section-nav { column-gap: 16px; }
 }

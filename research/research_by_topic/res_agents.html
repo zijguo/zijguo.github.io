@@ -3,31 +3,33 @@
 <head>
     <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
     <link href="../../jemdoc.css" rel="stylesheet" type="text/css">
-    <title>AI Agents — Infer² Lab | Zijian Guo</title>
-    <meta name="description" content="Infer² Lab studies how AI agents choose statistical analyses, assess uncertainty, and recognize when the evidence cannot support a causal conclusion.">
+    <title>Reliable Agents — Infer² Lab | Zijian Guo</title>
+    <meta name="description" content="Explore agent-agnostic inference at Infer² Lab: testing scientific claims, measuring false positives, and reducing the cost of repeated AI analyses.">
     <link rel="canonical" href="https://zijguo.github.io/research/research_by_topic/res_agents.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Infer² Lab">
-    <meta property="og:title" content="AI Agents — Infer² Lab | Zijian Guo">
-    <meta property="og:description" content="Infer² Lab studies how AI agents choose statistical analyses, assess uncertainty, and recognize when the evidence cannot support a causal conclusion.">
+    <meta property="og:title" content="Reliable Agents — Infer² Lab | Zijian Guo">
+    <meta property="og:description" content="Explore agent-agnostic inference at Infer² Lab: testing scientific claims, measuring false positives, and reducing the cost of repeated AI analyses.">
     <meta property="og:url" content="https://zijguo.github.io/research/research_by_topic/res_agents.html">
     <meta property="og:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=topics-1">
     <meta property="og:image:alt" content="Infer² Lab at Zhejiang University">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AI Agents — Infer² Lab | Zijian Guo">
-    <meta name="twitter:description" content="Infer² Lab studies how AI agents choose statistical analyses, assess uncertainty, and recognize when the evidence cannot support a causal conclusion.">
+    <meta name="twitter:title" content="Reliable Agents — Infer² Lab | Zijian Guo">
+    <meta name="twitter:description" content="Explore agent-agnostic inference at Infer² Lab: testing scientific claims, measuring false positives, and reducing the cost of repeated AI analyses.">
     <meta name="twitter:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=topics-1">
     <meta name="twitter:image:alt" content="Infer² Lab at Zhejiang University">
     <meta name="theme-color" content="#176b73">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../../assets/infer2-icon.svg" type="image/svg+xml">
-    <link href="../../homepage.css?v=infer2-9" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="../../homepage.css?v=3cb079a863" rel="stylesheet" type="text/css">
+  <script src="../../assets/navigation.js?v=8b9ccc1ce3" defer></script>
 
-    <link href="../../subpage.css?v=topics-1" rel="stylesheet" type="text/css">
+    <link href="../../subpage.css?v=7aa78bb73d" rel="stylesheet" type="text/css">
 </head>
-<body class="topic-publications research-topic-page">
+<body class="topic-publications research-topic-page" style="--paper-start: 2;">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" data-shared-shell="true">
     <div class="shell header-inner">
@@ -37,26 +39,33 @@
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="../../index.html">Home</a>
         <a class="active" aria-current="page" href="../../research/pub.html">Research</a>
-        <a href="../../lab/">People</a>
+        <a href="../../lab/index.html">People</a>
+        <a href="../../research/pub.html#publications-heading">Publications</a>
         <a href="../../research/software.html">Software</a>
         <a href="../../research/talks.html">Talks</a>
-        <a href="../../research/conferences.html">Conferences</a>
-        <a href="../../teaching/teaching.html">Teaching</a>
-        <a href="../../blog.html">Blog</a>
-        <a class="apply-link" href="../../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+        <details class="more-nav">
+          <summary>More</summary>
+          <div class="more-links">
+            <a href="../../research/conferences.html">Conferences</a>
+            <a href="../../teaching/teaching.html">Teaching</a>
+            <a href="../../blog.html">Blog</a>
+          </div>
+        </details>
+        <a class="apply-link" href="../../index.html#join-us">Join us</a>
       </nav>
       <details class="mobile-nav">
         <summary aria-label="Navigation menu">Menu</summary>
         <nav aria-label="Mobile navigation">
           <a href="../../index.html">Home</a>
           <a class="active" aria-current="page" href="../../research/pub.html">Research</a>
-          <a href="../../lab/">People</a>
+          <a href="../../lab/index.html">People</a>
+          <a href="../../research/pub.html#publications-heading">Publications</a>
           <a href="../../research/software.html">Software</a>
           <a href="../../research/talks.html">Talks</a>
           <a href="../../research/conferences.html">Conferences</a>
           <a href="../../teaching/teaching.html">Teaching</a>
           <a href="../../blog.html">Blog</a>
-          <a class="apply-link" href="../../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+          <a class="apply-link" href="../../index.html#join-us">Join us</a>
         </nav>
       </details>
     </div>
@@ -64,22 +73,27 @@
   <main id="main">
     <div id="layout-content">
                 <div id="toptitle">
-                    <a class="topics-back" href="../pub.html#research-topics-heading"><span aria-hidden="true">←</span> All research topics</a>
-                    <h1>AI Agents</h1>
+                    <!-- Keep old topic bookmarks working after the overview was shortened. -->
+                    <div id="causal-reasoning" aria-hidden="true"></div>
+                    <div id="causal-reasoning-title" aria-hidden="true"></div>
+                    <a class="topics-back" href="../pub.html#research-topics-heading">All research directions</a>
+                    <h1>Reliable Agents</h1>
                 </div>
-                <div class="infoblock">
-                    <div class="blockcontent">
-                        <p class="topic-summary-paragraph">When should an AI agent draw a conclusion, and when should it ask for more evidence? We study how agents can help researchers choose an analysis, check its assumptions, and explain which conclusions the data support.</p>
-                    </div>
+                <h2 class="related-work-heading">Related work <span class="section-count" aria-label="1 related paper">1</span></h2>
+                <div class="publication-legend" aria-label="Authorship notation">
+                    <strong>Authorship notation</strong>
+                    <span><b>#</b> equal contribution</span>
+                    <span><b>✉</b> corresponding author</span>
                 </div>
-                <section class="topic-question" id="causal-reasoning" aria-labelledby="causal-reasoning-title">
-                    <h2 id="causal-reasoning-title">Reasoning about interventions</h2>
-                    <p>Suppose two groups have different outcomes after receiving different treatments. Could the difference reflect how the groups were selected? We ask whether an agent can identify the assumptions needed to estimate a treatment effect and flag missing evidence. <a href="res_causal.html">Explore causal inference</a></p>
-                </section>
-                <section class="topic-question" id="analysis-selection" aria-labelledby="analysis-selection-title">
-                    <h2 id="analysis-selection-title">Uncertainty after choosing an analysis</h2>
-                    <p>An agent may try several models before reporting a result. We study how to account for that choice when assessing uncertainty, and when the agent should recommend checking a finding on independent data. <a href="res_nonstandard.html">Explore inference after selection</a></p>
-                </section>
+                <ul>
+                    <li id="agent-agnostic-inference">
+                        <div id="analysis-selection" aria-hidden="true"></div>
+                        <div id="analysis-selection-title" aria-hidden="true"></div>
+                        <p>Wang, L.<sup>#</sup>, Huang, Z.<sup>#</sup>, <b>Guo, Z.</b><sup>✉</sup>, and Heng, S.<sup>✉</sup> (2026).<br>
+                        <a href="https://arxiv.org/abs/2612.30056">Agent-Agnostic Inference.</a><br>
+                        Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2612.30056">arXiv:2612.30056</a>] [<a class="resource-link" href="https://arxiv.org/pdf/2612.30056" aria-label="PDF — Agent-Agnostic Inference">PDF</a>]</p>
+                    </li>
+                </ul>
     </div>
   </main>
 

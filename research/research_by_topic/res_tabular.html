@@ -23,9 +23,11 @@
     <meta name="theme-color" content="#176b73">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../../assets/infer2-icon.svg" type="image/svg+xml">
-    <link href="../../homepage.css?v=infer2-9" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="../../homepage.css?v=3cb079a863" rel="stylesheet" type="text/css">
+  <script src="../../assets/navigation.js?v=8b9ccc1ce3" defer></script>
 
-    <link href="../../subpage.css?v=topics-1" rel="stylesheet" type="text/css">
+    <link href="../../subpage.css?v=7aa78bb73d" rel="stylesheet" type="text/css">
 </head>
 <body class="topic-publications research-topic-page" style="--paper-start: 2;">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,26 +39,33 @@
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="../../index.html">Home</a>
         <a class="active" aria-current="page" href="../../research/pub.html">Research</a>
-        <a href="../../lab/">People</a>
+        <a href="../../lab/index.html">People</a>
+        <a href="../../research/pub.html#publications-heading">Publications</a>
         <a href="../../research/software.html">Software</a>
         <a href="../../research/talks.html">Talks</a>
-        <a href="../../research/conferences.html">Conferences</a>
-        <a href="../../teaching/teaching.html">Teaching</a>
-        <a href="../../blog.html">Blog</a>
-        <a class="apply-link" href="../../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+        <details class="more-nav">
+          <summary>More</summary>
+          <div class="more-links">
+            <a href="../../research/conferences.html">Conferences</a>
+            <a href="../../teaching/teaching.html">Teaching</a>
+            <a href="../../blog.html">Blog</a>
+          </div>
+        </details>
+        <a class="apply-link" href="../../index.html#join-us">Join us</a>
       </nav>
       <details class="mobile-nav">
         <summary aria-label="Navigation menu">Menu</summary>
         <nav aria-label="Mobile navigation">
           <a href="../../index.html">Home</a>
           <a class="active" aria-current="page" href="../../research/pub.html">Research</a>
-          <a href="../../lab/">People</a>
+          <a href="../../lab/index.html">People</a>
+          <a href="../../research/pub.html#publications-heading">Publications</a>
           <a href="../../research/software.html">Software</a>
           <a href="../../research/talks.html">Talks</a>
           <a href="../../research/conferences.html">Conferences</a>
           <a href="../../teaching/teaching.html">Teaching</a>
           <a href="../../blog.html">Blog</a>
-          <a class="apply-link" href="../../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+          <a class="apply-link" href="../../index.html#join-us">Join us</a>
         </nav>
       </details>
     </div>
@@ -64,30 +73,13 @@
   <main id="main">
     <div id="layout-content">
                 <div id="toptitle">
-                    <a class="topics-back" href="../pub.html#research-topics-heading"><span aria-hidden="true">←</span> All research topics</a>
+                    <!-- Keep old topic bookmarks working after the overview was shortened. -->
+                    <div id="in-context-learning" aria-hidden="true"></div>
+                    <div id="in-context-learning-title" aria-hidden="true"></div>
+                    <a class="topics-back" href="../pub.html#research-topics-heading">All research directions</a>
                     <h1>Tabular Foundation Models</h1>
                 </div>
-                <div class="infoblock">
-                    <div class="blockcontent">
-                        <p class="topic-summary-paragraph">Why can a model pretrained on synthetic tables work well on real data? We study which features of the simulated tasks help a model adapt to a new study, especially when only a few observations have known outcomes.</p>
-                    </div>
-                </div>
-                <section class="topic-question" id="in-context-learning" aria-labelledby="in-context-learning-title">
-                    <h2 id="in-context-learning-title">In-Context Learning</h2>
-                    <p>A pretrained model receives a small table of labeled examples and a new row with an unknown outcome. It predicts that outcome without updating its parameters. We ask how the choice of examples affects the estimate and how much it would change if we drew another sample.</p>
-                </section>
-                <section class="topic-question" id="context-uncertainty" aria-labelledby="context-uncertainty-title">
-                    <h2 id="context-uncertainty-title">Uncertainty in the estimate</h2>
-                    <p>In TabCUQ, we perturb the outcomes of the labeled examples and examine how the estimates change. These changes help us account for sampling variability and potential bias when constructing confidence intervals for conditional means and conditional average treatment effects.</p>
-                </section>
                 <h2 class="related-work-heading">Related work <span class="section-count" aria-label="1 related paper">1</span></h2>
-                <ul>
-                    <li>
-                        <p><u>Shi, Y.</u>, Liu, M.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2026).<br>
-                        <a href="https://arxiv.org/abs/2610.39558">TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models.</a><br>
-                        Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2610.39558">arXiv:2610.39558</a>] [<a class="resource-link" href="../../arxiv/TabCUQ.pdf">PDF</a>]</p>
-                    </li>
-                </ul>
                 <div class="publication-legend" aria-label="Authorship notation">
                     <strong>Authorship notation</strong>
                     <span><u>Name</u> supervised student</span>
@@ -95,6 +87,15 @@
                     <span><b>*</b> alphabetical ordering</span>
                     <span><b>✉</b> corresponding author</span>
                 </div>
+                <ul>
+                    <li>
+                        <div id="context-uncertainty" aria-hidden="true"></div>
+                        <div id="context-uncertainty-title" aria-hidden="true"></div>
+                        <p><u>Shi, Y.</u><span class="sr-only"> (supervised student)</span>, Liu, M.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2026).<br>
+                        <a href="https://arxiv.org/abs/2610.39558">TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models.</a><br>
+                        Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2610.39558">arXiv:2610.39558</a>] [<a class="resource-link" href="../../arxiv/TabCUQ.pdf" aria-label="PDF — TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models">PDF</a>]</p>
+                    </li>
+                </ul>
     </div>
   </main>
 

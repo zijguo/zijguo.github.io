@@ -4,29 +4,32 @@
     <meta content="jemdoc, see http://jemdoc.jaboc.net/" name="generator">
     <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
     <link href="../jemdoc.css" rel="stylesheet" type="text/css">
-    <title>Research — Infer² Lab | Zijian Guo</title>
-    <meta name="description" content="Explore Infer² Lab’s research on in-context learning, AI agents, women’s health, medical foundation models, and AI for protein discovery. Browse reports and publications.">
+    <title>Research and publications | Infer² Lab</title>
+    <meta name="description" content="Explore research directions, technical reports, and publications from Infer² Lab in statistical inference, machine learning, and AI for scientific discovery.">
     <link rel="canonical" href="https://zijguo.github.io/research/pub.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Infer² Lab">
-    <meta property="og:title" content="Research — Infer² Lab | Zijian Guo">
-    <meta property="og:description" content="Explore Infer² Lab’s research on in-context learning, AI agents, women’s health, medical foundation models, and AI for protein discovery. Browse reports and publications.">
+    <meta property="og:title" content="Research and publications | Infer² Lab">
+    <meta property="og:description" content="Explore research directions, technical reports, and publications from Infer² Lab in statistical inference, machine learning, and AI for scientific discovery.">
     <meta property="og:url" content="https://zijguo.github.io/research/pub.html">
     <meta property="og:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=topics-1">
     <meta property="og:image:alt" content="Infer² Lab at Zhejiang University">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Research — Infer² Lab | Zijian Guo">
-    <meta name="twitter:description" content="Explore Infer² Lab’s research on in-context learning, AI agents, women’s health, medical foundation models, and AI for protein discovery. Browse reports and publications.">
+    <meta name="twitter:title" content="Research and publications | Infer² Lab">
+    <meta name="twitter:description" content="Explore research directions, technical reports, and publications from Infer² Lab in statistical inference, machine learning, and AI for scientific discovery.">
     <meta name="twitter:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=topics-1">
     <meta name="twitter:image:alt" content="Infer² Lab at Zhejiang University">
     <meta name="theme-color" content="#176b73">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../assets/infer2-icon.svg" type="image/svg+xml">
-    <link href="../homepage.css?v=infer2-10" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="../homepage.css?v=3cb079a863" rel="stylesheet" type="text/css">
+  <script src="../assets/navigation.js?v=8b9ccc1ce3" defer></script>
 
-    <link href="../subpage.css?v=topics-1" rel="stylesheet" type="text/css">
+    <link href="../subpage.css?v=7aa78bb73d" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="../directions.css?v=97de9792df">
 </head>
 <body class="publications-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,26 +41,33 @@
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="../index.html">Home</a>
         <a class="active" aria-current="page" href="../research/pub.html">Research</a>
-        <a href="../lab/">People</a>
+        <a href="../lab/index.html">People</a>
+        <a href="../research/pub.html#publications-heading">Publications</a>
         <a href="../research/software.html">Software</a>
         <a href="../research/talks.html">Talks</a>
-        <a href="../research/conferences.html">Conferences</a>
-        <a href="../teaching/teaching.html">Teaching</a>
-        <a href="../blog.html">Blog</a>
-        <a class="apply-link" href="../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+        <details class="more-nav">
+          <summary>More</summary>
+          <div class="more-links">
+            <a href="../research/conferences.html">Conferences</a>
+            <a href="../teaching/teaching.html">Teaching</a>
+            <a href="../blog.html">Blog</a>
+          </div>
+        </details>
+        <a class="apply-link" href="../index.html#join-us">Join us</a>
       </nav>
       <details class="mobile-nav">
         <summary aria-label="Navigation menu">Menu</summary>
         <nav aria-label="Mobile navigation">
           <a href="../index.html">Home</a>
           <a class="active" aria-current="page" href="../research/pub.html">Research</a>
-          <a href="../lab/">People</a>
+          <a href="../lab/index.html">People</a>
+          <a href="../research/pub.html#publications-heading">Publications</a>
           <a href="../research/software.html">Software</a>
           <a href="../research/talks.html">Talks</a>
           <a href="../research/conferences.html">Conferences</a>
           <a href="../teaching/teaching.html">Teaching</a>
           <a href="../blog.html">Blog</a>
-          <a class="apply-link" href="../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+          <a class="apply-link" href="../index.html#join-us">Join us</a>
         </nav>
       </details>
     </div>
@@ -67,170 +77,190 @@
                 <div id="toptitle">
                     <h1>Research</h1>
                     <nav class="research-links" aria-label="On this page">
-                        <a href="#research-topics-heading">Research topics</a>
+                        <a href="#research-topics-heading">Research directions</a>
                         <a href="#technical-reports-heading">Technical reports</a>
                         <a href="#publications-heading">Publications</a>
-                        <a class="scholar-link" href="https://scholar.google.com/citations?user=tcfciuAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
+                        <a class="scholar-link" href="https://scholar.google.com/citations?user=tcfciuAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
                     </nav>
                 </div>
                 <section aria-labelledby="research-topics-heading" class="research-overview">
-                    <h2 id="research-topics-heading">Research by topic</h2>
-                    <p class="topic-group-title" id="methods">Statistical methods and AI</p>
-                    <div class="research-topics topic-index methods" role="group" aria-labelledby="methods">
-                        <a href="research_by_topic/res_tabular.html">
-                            <span class="topic-name">Tabular foundation models <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">When can a model pretrained on synthetic tables make reliable predictions on real data?</span>
-                        </a>
-                        <a href="research_by_topic/res_tabular.html#in-context-learning">
-                            <span class="topic-name">In-context learning <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">How do the examples a model sees at prediction time shape its estimates and their uncertainty?</span>
-                        </a>
-                        <a href="research_by_topic/res_agents.html">
-                            <span class="topic-name">AI agents <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">How can an agent tell when the evidence supports a conclusion and when to ask for more data?</span>
-                        </a>
-                        <a href="research_by_topic/res_generative.html">
-                            <span class="topic-name">Generative models <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">Using engression to learn the full distribution of an outcome given its predictors.</span>
-                        </a>
-                        <a href="research_by_topic/res_causal.html">
-                            <span class="topic-name">Reliable causal inference <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">Identification and causal-effect inference under invalid instruments, endogeneity, and hidden confounding.</span>
-                        </a>
-                        <a href="research_by_topic/res_multisource.html">
-                            <span class="topic-name">Multi-source learning <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">Combining evidence across studies and adapting to new populations with distributionally robust optimization (DRO).</span>
-                        </a>
-                        <a href="research_by_topic/res_nonstandard.html">
-                            <span class="topic-name">Nonstandard inference <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">Valid confidence statements after selection, slow nuisance estimation, and other nonregular behavior.</span>
-                        </a>
-                        <a href="research_by_topic/res_highdim.html">
-                            <span class="topic-name">High-dimensional uncertainty quantification <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">Confidence intervals and testing when parameters rival or exceed observations.</span>
-                        </a>
-                    </div>
-                    <p class="topic-group-title" id="applications">AI for Science</p>
-                    <div class="research-topics topic-index applications" role="group" aria-labelledby="applications">
-                        <a href="research_by_topic/res_ai4science.html#womens-health">
-                            <span class="topic-name">Women’s health <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">How do treatment effects vary across patient groups in gynecologic care?</span>
-                        </a>
-                        <a href="research_by_topic/res_ai4science.html#medical-foundation-models">
-                            <span class="topic-name">Medical foundation models <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">Can a model trained on patient histories adapt to a new hospital with few labeled cases?</span>
-                        </a>
-                        <a href="research_by_topic/res_ai4science.html#protein-discovery">
-                            <span class="topic-name">AI for protein discovery <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">How can genetic evidence and predicted protein structures guide the search for disease-related proteins?</span>
-                        </a>
-                        <a href="research_by_topic/res_ai4science.html#genetics-health">
-                            <span class="topic-name">Genetics and health data <span aria-hidden="true">→</span></span>
-                            <span class="topic-detail">How can we combine evidence across biobanks and hospitals when patient records cannot be shared?</span>
-                        </a>
+                    <h2 id="research-topics-heading">Research directions</h2>
+                    <div id="methods">
+                      <section class="direction-group" aria-labelledby="ai-related-research">
+                        <h3 id="ai-related-research">AI-related research directions</h3>
+                        <div class="direction-grid">
+                          <article class="direction direction-tabular">
+                            <img src="../assets/tabular.svg" width="92" height="64" alt="">
+                            <h4><a href="research_by_topic/res_tabular.html">Tabular foundation models</a></h4>
+                            <p>How do the examples in a table shape a model’s predictions and the uncertainty around them?</p>
+                          </article>
+                          <article class="direction direction-agents">
+                            <img src="../assets/agents.svg" width="92" height="64" alt="">
+                            <h4><a href="research_by_topic/res_agents.html">Reliable agents</a></h4>
+                            <p>How can we test a scientific claim when an agent chooses what to analyze and what to report?</p>
+                          </article>
+                          <article class="direction direction-science" id="applications">
+                            <img src="../assets/science.svg" width="92" height="64" alt="">
+                            <h4><a href="research_by_topic/res_ai4science.html">AI for Science</a></h4>
+                            <p>How can genetic data and AI predictions of protein structure help identify proteins that contribute to disease?</p>
+                          </article>
+                          <article class="direction direction-generative">
+                            <img src="../assets/generative.svg" width="92" height="64" alt="">
+                            <h4><a href="research_by_topic/res_generative.html">Generative models</a></h4>
+                            <p>How can we predict the full distribution of outcomes, not just the average?</p>
+                          </article>
+                        </div>
+                      </section>
+                      <section class="direction-group" aria-labelledby="statistical-foundations">
+                        <h3 id="statistical-foundations">Statistical foundations</h3>
+                        <div class="direction-grid">
+                          <article class="direction direction-causal">
+                            <img src="../assets/causal.svg" width="92" height="64" alt="">
+                            <h4><a href="research_by_topic/res_causal.html">Causal inference</a></h4>
+                            <p>How can we estimate a treatment effect when some confounders go unmeasured?</p>
+                          </article>
+                          <article class="direction direction-multisource">
+                            <img src="../assets/multisource.svg?v=2" width="92" height="64" alt="">
+                            <h4><a href="research_by_topic/res_multisource.html">Multi-source learning</a></h4>
+                            <p>How well will a model trained across several hospitals work at a new one?</p>
+                          </article>
+                          <article class="direction direction-nonstandard">
+                            <img src="../assets/nonstandard.svg?v=2" width="92" height="64" alt="">
+                            <h4><a href="research_by_topic/res_nonstandard.html">Nonstandard inference</a></h4>
+                            <p>How can we quantify uncertainty when we use the same data to select and fit a model?</p>
+                          </article>
+                          <article class="direction direction-highdim">
+                            <img src="../assets/highdim.svg?v=2" width="92" height="64" alt="">
+                            <h4><a href="research_by_topic/res_highdim.html">High-dimensional inference</a></h4>
+                            <p>Which findings can we trust when there are more variables than observations?</p>
+                          </article>
+                        </div>
+                      </section>
                     </div>
                 </section>
                 <section class="publication-section technical-reports" aria-labelledby="technical-reports-heading">
-                <h2 id="technical-reports-heading">Technical reports <span class="section-count" aria-label="19 technical reports">19 reports</span></h2>
+                <h2 id="technical-reports-heading">Technical reports <span class="section-count" aria-label="22 technical reports">22 reports</span></h2>
+                    <div class="publication-legend" aria-label="Authorship notation">
+                        <strong>Authorship notation</strong>
+                        <span><u>Name</u> supervised student</span>
+                        <span><b>#</b> equal contribution</span>
+                        <span><b>*</b> alphabetical ordering</span>
+                        <span><b>✉</b> corresponding author</span>
+                    </div>
                 <article class="publication-entry" id="tabcuq">
-                    <p><u>Shi, Y.</u>, Liu, M.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2026).<br>
+                    <p><u>Shi, Y.</u><span class="sr-only"> (supervised student)</span>, Liu, M.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2026).<br>
                     <a href="https://arxiv.org/abs/2610.39558">TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models.</a><br>
-                    Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2610.39558">arXiv:2610.39558</a>] [<a class="resource-link" href="../arxiv/TabCUQ.pdf">PDF</a>]</p>
+                    Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2610.39558">arXiv:2610.39558</a>] [<a class="resource-link" href="../arxiv/TabCUQ.pdf" aria-label="PDF — TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models">PDF</a>]</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="generalized-engression-models">
                     <p>Shen, X., <b>Guo, Z.</b>, and Bach, F. (2026).<br>
                     <a href="https://arxiv.org/abs/2610.01823">Generalized Engression Models.</a><br>
-                    Technical Report [<a class="resource-link" href="https://github.com/xwshen51/engression">Code</a>]</p>
+                    Technical Report [<a class="resource-link" href="https://github.com/xwshen51/engression" aria-label="Code — Generalized Engression Models">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Xiong, X.</u>, <b>Guo, Z.</b>, and Cai, T. (2026).<br>
-                    <a href="https://arxiv.org/abs/2609.35654">Guided Uncertainty-Aware Robust Domain Transfer.</a><br>
-                    Technical Report</p>
-                </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="engression-error-analysis">
                     <p>Chen, J., <b>Guo, Z.</b><sup>#✉</sup>, and Shen, X.<sup>#✉</sup> (2026).<br>
                     <a href="https://arxiv.org/abs/2607.27723">Error Analysis of Neural-Network-Based Engression.</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Mei, Z.</u>, Fan, Q., and <b>Guo, Z.</b> (2026).<br>
+                <article class="publication-entry" id="agent-agnostic-inference">
+                    <p>Wang, L.<sup>#</sup>, Huang, Z.<sup>#</sup>, <b>Guo, Z.</b><sup>✉</sup>, and Heng, S.<sup>✉</sup> (2026).<br>
+                    <a href="https://arxiv.org/abs/2612.30056">Agent-Agnostic Inference.</a><br>
+                    Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2612.30056">arXiv:2612.30056</a>] [<a class="resource-link" href="https://arxiv.org/pdf/2612.30056" aria-label="PDF — Agent-Agnostic Inference">PDF</a>]</p>
+                </article>
+                <article class="publication-entry" id="alignment-guided-learning">
+                    <p>Wang, Zirui, <b>Guo, Z.</b>, Wang, T., and Liu, M. (2026).<br>
+                    <a href="https://arxiv.org/abs/2612.14326">Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning.</a><br>
+                    Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2612.14326">arXiv:2612.14326</a>] [<a class="resource-link" href="https://arxiv.org/pdf/2612.14326" aria-label="PDF — Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning">PDF</a>]</p>
+                </article>
+                <article class="publication-entry" id="knives">
+                    <p>Wang, R., Xu, Z., <b>Guo, Z.</b><sup>✉</sup>, Lin, X.<sup>✉</sup>, and Liu, M.<sup>✉</sup> (2026).<br>
+                    <a href="https://arxiv.org/abs/2610.05680">Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer.</a><br>
+                    Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2610.05680">arXiv:2610.05680</a>] [<a class="resource-link" href="https://arxiv.org/pdf/2610.05680" aria-label="PDF — Instrumental Variable Analysis in Underrepresented Subpopulations Powered by Knowledge Transfer">PDF</a>]</p>
+                </article>
+                <article class="publication-entry" id="guided-robust-domain-transfer">
+                    <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, and Cai, T. (2026).<br>
+                    <a href="https://arxiv.org/abs/2609.35654">Guided Uncertainty-Aware Robust Domain Transfer.</a><br>
+                    Technical Report</p>
+                </article>
+                <article class="publication-entry" id="invalid-instruments-multiple-treatments">
+                    <p><u>Mei, Z.</u><span class="sr-only"> (supervised student)</span>, Fan, Q., and <b>Guo, Z.</b> (2026).<br>
                     <a href="https://arxiv.org/abs/2607.21481">Identification and Robust Inference for Multiple Treatments with Possibly Invalid Instruments.</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="heterogeneous-dynamics">
                     <p>Xu, S., <b>Guo, Z.</b>, Staveland, B. R., Knight, R. T., and Li, L.<sup>✉</sup> (2026).<br>
                     <a href="https://arxiv.org/abs/2604.05285">Robust Learning of Heterogeneous Dynamic Systems.</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="propensity-score-propagation">
                     <p>Heng, S.<sup>#✉</sup>, Shen, Y.<sup>#</sup>, <b>Guo, Z.</b><sup>✉</sup> (2026).<br>
                     <a href="https://arxiv.org/abs/2601.13150">Propensity Score Propagation: A General Framework for Design-Based Inference with Unknown Propensity Scores.</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Xiong, X.</u>, <b>Guo, Z.</b>, Zhu, H., Hong, C., Smoller, J. W., Cai, T., Liu, M.<sup>✉</sup> (2026).<br>
+                <article class="publication-entry" id="adversarial-predictive-transfer">
+                    <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, Zhu, H., Hong, C., Smoller, J. W., Cai, T., Liu, M.<sup>✉</sup> (2026).<br>
                     <a href="https://arxiv.org/abs/2601.11860">Adversarial Drift-Aware Predictive Transfer: Toward Durable Clinical AI.</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Koo, T.</u> and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
+                <article class="publication-entry" id="synthetic-control-weight-uncertainty">
+                    <p><u>Koo, T.</u><span class="sr-only"> (supervised student)</span> and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
                     <a href="https://arxiv.org/abs/2511.02632">Synthetic Control with Weight Uncertainty: Robust Identification and Statistical Inference.</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Zheng, M.</u>, Bonvini, M.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
+                <article class="publication-entry" id="perturbed-double-machine-learning">
+                    <p><u>Zheng, M.</u><span class="sr-only"> (supervised student)</span>, Bonvini, M.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
                     <a href="https://arxiv.org/abs/2511.01222">Perturbed Double Machine Learning: Nonstandard Inference Beyond the Parametric Length</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
-                    <p><b>Guo, Z.</b>, <u>Wang, Z.</u>, Hu, Y., and Bach, F. (2025).<br>
+                <article class="publication-entry" id="conditional-group-dro">
+                    <p><b>Guo, Z.</b>, <u>Wang, Z.</u><span class="sr-only"> (supervised student)</span>, Hu, Y., and Bach, F. (2025).<br>
                     <a href="https://arxiv.org/abs/2507.09905">Statistical Analysis of Conditional Group
                          Distributionally Robust Optimization with Cross-Entropy Loss</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Wang, Z.</u>, Liu, M., Lei, J., Bach, F.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
+                <article class="publication-entry" id="stable-pca">
+                    <p><u>Wang, Z.</u><span class="sr-only"> (supervised student)</span>, Liu, M., Lei, J., Bach, F.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
                     <a href="https://arxiv.org/abs/2505.00940">StablePCA:
                         Distributionally Robust Learning of Shared Representations from Multi-Source Data</a><br>
                     Technical Report</p>
                 </article>
 
-                <article class="publication-entry">
-                    <p><u>Gu, Y.</u>, Fang, C., Xu, Y., <b>Guo, Z.</b>, and Fan, J. (2025).<br>
+                <article class="publication-entry" id="invariant-prediction-limits">
+                    <p><u>Gu, Y.</u><span class="sr-only"> (supervised student)</span>, Fang, C., Xu, Y., <b>Guo, Z.</b>, and Fan, J. (2025).<br>
                     <a href="https://arxiv.org/abs/2501.17354">Fundamental Computational
                         Limits in Pursuing Invariant Causal Prediction and Invariance-Guided
                         Regularization</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Wang, Z.<sup>#</sup></u>, Hu, Y.<sup>#</sup>, Bühlmann, P.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2024).<br>
+                <article class="publication-entry" id="causal-invariance-learning">
+                    <p><u>Wang, Z.<sup>#</sup></u><span class="sr-only"> (supervised student)</span>, Hu, Y.<sup>#</sup>, Bühlmann, P.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2024).<br>
                     <a href="https://arxiv.org/abs/2412.11850">
                         Causal Invariance Learning via Efficient Nonconvex Optimization</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Rakshit, P.</u>, and <b>Guo, Z.</b> (2024).<br>
+                <article class="publication-entry" id="poisson-mediation">
+                    <p><u>Rakshit, P.</u><span class="sr-only"> (supervised student)</span>, and <b>Guo, Z.</b> (2024).<br>
                     <a href="https://arxiv.org/abs/2410.20671">Statistical Inference in High-dimensional Poisson Regression with Applications to Mediation Analysis</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Wang, Z.</u>, Si, N., <b>Guo, Z.</b>, and Liu, M.<sup>✉</sup> (2024).<br>
+                <article class="publication-entry" id="stable-variable-importance">
+                    <p><u>Wang, Z.</u><span class="sr-only"> (supervised student)</span>, Si, N., <b>Guo, Z.</b>, and Liu, M.<sup>✉</sup> (2024).<br>
                     <a href="https://arxiv.org/abs/2409.07380">Inference for Stable Variable Importance across Multi-source Domains via Adversarial Learning</a><br>
                     Technical Report</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Zhan, K.</u>, <u>Xiong, X.</u>, <b>Guo, Z.</b>, Cai, T., and Liu, M. (2024).<br>
+                <article class="publication-entry" id="mixture-domain-adaptation">
+                    <p><u>Zhan, K.</u><span class="sr-only"> (supervised student)</span>, <u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, Cai, T., and Liu, M. (2024).<br>
                     <a href="https://arxiv.org/abs/2407.20073">
                         Domain Adaptation Optimized for Robustness in Mixture Populations.</a><br>
                     Technical report</p>
                 </article>
-                <article class="publication-entry">
-                    <p>*Fan, Q., <b>Guo, Z.</b>, <u>Mei, Z.</u>, and Zhang, C. (2023).<br>
+                <article class="publication-entry" id="nonlinear-endogenous-effects">
+                    <p>*Fan, Q., <b>Guo, Z.</b>, <u>Mei, Z.</u><span class="sr-only"> (supervised student)</span>, and Zhang, C. (2023).<br>
                     <a href="https://arxiv.org/abs/2310.08063">
                         Inference for Nonlinear Endogenous Treatment Effects Accounting for High-Dimensional Covariate Complexity.</a><br>
                     Technical report</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="inexact-matching">
                     <p>Zhu, J., Zhang, J., <b>Guo, Z.</b>, and Heng, S.<sup>✉</sup> (2023).<br>
                     <a href="https://arxiv.org/abs/2308.02005">Randomization-Based Inference for Average Treatment Effects in Inexactly Matched Observational Studies.</a><br>
                     Technical Report</p>
@@ -239,217 +269,217 @@
 
                 <section class="publication-section published-papers" aria-labelledby="publications-heading">
                 <h2 id="publications-heading">Publications <span class="section-count" aria-label="39 publications">39 papers</span></h2>
-                <article class="publication-entry">
-                    <p><u>Xiong, X.</u>, <b>Guo, Z.</b><sup>✉</sup>, and Cai, T.<sup>✉</sup> (2026).<br>
+                    <div class="publication-legend" aria-label="Authorship notation">
+                        <strong>Authorship notation</strong>
+                        <span><u>Name</u> supervised student</span>
+                        <span><b>#</b> equal contribution</span>
+                        <span><b>*</b> alphabetical ordering</span>
+                        <span><b>✉</b> corresponding author</span>
+                    </div>
+                <article class="publication-entry" id="gart">
+                    <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b><sup>✉</sup>, and Cai, T.<sup>✉</sup> (2026).<br>
                     <a href="https://doi.org/10.1080/01621459.2026.2675620">Guided Adversarial Robust Transfer Learning with Source Mixing</a><br>
-                    <i>Journal of the American Statistical Association, 1–14. Published online September 8, 2026.</i> [<a class="resource-link" href="https://arxiv.org/abs/2309.06534">arXiv</a>] [<a class="resource-link" href="https://github.com/celehs/GART">Code</a>]</p>
+                    <i>Journal of the American Statistical Association, 1–14. Published online September 8, 2026.</i> [<a class="resource-link" href="https://arxiv.org/abs/2309.06534" aria-label="arXiv — Guided Adversarial Robust Transfer Learning with Source Mixing">arXiv</a>] [<a class="resource-link" href="https://github.com/celehs/GART" aria-label="Code — Guided Adversarial Robust Transfer Learning with Source Mixing">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Liu, Y.</u><sup>#</sup>, Liu, M.<sup>#✉</sup>, <b>Guo, Z.</b> and Cai, Tianxi. (2026).<br>
+                <article class="publication-entry" id="integrative-surrogate-regression">
+                    <p><u>Liu, Y.</u><sup>#</sup><span class="sr-only"> (supervised student)</span>, Liu, M.<sup>#✉</sup>, <b>Guo, Z.</b> and Cai, T. (2026).<br>
                     <a href="https://jmlr.org/papers/v27/23-1235.html">
                         Efficient Modeling of Surrogates to Improve Multi-source High-dimensional Integrative Regression.</a><br>
                     <i>Journal of Machine Learning Research, 27(143), 1–53.</i></p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Wang, Z.</u>, Bühlmann, P., and <b>Guo, Z.</b> (2026).<br>
+                <article class="publication-entry" id="multisource-domain-adaptation">
+                    <p><u>Wang, Z.</u><span class="sr-only"> (supervised student)</span>, Bühlmann, P., and <b>Guo, Z.</b> (2026).<br>
                     <a href="https://zijguo.github.io/arxiv/2309.02211v5.pdf">Distributionally Robust Learning for Multisource Unsupervised Domain Adaptation.</a><br>
                     <i>Annals of Statistics, 54(2), 570–596.</i></p>
                 </article>
-                <article class="publication-entry">
-                    <p><b>Guo, Z.</b>, <u>Zheng, M.</u>, and Bühlmann, P. (2026).<br>
+                <article class="publication-entry" id="invalid-instruments-nonlinear-models">
+                    <p><b>Guo, Z.</b>, <u>Zheng, M.</u><span class="sr-only"> (supervised student)</span>, and Bühlmann, P. (2026).<br>
                     <a href="https://jmlr.org/papers/v27/24-0515.html">Robustness Against Weak or Invalid Instruments: Exploring Nonlinear Treatment Models with Machine Learning</a><br>
                     <i>Journal of Machine Learning Research, 27(198), 1–67.</i></p>
                 </article>
-                <article class="publication-entry">
-                    <p>*<b>Guo, Z.</b>, <u>Yuan W.</u> and Zhang, C. (2026).<br>
+                <article class="publication-entry" id="decorrelated-local-linear">
+                    <p>*<b>Guo, Z.</b>, <u>Yuan, W.</u><span class="sr-only"> (supervised student)</span> and Zhang, C. (2026).<br>
                     <a href="https://jmlr.org/papers/v27/22-1436.html">Decorrelated Local Linear Estimator: Inference for Non-linear Effects in High-dimensional Additive Models. </a><br>
-                    <i>Journal of Machine Learning Research, 27(27), 1-79.</i>[<a class="resource-link" href="https://github.com/zijguo/HighDim-Additive-Inference">Code</a>]</p>
+                    <i>Journal of Machine Learning Research, 27(27), 1-79.</i>[<a class="resource-link" href="https://github.com/zijguo/HighDim-Additive-Inference" aria-label="Code — Decorrelated Local Linear Estimator: Inference for Non-linear Effects in High-dimensional Additive Models">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Chang, T. H.</u>, <b>Guo, Z.</b>, and Malinsky, D. (2026).<br>
+                <article class="publication-entry" id="post-selection-causal-discovery">
+                    <p><u>Chang, T. H.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, and Malinsky, D. (2026).<br>
                     <a href="https://zijguo.github.io/arxiv/2405.06763v4.pdf">Post-selection inference for causal effects after causal discovery.</a><br>
                     <i>Biometrika, 113(1), asaf073.</i></p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Scheidegger, C.</u>, <b>Guo, Z.</b>, and Bühlmann, P. (2026).<br>
+                <article class="publication-entry" id="heterogeneous-treatment-effects">
+                    <p><u>Scheidegger, C.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, and Bühlmann, P. (2026).<br>
                     <a href="https://arxiv.org/abs/2503.03530">Inference for Heterogeneous Treatment Effects with Efficient Instruments and Machine Learning</a><br>
                     <i>Electronic Journal of Statistics, 20(1), 718–770.</i></p>
                 </article>
-                <article class="publication-entry">
-                    <p><b>Guo, Z.</b><sup>#✉</sup>, Li, X.<sup>#</sup>, Han, L., and Cai Tianxi. (2025).<br>
+                <article class="publication-entry" id="federated-meta-learning">
+                    <p><b>Guo, Z.</b><sup>#✉</sup>, Li, X.<sup>#</sup>, Han, L., and Cai, T. (2025).<br>
                     <a href="https://www.tandfonline.com/doi/abs/10.1080/01621459.2024.2443246">Robust Inference for Federated Meta-Learning</a><br>
-                    <i>Journal of the American Statistical Association, 120(551), 1695-1710.</i> [<a class="resource-link" href="https://github.com/celehs/RIFL">Code</a>]</p>
+                    <i>Journal of the American Statistical Association, 120(551), 1695-1710.</i> [<a class="resource-link" href="https://github.com/celehs/RIFL" aria-label="Code — Robust Inference for Federated Meta-Learning">Code</a>]</p>
                 </article>
 
-                <article class="publication-entry">
-                    <p><u>Scheidegger, C.</u>, <b>Guo, Z.</b>, and Bühlmann, P. (2025).<br>
+                <article class="publication-entry" id="spectral-deconfounding">
+                    <p><u>Scheidegger, C.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, and Bühlmann, P. (2025).<br>
                     <a href="https://zijguo.github.io/arxiv/2312.02860v3.pdf">Spectral deconfounding for high-dimensional sparse additive models</a><br>
                     <i>ACM/IMS Journal of Data Science, 2(1), Article 1, 52 pages.</i></p>
                 </article>
 
-                <article class="publication-entry">
-                    <p>Lin, Y., <b>Guo, Z.</b>, Sun, B., and Lin, Z. (2025).<br>
-                    <a href="https://zijguo.github.io/arxiv/2310.05539v3.pdf">Testing High-Dimensional Mediation Effect with Arbitrary Exposure-Mediator Coefficients</a><br>
+                <article class="publication-entry" id="high-dimensional-mediation">
+                    <p>Lin, Y., <b>Guo, Z.</b>, Sun, B., and Lin, Z.<sup>✉</sup> (2025).<br>
+                    <a href="https://doi.org/10.1007/s11749-025-00971-z">Testing High-Dimensional Mediation Effect with Arbitrary Exposure-Mediator Coefficients</a><br>
                     <i>Test, 34(3), 530-579.</i></p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="tsci">
                     <p>Carl, D., Emmenegger, C., Bühlmann, P., and <b>Guo, Z.</b> (2025).<br>
                     <a href="https://www.jstatsoft.org/article/view/v114i07">TSCI: Two Stage Curvature Identification for Causal Inference with Invalid Instruments in R</a><br>
-                    <i>Journal of Statistical Software, 114(7), 1-21.</i> [<a class="resource-link" href="https://github.com/zijguo/TSCI">Code</a>]</p>
+                    <i>Journal of Statistical Software, 114(7), 1-21.</i> [<a class="resource-link" href="https://github.com/zijguo/TSCI" aria-label="Code — TSCI: Two Stage Curvature Identification for Causal Inference with Invalid Instruments in R">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p>*Fan, Q., <b>Guo, Z.</b>, and <u>Mei, Z.</u> (2025).<br>
+                <article class="publication-entry" id="overidentification-test">
+                    <p>*Fan, Q., <b>Guo, Z.</b>, and <u>Mei, Z.</u><span class="sr-only"> (supervised student)</span> (2025).<br>
                     <a href="https://zijguo.github.io/arxiv/2205.00171v3.pdf">A Heteroscedasticity-Robust Overidentifying Restriction Test with High-Dimensional Covariates</a><br>
                     <i>Journal of Business &amp; Economic Statistics, 43(2), 413-422.</i></p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="invalid-instruments-review">
                     <p>Kang, H., <b>Guo, Z.</b>, Liu, Z., and Small, D. (2025).<br>
                     <a href="https://zijguo.github.io/arxiv/2407.19558v1.pdf">Identification and Inference with Invalid Instruments</a><br>
                     <i>Annual Review of Statistics and Its Application, 12, 385–405.</i></p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="maximin-effects">
                     <p><b>Guo, Z.</b> (2024).<br>
                     <a href="https://zijguo.github.io/arxiv/2011.07568v4.pdf">Statistical Inference for Maximin Effects: Identifying Stable Associations across Multiple Studies</a>.<br>
-                    <i>Journal of the American Statistical Association, 119(547), 1968-1984.</i> [<a class="resource-link" href="https://github.com/zywang0701/MaximinInfer/">Code</a>]</p>
+                    <i>Journal of the American Statistical Association, 119(547), 1968-1984.</i> [<a class="resource-link" href="https://github.com/zywang0701/MaximinInfer/" aria-label="Code — Statistical Inference for Maximin Effects: Identifying Stable Associations across Multiple Studies">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Yao, M.</u>, Miller, G., Vardarajan, B., Baccarelli, A.,
+                <article class="publication-entry" id="alzheimers-alphafold">
+                    <p><u>Yao, M.</u><span class="sr-only"> (supervised student)</span>, Miller, G., Vardarajan, B., Baccarelli, A.,
                         <b>Guo, Z.</b><sup>✉</sup>, and Liu, Z.<sup>✉</sup> (2024).<br>
-                    <a href="https://zijguo.github.io/arxiv/2023.02.20.23286200v5.full.pdf">
+                    <a href="https://doi.org/10.1016/j.xgen.2024.100700">
                         Deciphering proteins in Alzheimer’s
                         disease: A new Mendelian randomization method integrated with AlphaFold3 for
                         3D structure prediction.</a><br>
                     <i>Cell Genomics, 4(12), 100700.</i></p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="genetic-relatedness-inference">
                     <p>Ma, R., <b>Guo, Z.</b>, Cai, T. T., and Li, H.<sup>✉</sup> (2024).<br>
                     <a href="https://doi.org/10.5705/ss.202021.0386">Statistical Inference for Genetic Relatedness Based on High-Dimensional Logistic Regression.</a><br>
                     <i>Statistica Sinica, 34 (2): 1023-1043.</i></p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Rakshit, P.</u>, <u>Wang, Z.</u>, Cai, T. T., and <b>Guo, Z.</b> (2024).<br>
+                <article class="publication-entry" id="sihr">
+                    <p><u>Rakshit, P.</u><span class="sr-only"> (supervised student)</span>, <u>Wang, Z.</u><span class="sr-only"> (supervised student)</span>, Cai, T. T., and <b>Guo, Z.</b> (2024).<br>
                     <a href="https://journal.r-project.org/articles/RJ-2024-028/">SIHR: Statistical Inference in High-Dimensional Linear and Logistic Regression Models.</a><br>
                     <i>The R Journal, 16(3), 27-45.</i></p>
                 </article>
-                <article class="publication-entry">
-                    <p>*Cai, T. T., <b>Guo, Z.</b> and Xia, Y. (2023).<br>
-                    <a href="https://zijguo.github.io/arxiv/2301.10392v1.pdf">Statistical Inference and Large-scale Multiple Testing for High-dimensional Regression Models</a><br>
-                    <i>Test (with discussion), 32(4), 1135-1171.</i> [<a class="resource-link" href="https://github.com/prabrishar1/SIHR">Code</a>]</p>
+                <article class="publication-entry" id="large-scale-multiple-testing">
+                    <p>*Cai, T. T., <b>Guo, Z.</b> and Xia, Y.<sup>✉</sup> (2023).<br>
+                    <a href="https://doi.org/10.1007/s11749-023-00870-1">Statistical Inference and Large-scale Multiple Testing for High-dimensional Regression Models</a><br>
+                    <i>TEST (with discussion), 32(4), 1135–1171.</i> [<a class="resource-link" href="https://doi.org/10.1007/s11749-023-00911-9" aria-label="Rejoinder — Statistical Inference and Large-scale Multiple Testing for High-dimensional Regression Models">Rejoinder</a>: <i>TEST</i>, 32(4), 1187–1194.] [<a class="resource-link" href="https://github.com/prabrishar1/SIHR" aria-label="Code — Statistical Inference and Large-scale Multiple Testing for High-dimensional Regression Models">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="invalid-instruments-searching-sampling">
                     <p><b>Guo, Z.</b> (2023).<br>
                     <a href="https://zijguo.github.io/arxiv/2104.06911v5.pdf">Causal Inference with Invalid Instruments: Post-selection Problems and A Solution Using Searching and Sampling.</a><br>
-                    <i>Journal of the Royal Statistical Society: Series B (Statistical Methodology), 85(3), 959-985.</i> [<a class="resource-link" href="https://github.com/zijguo/RobustIV">Code</a>]</p>
+                    <i>Journal of the Royal Statistical Society: Series B (Statistical Methodology), 85(3), 959-985.</i> [<a class="resource-link" href="https://github.com/zijguo/RobustIV" aria-label="Code — Causal Inference with Invalid Instruments: Post-selection Problems and A Solution Using Searching and Sampling">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p>* Cai, T. T., <b>Guo, Z.</b>, and Ma, R. (2023).<br>
+                <article class="publication-entry" id="binary-outcome-glm">
+                    <p>* Cai, T. T.<sup>✉</sup>, <b>Guo, Z.</b>, and Ma, R. (2023).<br>
                     <a href="https://zijguo.github.io/arxiv/Inference-GLM.pdf">Statistical Inference for High-Dimensional Generalized Linear Models with Binary Outcomes</a>.<br>
-                    <i>Journal of the American Statistical Association, 118 (542), 1319-1332.</i> [<a class="resource-link" href="https://github.com/prabrishar1/SIHR">Code</a>]</p>
+                    <i>Journal of the American Statistical Association, 118 (542), 1319-1332.</i> [<a class="resource-link" href="https://github.com/prabrishar1/SIHR" aria-label="Code — Statistical Inference for High-Dimensional Generalized Linear Models with Binary Outcomes">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p><u>Koo, T.</u>, Lee, Y., Small, D. S., <b>Guo, Z.</b> (2023).<br>
+                <article class="publication-entry" id="robustiv-controlfunctioniv">
+                    <p><u>Koo, T.</u><span class="sr-only"> (supervised student)</span>, Lee, Y., Small, D. S., <b>Guo, Z.</b> (2023).<br>
                     <a href="https://zijguo.github.io/arxiv/2301.04412v2.pdf">RobustIV and controlfunctionIV: Causal Inference for Linear and Nonlinear Models with Invalid Instrumental Variables</a><br>
-                    <i>Observational Studies, 9(4), 97-120.</i> [<a class="resource-link" href="https://github.com/zijguo/RobustIV">Code</a>]</p>
+                    <i>Observational Studies, 9(4), 97-120.</i> [<a class="resource-link" href="https://github.com/zijguo/RobustIV" aria-label="Code — RobustIV and controlfunctionIV: Causal Inference for Linear and Nonlinear Models with Invalid Instrumental Variables">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="surrogate-risk-prediction">
                     <p>Hou, J., <b>Guo, Z.</b>, and Cai, T. (2023).<br>
                     <a href="https://zijguo.github.io/arxiv/2105.01264v1.pdf">Surrogate Assisted Semi-supervised Inference for High Dimensional Risk Prediction</a>.<br>
                     <i>Journal of Machine Learning Research, 24(265), 1-58.</i></p>
                 </article>
-                <article class="publication-entry">
-                    <p>Wang, X., Zhou, H., · · ·, 4CE, Avillach, P.<sup>✉</sup>, <b>Guo, Z.</b><sup>✉</sup>, and Cai, T.<sup>✉</sup> (2022).<br>
-                    <a href="https://zijguo.github.io/arxiv/2022.02.03.22270410v1.full.pdf">Surv-Maximin: Robust Federated Approach to Transporting Survival Risk Prediction Models</a>.<br>
-                    <i>Journal of Biomedical Informatics, 134 (2022): 104176.</i><br></p>
+                <article class="publication-entry" id="survmaximin">
+                    <p>Wang, X., Zhang, H. G., …, 4CE, Avillach, P.<sup>#✉</sup>, <b>Guo, Z.</b><sup>#✉</sup>, and Cai, T.<sup>#✉</sup> (2022).<br>
+                    <a href="https://doi.org/10.1016/j.jbi.2022.104176">SurvMaximin: Robust Federated Approach to Transporting Survival Risk Prediction Models</a>.<br>
+                    <i>Journal of Biomedical Informatics, 134, 104176.</i><br></p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="doubly-debiased-lasso">
                     <p><b>Guo, Z.</b><sup>#✉</sup>, Ćevid, D.<sup>#</sup>, and Bühlmann, P. (2022).<br>
                     <a href="https://doi.org/10.1214/21-AOS2152">Doubly Debiased Lasso: High-Dimensional Inference under Hidden Confounding</a>.<br>
-                    <i>Annals of Statistics</i>, 50 (3), 1320 - 1347. [<a class="resource-link" href="https://github.com/zijguo/Doubly-Debiased-Lasso">Code</a>]</p>
+                    <i>Annals of Statistics</i>, 50 (3), 1320 - 1347. [<a class="resource-link" href="https://github.com/zijguo/Doubly-Debiased-Lasso" aria-label="Code — Doubly Debiased Lasso: High-Dimensional Inference under Hidden Confounding">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="nonlinear-correlation-eigenvalues">
                     <p>*<b>Guo, Z.</b> and Zhang, C. (2022).<br>
                     <a href="https://zijguo.github.io/arxiv/1904.12897v2.pdf">Extreme eigenvalues of nonlinear correlation
                         matrices with applications to additive models</a>.<br>
                     <i>Stochastic Processes and Their Applications,</i> 150, 1037-1058</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="group-inference">
                     <p><b>Guo, Z.</b>, Renaux, C., Bühlmann, P., and Cai, T. T. (2021).<br>
                     <a href="https://zijguo.github.io/arxiv/1909.01503v3.pdf">Group Inference in High Dimensions with Applications to Hierarchical Testing</a>.<br>
-                    <i>Electronic Journal of Statistics,</i> 15(2), 6633-6676. [<a class="resource-link" href="https://github.com/prabrishar1/SIHR">Code</a>]</p>
+                    <i>Electronic Journal of Statistics,</i> 15(2), 6633-6676. [<a class="resource-link" href="https://github.com/prabrishar1/SIHR" aria-label="Code — Group Inference in High Dimensions with Applications to Hierarchical Testing">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p><b>Guo, Z.</b>, <u>Rakshit, P.</u>, Herman, D., and Chen, J. (2021).<br>
+                <article class="publication-entry" id="logistic-case-probability">
+                    <p><b>Guo, Z.</b>, <u>Rakshit, P.</u><span class="sr-only"> (supervised student)</span>, Herman, D., and Chen, J. (2021).<br>
                     <a href="https://zijguo.github.io/arxiv/2012.07133v3.pdf">Inference for the Case Probability in High-dimensional Logistic Regression</a>.<br>
-                    <i>Journal of Machine Learning Research,</i> 22(254), 1-54 [<a class="resource-link" href="https://github.com/zijguo/Logistic-Model-Inference">Code</a>]</p>
+                    <i>Journal of Machine Learning Research,</i> 22(254), 1-54 [<a class="resource-link" href="https://github.com/zijguo/Logistic-Model-Inference" aria-label="Paper code — Inference for the Case Probability in High-dimensional Logistic Regression">Paper code</a>] [<a class="resource-link" href="https://github.com/prabrishar1/SIHR" aria-label="R package: SIHR — Inference for the Case Probability in High-dimensional Logistic Regression">R package: SIHR</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p>* Cai, T, Cai, T. T. and <b>Guo, Z.</b> (2021).<br>
+                <article class="publication-entry" id="individualized-treatment-effects">
+                    <p>* Cai, T.<sup>✉</sup>, Cai, T. T. and <b>Guo, Z.</b> (2021).<br>
                     <a href="https://zijguo.github.io/arxiv/1904.12891v2.pdf">Optimal Statistical Inference for Individualized Treatment Effects in High-dimensional Models</a>.<br>
-                    <i>Journal of the Royal Statistical Society: Series B,</i> 2021, 83(4): 669-719. [<a class="resource-link" href="https://github.com/zijguo/ITE">Code</a>]</p>
+                    <i>Journal of the Royal Statistical Society: Series B,</i> 2021, 83(4): 669-719. [<a class="resource-link" href="https://github.com/zijguo/ITE" aria-label="Paper code — Optimal Statistical Inference for Individualized Treatment Effects in High-dimensional Models">Paper code</a>] [<a class="resource-link" href="https://github.com/prabrishar1/SIHR" aria-label="R package: SIHR — Optimal Statistical Inference for Individualized Treatment Effects in High-dimensional Models">R package: SIHR</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p>* Cai, T. T. and <b>Guo, Z.</b> (2020).<br>
+                <article class="publication-entry" id="explained-variance">
+                    <p>* Cai, T. T. and <b>Guo, Z.</b><sup>✉</sup> (2020).<br>
                     <a href="https://zijguo.github.io/arxiv/1806.06179v2.pdf">Semi-supervised Inference for Explained Variance in High-dimensional Linear Regression and Its Applications</a>.<br>
                     <i>Journal of the Royal Statistical Society: Series B,</i> 82(2), 391-419.</p>
                 </article>
-                <article class="publication-entry">
-                    <p><b>Guo, Z.</b>, Wang, W., Cai, T. T. and Li, H. (2019).<br>
-                    <a href="https://zijguo.github.io/arxiv/1605.07244v1.pdf">Optimal Estimation of Genetic Relatedness in High-dimensional Linear Models</a>.<br>
-                    <i>Journal of the American Statistical Association</i>, 114(525), 358-369. [<a class="resource-link" href="https://github.com/prabrishar1/SIHR">Code</a>]</p>
+                <article class="publication-entry" id="genetic-relatedness-estimation">
+                    <p><b>Guo, Z.</b><sup>✉</sup>, Wang, W., Cai, T. T. and Li, H. (2019).<br>
+                    <a href="https://doi.org/10.1080/01621459.2017.1407774">Optimal Estimation of Genetic Relatedness in High-dimensional Linear Models</a>.<br>
+                    <i>Journal of the American Statistical Association</i>, 114(525), 358-369. [<a class="resource-link" href="https://github.com/prabrishar1/SIHR" aria-label="Code — Optimal Estimation of Genetic Relatedness in High-dimensional Linear Models">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="testing-endogeneity">
                     <p><b>Guo, Z.</b>, Kang, H., Cai, T. T. and Small, D. S. (2018).<br>
                     <a href="https://zijguo.github.io/arxiv/1609.06713v3.pdf">Testing Endogeneity with High Dimensional Covariates</a>.<br>
-                    <i>The Journal of Econometrics,</i> 207(1), 175-187. [<a class="resource-link" href="https://github.com/zijguo/RobustIV">Code</a>]</p>
+                    <i>The Journal of Econometrics,</i> 207(1), 175-187. [<a class="resource-link" href="https://github.com/zijguo/RobustIV" aria-label="Code — Testing Endogeneity with High Dimensional Covariates">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p><b>Guo, Z.</b>, Kang, H., Cai, T. T. and Small, D. S. (2018).<br>
-                    <a href="https://zijguo.github.io/arxiv/1603.05224v3.pdf">Confidence Intervals for Causal Effects with Invalid Instruments using Two-Stage Hard Thresholding with Voting</a>.<br>
-                    <i>Journal of the Royal Statistical Society: Series B,</i> 80(4), 793-815. [<a class="resource-link" href="https://github.com/zijguo/RobustIV">Code</a>]</p>
+                <article class="publication-entry" id="hard-thresholding-voting">
+                    <p><b>Guo, Z.</b>, Kang, H., Cai, T. T. and Small, D. S.<sup>✉</sup> (2018).<br>
+                    <a href="https://doi.org/10.1111/rssb.12275">Confidence Intervals for Causal Effects with Invalid Instruments by Using Two-Stage Hard Thresholding with Voting</a>.<br>
+                    <i>Journal of the Royal Statistical Society: Series B,</i> 80(4), 793-815. [<a class="resource-link" href="https://github.com/zijguo/RobustIV" aria-label="Code — Confidence Intervals for Causal Effects with Invalid Instruments by Using Two-Stage Hard Thresholding with Voting">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="accuracy-assessment">
                     <p>* Cai, T. T. and <b>Guo, Z.</b> (2018).<br>
                     <a href="https://zijguo.github.io/arxiv/1603.03474v2.pdf">Accuracy Assessment for High-dimensional Linear Regression</a>.<br>
                     <i>The Annals of Statistics,</i> 46(4), 1807-1836.</p>
                 </article>
-                <article class="publication-entry">
-                    <p><b>Guo, Z.</b>, Small, D. S., Gansky, S. A., and Cheng, J. (2018).<br>
+                <article class="publication-entry" id="mediation-dental-studies">
+                    <p><b>Guo, Z.</b>, Small, D. S., Gansky, S. A., and Cheng, J.<sup>✉</sup> (2018).<br>
                     <a href="https://zijguo.github.io/arxiv/1601.06294v2.pdf">Mediation Analysis for Count and Zero-Inflated Count Data without Sequential Ignorability and its Application in Dental Studies</a>.<br>
-                    <i>Journal of the Royal Statistical Society: Series C,</i> 67(2), 371-394. [<a class="resource-link" href="https://cran.r-project.org/web/packages/maczic/index.html">Code</a>]</p>
+                    <i>Journal of the Royal Statistical Society: Series C,</i> 67(2), 371-394. [<a class="resource-link" href="https://cran.r-project.org/web/packages/maczic/index.html" aria-label="Code — Mediation Analysis for Count and Zero-Inflated Count Data without Sequential Ignorability and its Application in Dental Studies">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p>Cheng J., Cheng, N. F., <b>Guo, Z.</b>, Gregorich, S., Ismail, A. I. and Gansky, S. A. (2018).<br>
+                <article class="publication-entry" id="count-mediation">
+                    <p>Cheng, J.<sup>✉</sup>, Cheng, N. F., <b>Guo, Z.</b>, Gregorich, S., Ismail, A. I. and Gansky, S. A. (2018).<br>
                     <a href="https://doi.org/10.1177/0962280216686131">Mediation Analysis for Count and Zero-Inflated Count Data</a>.<br>
-                    <i>Statistical Methods in Medical Research,</i> 27(9), 2756-2774. [<a class="resource-link" href="https://cran.r-project.org/web/packages/maczic/index.html">Code</a>]</p>
+                    <i>Statistical Methods in Medical Research,</i> 27(9), 2756-2774. [<a class="resource-link" href="https://cran.r-project.org/web/packages/maczic/index.html" aria-label="Code — Mediation Analysis for Count and Zero-Inflated Count Data">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="minimax-confidence-intervals">
                     <p>* Cai, T. T. and <b>Guo, Z.</b> (2017).<br>
                     <a href="https://zijguo.github.io/arxiv/1506.05539v2.pdf">Confidence Intervals for High-Dimensional Linear Regression: Minimax Rates and Adaptivity</a>.<br>
-                    <i>The Annals of Statistics,</i> 45(2), 615-646. [<a class="resource-link" href="https://github.com/prabrishar1/SIHR">Code</a>]</p>
+                    <i>The Annals of Statistics,</i> 45(2), 615-646. [<a class="resource-link" href="https://github.com/prabrishar1/SIHR" aria-label="Code — Confidence Intervals for High-Dimensional Linear Regression: Minimax Rates and Adaptivity">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="control-function-iv">
                     <p><b>Guo, Z.</b> and Small, D. S. (2016).<br>
                     <a href="https://zijguo.github.io/arxiv/1602.01051v1.pdf">Control Function Instrumental Variable Estimation of Nonlinear Causal Effect Models</a>.<br>
-                    <i>Journal of Machine Learning Research,</i> 17(100):1-35, 2016. [<a class="resource-link" href="https://github.com/zijguo/controlfunctionIV">Code</a>]</p>
+                    <i>Journal of Machine Learning Research,</i> 17(100):1-35, 2016. [<a class="resource-link" href="https://github.com/zijguo/controlfunctionIV" aria-label="Code — Control Function Instrumental Variable Estimation of Nonlinear Causal Effect Models">Code</a>]</p>
                 </article>
-                <article class="publication-entry">
-                    <p><b>Guo, Z.</b>, Cheng, J., Lorch, S. A., and Small, D. S. (2014).<br>
-                    <a href="https://zijguo.github.io/arxiv/1601.06288v1.pdf">Using an Instrumental Variable to Test for Unmeasured Confounding</a>.<br>
+                <article class="publication-entry" id="instrumental-variable-test">
+                    <p><b>Guo, Z.</b>, Cheng, J., Lorch, S. A., and Small, D. S.<sup>✉</sup> (2014).<br>
+                    <a href="https://doi.org/10.1002/sim.6227">Using an Instrumental Variable to Test for Unmeasured Confounding</a>.<br>
                     <i>Statistics in Medicine,</i> 33(20), 3528–3546.</p>
                 </article>
-                <article class="publication-entry">
+                <article class="publication-entry" id="boundary-value-problems">
                     <p><b>Guo, Z.</b>, Kogan, R., Qiu, H., and Strichartz, R. S. (2014).<br>
-                    <a href="https://zijguo.github.io/arxiv/1310.6463v1.pdf">Boundary value problems for a family of domains in the Sierpinski gasket</a>.<br>
+                    <a href="https://doi.org/10.1215/ijm/1436275495">Boundary value problems for a family of domains in the Sierpinski gasket</a>.<br>
                     <i>Illinois Journal of Mathematics,</i> 58(2), 497–519.</p>
                 </article>
                 </section>
-                <div class="publication-legend" aria-label="Authorship notation">
-                    <strong>Authorship notation</strong>
-                    <span><u>Name</u> supervised student</span>
-                    <span><b>#</b> equal contribution</span>
-                    <span><b>*</b> alphabetical ordering</span>
-                    <span><b>✉</b> corresponding author</span>
-                </div>
     </div>
   </main>
 

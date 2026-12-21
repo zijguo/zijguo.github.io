@@ -4,12 +4,12 @@
     <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
     <link href="../../jemdoc.css" rel="stylesheet" type="text/css">
     <title>Multi-source Learning — Infer² Lab | Zijian Guo</title>
-    <meta name="description" content="Zijian Guo’s research on multi-source learning and distributionally robust optimization (DRO) for prediction and inference across populations.">
+    <meta name="description" content="Research at Infer² Lab on multi-source learning and distributionally robust optimization (DRO) for prediction and inference across populations.">
     <link rel="canonical" href="https://zijguo.github.io/research/research_by_topic/res_multisource.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Infer² Lab">
     <meta property="og:title" content="Multi-source Learning — Infer² Lab | Zijian Guo">
-    <meta property="og:description" content="Zijian Guo’s research on multi-source learning and distributionally robust optimization (DRO) for prediction and inference across populations.">
+    <meta property="og:description" content="Research at Infer² Lab on multi-source learning and distributionally robust optimization (DRO) for prediction and inference across populations.">
     <meta property="og:url" content="https://zijguo.github.io/research/research_by_topic/res_multisource.html">
     <meta property="og:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=topics-1">
     <meta property="og:image:alt" content="Infer² Lab at Zhejiang University">
@@ -17,17 +17,19 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Multi-source Learning — Infer² Lab | Zijian Guo">
-    <meta name="twitter:description" content="Zijian Guo’s research on multi-source learning and distributionally robust optimization (DRO) for prediction and inference across populations.">
+    <meta name="twitter:description" content="Research at Infer² Lab on multi-source learning and distributionally robust optimization (DRO) for prediction and inference across populations.">
     <meta name="twitter:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=topics-1">
     <meta name="twitter:image:alt" content="Infer² Lab at Zhejiang University">
     <meta name="theme-color" content="#176b73">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../../assets/infer2-icon.svg" type="image/svg+xml">
-    <link href="../../homepage.css?v=infer2-9" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="../../homepage.css?v=3cb079a863" rel="stylesheet" type="text/css">
+  <script src="../../assets/navigation.js?v=8b9ccc1ce3" defer></script>
 
-    <link href="../../subpage.css?v=20261217" rel="stylesheet" type="text/css">
+    <link href="../../subpage.css?v=7aa78bb73d" rel="stylesheet" type="text/css">
 </head>
-<body class="topic-publications research-topic-page" style="--paper-start: 16;">
+<body class="topic-publications research-topic-page" style="--paper-start: 17;">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" data-shared-shell="true">
     <div class="shell header-inner">
@@ -37,26 +39,33 @@
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="../../index.html">Home</a>
         <a class="active" aria-current="page" href="../../research/pub.html">Research</a>
-        <a href="../../lab/">People</a>
+        <a href="../../lab/index.html">People</a>
+        <a href="../../research/pub.html#publications-heading">Publications</a>
         <a href="../../research/software.html">Software</a>
         <a href="../../research/talks.html">Talks</a>
-        <a href="../../research/conferences.html">Conferences</a>
-        <a href="../../teaching/teaching.html">Teaching</a>
-        <a href="../../blog.html">Blog</a>
-        <a class="apply-link" href="../../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+        <details class="more-nav">
+          <summary>More</summary>
+          <div class="more-links">
+            <a href="../../research/conferences.html">Conferences</a>
+            <a href="../../teaching/teaching.html">Teaching</a>
+            <a href="../../blog.html">Blog</a>
+          </div>
+        </details>
+        <a class="apply-link" href="../../index.html#join-us">Join us</a>
       </nav>
       <details class="mobile-nav">
         <summary aria-label="Navigation menu">Menu</summary>
         <nav aria-label="Mobile navigation">
           <a href="../../index.html">Home</a>
           <a class="active" aria-current="page" href="../../research/pub.html">Research</a>
-          <a href="../../lab/">People</a>
+          <a href="../../lab/index.html">People</a>
+          <a href="../../research/pub.html#publications-heading">Publications</a>
           <a href="../../research/software.html">Software</a>
           <a href="../../research/talks.html">Talks</a>
           <a href="../../research/conferences.html">Conferences</a>
           <a href="../../teaching/teaching.html">Teaching</a>
           <a href="../../blog.html">Blog</a>
-          <a class="apply-link" href="../../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+          <a class="apply-link" href="../../index.html#join-us">Join us</a>
         </nav>
       </details>
     </div>
@@ -64,18 +73,27 @@
   <main id="main">
     <div id="layout-content">
                 <div id="toptitle">
-                    <a class="topics-back" href="../pub.html#research-topics-heading"><span aria-hidden="true">←</span> All research topics</a>
+                    <a class="topics-back" href="../pub.html#research-topics-heading">All research directions</a>
                     <h1>Multi-source Learning</h1>
                 </div>
-                <div class="infoblock">
-                    <div class="blockcontent">
-                        <p class="topic-summary-paragraph">How can a model trained across several hospitals perform well at a new one? I use distributionally robust optimization (DRO) to train models for the most challenging plausible mix of patient populations. My research also covers transfer learning, federated inference, and the search for associations that remain stable across studies.</p>
-                    </div>
+                <h2 class="related-work-heading">Related work <span class="section-count" aria-label="16 related papers">16</span></h2>
+                <div class="publication-legend" aria-label="Authorship notation">
+                    <strong>Authorship notation</strong>
+                    <span><u>Name</u> supervised student</span>
+                    <span><b>#</b> equal contribution</span>
+                    <span><b>*</b> alphabetical ordering</span>
+                    <span><b>✉</b> corresponding author</span>
                 </div>
-                <h2 class="related-work-heading">Related work <span class="section-count" aria-label="15 related papers">15</span></h2>
+                <ul>
+                    <li id="alignment-guided-learning">
+                        <p>Wang, Zirui, <b>Guo, Z.</b>, Wang, T., and Liu, M. (2026).<br>
+                        <a href="https://arxiv.org/abs/2612.14326">Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning.</a><br>
+                        Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2612.14326">arXiv:2612.14326</a>] [<a class="resource-link" href="https://arxiv.org/pdf/2612.14326" aria-label="PDF — Multi-Source Domain Adaptation via Alignment-Guided Distributionally Robust Learning">PDF</a>]</p>
+                    </li>
+                </ul>
                 <ul>
                     <li>
-                        <p><u>Xiong, X.</u>, <b>Guo, Z.</b>, and Cai, T. (2026).<br>
+                        <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, and Cai, T. (2026).<br>
                         <a href="https://arxiv.org/abs/2609.35654">Guided Uncertainty-Aware Robust Domain Transfer.</a><br>
                         Technical Report</p>
                     </li>
@@ -89,42 +107,42 @@
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Xiong, X.</u>, <b>Guo, Z.</b>, Zhu, H., Hong, C., Smoller, J. W., Cai, T., Liu, M.<sup>✉</sup> (2026).<br>
+                        <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, Zhu, H., Hong, C., Smoller, J. W., Cai, T., Liu, M.<sup>✉</sup> (2026).<br>
                         <a href="https://arxiv.org/abs/2601.11860">Adversarial Drift-Aware Predictive Transfer: Toward Durable Clinical AI.</a><br>
                         Technical Report</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Xiong, X.</u>, <b>Guo, Z.</b><sup>✉</sup>, and Cai, T.<sup>✉</sup> (2026).<br>
+                        <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b><sup>✉</sup>, and Cai, T.<sup>✉</sup> (2026).<br>
                         <a href="https://doi.org/10.1080/01621459.2026.2675620">Guided Adversarial Robust Transfer Learning with Source Mixing</a><br>
-                        <i>Journal of the American Statistical Association, 1–14. Published online September 8, 2026.</i> [<a class="resource-link" href="https://arxiv.org/abs/2309.06534">arXiv</a>] [<a class="resource-link" href="https://github.com/celehs/GART">Code</a>]</p>
+                        <i>Journal of the American Statistical Association, 1–14. Published online September 8, 2026.</i> [<a class="resource-link" href="https://arxiv.org/abs/2309.06534" aria-label="arXiv — Guided Adversarial Robust Transfer Learning with Source Mixing">arXiv</a>] [<a class="resource-link" href="https://github.com/celehs/GART" aria-label="Code — Guided Adversarial Robust Transfer Learning with Source Mixing">Code</a>]</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Wang, Z.</u>, Bühlmann, P., and <b>Guo, Z.</b> (2026).<br>
+                        <p><u>Wang, Z.</u><span class="sr-only"> (supervised student)</span>, Bühlmann, P., and <b>Guo, Z.</b> (2026).<br>
                         <a href="https://zijguo.github.io/arxiv/2309.02211v5.pdf">Distributionally Robust Learning for Multisource Unsupervised Domain Adaptation.</a><br>
                         <i>Annals of Statistics, 54(2), 570–596.</i></p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Koo, T.</u> and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
+                        <p><u>Koo, T.</u><span class="sr-only"> (supervised student)</span> and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
                         <a href="https://arxiv.org/abs/2511.02632">Synthetic Control with Weight Uncertainty: Robust Identification and Statistical Inference.</a><br>
                         Technical Report</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><b>Guo, Z.</b>, <u>Wang, Z.</u>, Hu, Y., and Bach, F. (2025).<br>
+                        <p><b>Guo, Z.</b>, <u>Wang, Z.</u><span class="sr-only"> (supervised student)</span>, Hu, Y., and Bach, F. (2025).<br>
                         <a href="https://arxiv.org/abs/2507.09905">Statistical Analysis of Conditional Group Distributionally Robust Optimization with Cross-Entropy Loss.</a><br>
                         Technical Report</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Wang, Z.</u>, Liu, M., Lei, J., Bach, F.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
+                        <p><u>Wang, Z.</u><span class="sr-only"> (supervised student)</span>, Liu, M., Lei, J., Bach, F.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
                         <a href="https://arxiv.org/abs/2505.00940">StablePCA:
                             Distributionally Robust Learning of Shared Representations from Multi-Source Data</a><br>
                         Technical Report</p>
@@ -132,35 +150,35 @@
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Gu, Y.</u>, Fang, C., Xu, Y., <b>Guo, Z.</b>, and Fan, J. (2025).<br>
+                        <p><u>Gu, Y.</u><span class="sr-only"> (supervised student)</span>, Fang, C., Xu, Y., <b>Guo, Z.</b>, and Fan, J. (2025).<br>
                         <a href="https://arxiv.org/abs/2501.17354">Fundamental Computational Limits in Pursuing Invariant Causal Prediction and Invariance-Guided Regularization</a><br>
                         Technical Report</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><b>Guo, Z.</b><sup>#✉</sup>, Li, X.<sup>#</sup>, Han, L., and Cai Tianxi. (2025).<br>
+                        <p><b>Guo, Z.</b><sup>#✉</sup>, Li, X.<sup>#</sup>, Han, L., and Cai, T. (2025).<br>
                         <a href="https://www.tandfonline.com/doi/abs/10.1080/01621459.2024.2443246">Robust Inference for Federated Meta-Learning</a><br>
-                        <i>Journal of the American Statistical Association,  120(551), 1695-1710.</i> [<a class="resource-link" href="https://github.com/celehs/RIFL">Code</a>]</p>
+                        <i>Journal of the American Statistical Association,  120(551), 1695-1710.</i> [<a class="resource-link" href="https://github.com/celehs/RIFL" aria-label="Code — Robust Inference for Federated Meta-Learning">Code</a>]</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Wang, Z.<sup>#</sup></u>, Hu, Y.<sup>#</sup>, Bühlmann, P.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2024).<br>
+                        <p><u>Wang, Z.<sup>#</sup></u><span class="sr-only"> (supervised student)</span>, Hu, Y.<sup>#</sup>, Bühlmann, P.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2024).<br>
                         <a href="https://arxiv.org/abs/2412.11850">Causal Invariance Learning via Efficient Nonconvex Optimization.</a><br>
                         Technical Report</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Wang, Z.</u>, Si, N., <b>Guo, Z.</b>, and Liu, M.<sup>✉</sup> (2024).<br>
+                        <p><u>Wang, Z.</u><span class="sr-only"> (supervised student)</span>, Si, N., <b>Guo, Z.</b>, and Liu, M.<sup>✉</sup> (2024).<br>
                         <a href="https://arxiv.org/abs/2409.07380">Inference for Stable Variable Importance across Multi-source Domains via Adversarial Learning</a><br>
                         Technical Report</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Zhan, K.</u>, <u>Xiong, X.</u>, <b>Guo, Z.</b>, Cai, T., and Liu, M. (2024).<br>
+                        <p><u>Zhan, K.</u><span class="sr-only"> (supervised student)</span>, <u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, Cai, T., and Liu, M. (2024).<br>
                         <a href="https://arxiv.org/abs/2407.20073">Domain Adaptation Optimized for Robustness in Mixture Populations.</a><br>
                         Technical report</p>
                     </li>
@@ -169,23 +187,16 @@
                     <li>
                         <p><b>Guo, Z.</b> (2024).<br>
                         <a href="https://zijguo.github.io/arxiv/2011.07568v4.pdf">Statistical Inference for Maximin Effects: Identifying Stable Associations across Multiple Studies</a> .<br>
-                        <i>Journal of the American Statistical Association, 119(547), 1968-1984.</i> [<a class="resource-link" href="https://github.com/zywang0701/MaximinInfer/">Code</a>]</p>
+                        <i>Journal of the American Statistical Association, 119(547), 1968-1984.</i> [<a class="resource-link" href="https://github.com/zywang0701/MaximinInfer/" aria-label="Code — Statistical Inference for Maximin Effects: Identifying Stable Associations across Multiple Studies">Code</a>]</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p>Wang, X., Zhou, H., · · ·, 4CE, Avillach, P.<sup>✉</sup>, <b>Guo, Z.</b><sup>✉</sup>, and Cai, T.<sup>✉</sup> (2022).<br>
-                        <a href="https://zijguo.github.io/arxiv/2022.02.03.22270410v1.full.pdf">Surv-Maximin: Robust Federated Approach to Transporting Survival Risk Prediction Models</a>.<br>
-                        <i>Journal of Biomedical Informatics, 134 (2022): 104176.</i></p>
+                        <p>Wang, X., Zhang, H. G., …, 4CE, Avillach, P.<sup>#✉</sup>, <b>Guo, Z.</b><sup>#✉</sup>, and Cai, T.<sup>#✉</sup> (2022).<br>
+                        <a href="https://doi.org/10.1016/j.jbi.2022.104176">SurvMaximin: Robust Federated Approach to Transporting Survival Risk Prediction Models</a>.<br>
+                        <i>Journal of Biomedical Informatics, 134, 104176.</i></p>
                     </li>
                 </ul>
-                <div class="publication-legend" aria-label="Authorship notation">
-                    <strong>Authorship notation</strong>
-                    <span><u>Name</u> supervised student</span>
-                    <span><b>#</b> equal contribution</span>
-                    <span><b>*</b> alphabetical ordering</span>
-                    <span><b>✉</b> corresponding author</span>
-                </div>
     </div>
   </main>
 

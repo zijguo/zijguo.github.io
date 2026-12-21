@@ -23,9 +23,11 @@
     <meta name="theme-color" content="#176b73">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../../assets/infer2-icon.svg" type="image/svg+xml">
-    <link href="../../homepage.css?v=infer2-9" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="../../homepage.css?v=3cb079a863" rel="stylesheet" type="text/css">
+  <script src="../../assets/navigation.js?v=8b9ccc1ce3" defer></script>
 
-    <link href="../../subpage.css?v=topics-1" rel="stylesheet" type="text/css">
+    <link href="../../subpage.css?v=7aa78bb73d" rel="stylesheet" type="text/css">
 </head>
 <body class="topic-publications research-topic-page" style="--paper-start: 6;">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,26 +39,33 @@
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="../../index.html">Home</a>
         <a class="active" aria-current="page" href="../../research/pub.html">Research</a>
-        <a href="../../lab/">People</a>
+        <a href="../../lab/index.html">People</a>
+        <a href="../../research/pub.html#publications-heading">Publications</a>
         <a href="../../research/software.html">Software</a>
         <a href="../../research/talks.html">Talks</a>
-        <a href="../../research/conferences.html">Conferences</a>
-        <a href="../../teaching/teaching.html">Teaching</a>
-        <a href="../../blog.html">Blog</a>
-        <a class="apply-link" href="../../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+        <details class="more-nav">
+          <summary>More</summary>
+          <div class="more-links">
+            <a href="../../research/conferences.html">Conferences</a>
+            <a href="../../teaching/teaching.html">Teaching</a>
+            <a href="../../blog.html">Blog</a>
+          </div>
+        </details>
+        <a class="apply-link" href="../../index.html#join-us">Join us</a>
       </nav>
       <details class="mobile-nav">
         <summary aria-label="Navigation menu">Menu</summary>
         <nav aria-label="Mobile navigation">
           <a href="../../index.html">Home</a>
           <a class="active" aria-current="page" href="../../research/pub.html">Research</a>
-          <a href="../../lab/">People</a>
+          <a href="../../lab/index.html">People</a>
+          <a href="../../research/pub.html#publications-heading">Publications</a>
           <a href="../../research/software.html">Software</a>
           <a href="../../research/talks.html">Talks</a>
           <a href="../../research/conferences.html">Conferences</a>
           <a href="../../teaching/teaching.html">Teaching</a>
           <a href="../../blog.html">Blog</a>
-          <a class="apply-link" href="../../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+          <a class="apply-link" href="../../index.html#join-us">Join us</a>
         </nav>
       </details>
     </div>
@@ -64,51 +73,51 @@
   <main id="main">
     <div id="layout-content">
                 <div id="toptitle">
-                    <a class="topics-back" href="../pub.html#applications"><span aria-hidden="true">←</span> All applications</a>
+                    <!-- Keep old topic bookmarks working after the overview was shortened. -->
+                    <div id="womens-health" aria-hidden="true"></div>
+                    <div id="womens-health-title" aria-hidden="true"></div>
+                    <div id="genetics-health" aria-hidden="true"></div>
+                    <div id="genetics-health-title" aria-hidden="true"></div>
+                    <a class="topics-back" href="../pub.html#research-topics-heading">All research directions</a>
                     <h1>AI for Science</h1>
                 </div>
-                <section class="topic-question" id="womens-health" aria-labelledby="womens-health-title">
-                    <h2 id="womens-health-title">Women’s Health</h2>
-                    <p>Which patients are most likely to benefit from a treatment? With collaborators in gynecology, we study how to use health records to compare outcomes when patients differ in the treatments they receive and the length of follow-up.</p>
-                </section>
-                <section class="topic-question" id="medical-foundation-models" aria-labelledby="medical-foundation-models-title">
-                    <h2 id="medical-foundation-models-title">Medical Foundation Models</h2>
-                    <p>We study how models can learn from patient histories and adapt to a new hospital with few labeled cases. A central question is whether predictions and uncertainty estimates remain reliable as patient populations and clinical practice change. <a href="#clinical-transfer">Related work on clinical prediction</a></p>
-                </section>
-                <section class="topic-question" id="protein-discovery" aria-labelledby="protein-discovery-title">
-                    <h2 id="protein-discovery-title">AI for Protein Discovery</h2>
-                    <p>We use genetic evidence and AI predictions of protein structure to identify proteins that may play a role in disease. In our <a href="#protein-study">Cell Genomics study of Alzheimer’s disease</a>, we combined Mendelian randomization with structural predictions from AlphaFold 3.</p>
-                </section>
-                <section class="topic-question" id="genetics-health" aria-labelledby="genetics-health-title">
-                    <h2 id="genetics-health-title">Genetics and Health Data</h2>
-                    <p>How can researchers combine evidence across biobanks and hospitals with limited access to individual records? We use robust causal inference, federated learning, and transfer learning to study whether biomarker findings and risk predictions carry over to new populations.</p>
-                </section>
                 <h2 class="related-work-heading">Related work <span class="section-count" aria-label="5 related works">5</span></h2>
+                <div class="publication-legend" aria-label="Authorship notation">
+                    <strong>Authorship notation</strong>
+                    <span><u>Name</u> supervised student</span>
+                    <span><b>#</b> equal contribution</span>
+                    <span><b>*</b> alphabetical ordering</span>
+                    <span><b>✉</b> corresponding author</span>
+                </div>
                 <ul>
                     <li>
                         <p>Shen, X., <b>Guo, Z.</b>, and Bach, F. (2026).<br>
                         <a href="https://arxiv.org/abs/2610.01823">Generalized Engression Models.</a><br>
-                        Technical Report [<a class="resource-link" href="https://github.com/xwshen51/engression">Code</a>]</p>
+                        Technical Report [<a class="resource-link" href="https://github.com/xwshen51/engression" aria-label="Code — Generalized Engression Models">Code</a>]</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Xiong, X.</u>, <b>Guo, Z.</b>, and Cai, T. (2026).<br>
+                        <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, and Cai, T. (2026).<br>
                         <a href="https://arxiv.org/abs/2609.35654">Guided Uncertainty-Aware Robust Domain Transfer.</a><br>
                         Technical Report</p>
                     </li>
                 </ul>
                 <ul>
                     <li id="clinical-transfer">
-                        <p><u>Xiong, X.</u>, <b>Guo, Z.</b>, Zhu, H., Hong, C., Smoller, J. W., Cai, T., Liu, M.<sup>✉</sup> (2026).<br>
+                        <div id="medical-foundation-models" aria-hidden="true"></div>
+                        <div id="medical-foundation-models-title" aria-hidden="true"></div>
+                        <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, Zhu, H., Hong, C., Smoller, J. W., Cai, T., Liu, M.<sup>✉</sup> (2026).<br>
                         <a href="https://arxiv.org/abs/2601.11860">Adversarial Drift-Aware Predictive Transfer: Toward Durable Clinical AI.</a><br>
                         Technical Report</p>
                     </li>
                 </ul>
                 <ul>
                     <li id="protein-study">
-                        <p><u>Yao, M.</u>, Miller, G., Vardarajan, B., Baccarelli, A., <b>Guo, Z.</b><sup>✉</sup>, and Liu, Z.<sup>✉</sup> (2024).<br>
-                        <a href="https://zijguo.github.io/arxiv/2023.02.20.23286200v5.full.pdf">
+                        <div id="protein-discovery" aria-hidden="true"></div>
+                        <div id="protein-discovery-title" aria-hidden="true"></div>
+                        <p><u>Yao, M.</u><span class="sr-only"> (supervised student)</span>, Miller, G., Vardarajan, B., Baccarelli, A., <b>Guo, Z.</b><sup>✉</sup>, and Liu, Z.<sup>✉</sup> (2024).<br>
+                        <a href="https://doi.org/10.1016/j.xgen.2024.100700">
                             Deciphering proteins in Alzheimer’s
                             disease: A new Mendelian randomization method integrated with AlphaFold3 for 3D structure
                             prediction.</a><br>
@@ -117,18 +126,11 @@
                 </ul>
                 <ul>
                     <li>
-                        <p>Wang, X., Zhou, H., · · ·, 4CE, Avillach, P.<sup>✉</sup>, <b>Guo, Z.</b><sup>✉</sup>, and Cai, T.<sup>✉</sup> (2022).<br>
-                        <a href="https://zijguo.github.io/arxiv/2022.02.03.22270410v1.full.pdf">Surv-Maximin: Robust Federated Approach to Transporting Survival Risk Prediction Models</a>.<br>
-                        <i>Journal of Biomedical Informatics, 134 (2022): 104176.</i></p>
+                        <p>Wang, X., Zhang, H. G., …, 4CE, Avillach, P.<sup>#✉</sup>, <b>Guo, Z.</b><sup>#✉</sup>, and Cai, T.<sup>#✉</sup> (2022).<br>
+                        <a href="https://doi.org/10.1016/j.jbi.2022.104176">SurvMaximin: Robust Federated Approach to Transporting Survival Risk Prediction Models</a>.<br>
+                        <i>Journal of Biomedical Informatics, 134, 104176.</i></p>
                     </li>
                 </ul>
-                <div class="publication-legend" aria-label="Authorship notation">
-                    <strong>Authorship notation</strong>
-                    <span><u>Name</u> supervised student</span>
-                    <span><b>#</b> equal contribution</span>
-                    <span><b>*</b> alphabetical ordering</span>
-                    <span><b>✉</b> corresponding author</span>
-                </div>
     </div>
   </main>
 

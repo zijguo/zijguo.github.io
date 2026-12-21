@@ -4,12 +4,12 @@
     <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
     <link href="../../jemdoc.css" rel="stylesheet" type="text/css">
     <title>Nonstandard Inference — Infer² Lab | Zijian Guo</title>
-    <meta name="description" content="Research by Zijian Guo on uncertainty quantification when standard regularity conditions and Wald approximations fail.">
+    <meta name="description" content="Research at Infer² Lab on uncertainty quantification when standard regularity conditions and Wald approximations fail.">
     <link rel="canonical" href="https://zijguo.github.io/research/research_by_topic/res_nonstandard.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Infer² Lab">
     <meta property="og:title" content="Nonstandard Inference — Infer² Lab | Zijian Guo">
-    <meta property="og:description" content="Research by Zijian Guo on uncertainty quantification when standard regularity conditions and Wald approximations fail.">
+    <meta property="og:description" content="Research at Infer² Lab on uncertainty quantification when standard regularity conditions and Wald approximations fail.">
     <meta property="og:url" content="https://zijguo.github.io/research/research_by_topic/res_nonstandard.html">
     <meta property="og:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=topics-1">
     <meta property="og:image:alt" content="Infer² Lab at Zhejiang University">
@@ -17,17 +17,19 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Nonstandard Inference — Infer² Lab | Zijian Guo">
-    <meta name="twitter:description" content="Research by Zijian Guo on uncertainty quantification when standard regularity conditions and Wald approximations fail.">
+    <meta name="twitter:description" content="Research at Infer² Lab on uncertainty quantification when standard regularity conditions and Wald approximations fail.">
     <meta name="twitter:image" content="https://zijguo.github.io/lab/infer2-lab.png?v=topics-1">
     <meta name="twitter:image:alt" content="Infer² Lab at Zhejiang University">
     <meta name="theme-color" content="#176b73">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../../assets/infer2-icon.svg" type="image/svg+xml">
-    <link href="../../homepage.css?v=infer2-9" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="../../homepage.css?v=3cb079a863" rel="stylesheet" type="text/css">
+  <script src="../../assets/navigation.js?v=8b9ccc1ce3" defer></script>
 
-    <link href="../../subpage.css?v=20261012" rel="stylesheet" type="text/css">
+    <link href="../../subpage.css?v=7aa78bb73d" rel="stylesheet" type="text/css">
 </head>
-<body class="topic-publications" style="--paper-start: 9;">
+<body class="topic-publications research-topic-page" style="--paper-start: 9;">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" data-shared-shell="true">
     <div class="shell header-inner">
@@ -37,26 +39,33 @@
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="../../index.html">Home</a>
         <a class="active" aria-current="page" href="../../research/pub.html">Research</a>
-        <a href="../../lab/">People</a>
+        <a href="../../lab/index.html">People</a>
+        <a href="../../research/pub.html#publications-heading">Publications</a>
         <a href="../../research/software.html">Software</a>
         <a href="../../research/talks.html">Talks</a>
-        <a href="../../research/conferences.html">Conferences</a>
-        <a href="../../teaching/teaching.html">Teaching</a>
-        <a href="../../blog.html">Blog</a>
-        <a class="apply-link" href="../../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+        <details class="more-nav">
+          <summary>More</summary>
+          <div class="more-links">
+            <a href="../../research/conferences.html">Conferences</a>
+            <a href="../../teaching/teaching.html">Teaching</a>
+            <a href="../../blog.html">Blog</a>
+          </div>
+        </details>
+        <a class="apply-link" href="../../index.html#join-us">Join us</a>
       </nav>
       <details class="mobile-nav">
         <summary aria-label="Navigation menu">Menu</summary>
         <nav aria-label="Mobile navigation">
           <a href="../../index.html">Home</a>
           <a class="active" aria-current="page" href="../../research/pub.html">Research</a>
-          <a href="../../lab/">People</a>
+          <a href="../../lab/index.html">People</a>
+          <a href="../../research/pub.html#publications-heading">Publications</a>
           <a href="../../research/software.html">Software</a>
           <a href="../../research/talks.html">Talks</a>
           <a href="../../research/conferences.html">Conferences</a>
           <a href="../../teaching/teaching.html">Teaching</a>
           <a href="../../blog.html">Blog</a>
-          <a class="apply-link" href="../../index.html#join-us">Join us <span aria-hidden="true">→</span></a>
+          <a class="apply-link" href="../../index.html#join-us">Join us</a>
         </nav>
       </details>
     </div>
@@ -64,24 +73,27 @@
   <main id="main">
     <div id="layout-content">
                 <div id="toptitle">
+                    <a class="topics-back" href="../pub.html#research-topics-heading">All research directions</a>
                     <h1>Nonstandard Inference</h1>
                 </div>
-                <div class="infoblock">
-                    <div class="blockcontent">
-                        <p class="topic-summary-paragraph">Standard Wald approximations can fail after data-driven selection, for nonsmooth or optimization-defined targets, when nuisance functions are learned too slowly, or when uncertainty in an estimated design mechanism must be propagated into the final analysis. My work develops perturbation, resampling, searching, and union-based procedures that provide valid confidence statements in these nonregular settings.</p>
-                    </div>
-                </div>
                 <h2 class="related-work-heading">Related work <span class="section-count" aria-label="8 related works">8</span></h2>
+                <div class="publication-legend" aria-label="Authorship notation">
+                    <strong>Authorship notation</strong>
+                    <span><u>Name</u> supervised student</span>
+                    <span><b>#</b> equal contribution</span>
+                    <span><b>*</b> alphabetical ordering</span>
+                    <span><b>✉</b> corresponding author</span>
+                </div>
                 <ul>
                     <li>
-                        <p><u>Shi, Y.</u>, Liu, M.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2026).<br>
+                        <p><u>Shi, Y.</u><span class="sr-only"> (supervised student)</span>, Liu, M.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2026).<br>
                         <a href="https://arxiv.org/abs/2610.39558">TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models.</a><br>
-                        Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2610.39558">arXiv:2610.39558</a>] [<a class="resource-link" href="../../arxiv/TabCUQ.pdf">PDF</a>]</p>
+                        Technical Report [<a class="resource-link" href="https://arxiv.org/abs/2610.39558">arXiv:2610.39558</a>] [<a class="resource-link" href="../../arxiv/TabCUQ.pdf" aria-label="PDF — TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models">PDF</a>]</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Xiong, X.</u>, <b>Guo, Z.</b>, and Cai, T. (2026).<br>
+                        <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, and Cai, T. (2026).<br>
                         <a href="https://arxiv.org/abs/2609.35654">Guided Uncertainty-Aware Robust Domain Transfer.</a><br>
                         Technical Report</p>
                     </li>
@@ -95,21 +107,21 @@
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Chang, T. H.</u>, <b>Guo, Z.</b>, and Malinsky, D. (2026).<br>
+                        <p><u>Chang, T. H.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b>, and Malinsky, D. (2026).<br>
                         <a href="https://zijguo.github.io/arxiv/2405.06763v4.pdf">Post-selection inference for causal effects after causal discovery.</a><br>
                         <i>Biometrika, 113(1), asaf073.</i></p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><b>Guo, Z.</b><sup>#✉</sup>, Li, X.<sup>#</sup>, Han, L., and Cai Tianxi. (2025).<br>
+                        <p><b>Guo, Z.</b><sup>#✉</sup>, Li, X.<sup>#</sup>, Han, L., and Cai, T. (2025).<br>
                         <a href="https://www.tandfonline.com/doi/abs/10.1080/01621459.2024.2443246">Robust Inference for Federated Meta-Learning</a><br>
-                        <i>Journal of the American Statistical Association, 120(551), 1695-1710.</i> [<a class="resource-link" href="https://github.com/celehs/RIFL">Code</a>]</p>
+                        <i>Journal of the American Statistical Association, 120(551), 1695-1710.</i> [<a class="resource-link" href="https://github.com/celehs/RIFL" aria-label="Code — Robust Inference for Federated Meta-Learning">Code</a>]</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
-                        <p><u>Zheng, M.</u>, Bonvini, M.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
+                        <p><u>Zheng, M.</u><span class="sr-only"> (supervised student)</span>, Bonvini, M.<sup>✉</sup>, and <b>Guo, Z.</b><sup>✉</sup> (2025).<br>
                         <a href="https://arxiv.org/abs/2511.01222">Perturbed Double Machine Learning: Nonstandard Inference Beyond the Parametric Length</a><br>
                         Technical Report</p>
                     </li>
@@ -118,23 +130,16 @@
                     <li>
                         <p><b>Guo, Z.</b> (2024).<br>
                         <a href="https://zijguo.github.io/arxiv/2011.07568v4.pdf">Statistical Inference for Maximin Effects: Identifying Stable Associations across Multiple Studies</a>.<br>
-                        <i>Journal of the American Statistical Association, 119(547), 1968-1984.</i> [<a class="resource-link" href="https://github.com/zywang0701/MaximinInfer/">Code</a>]</p>
+                        <i>Journal of the American Statistical Association, 119(547), 1968-1984.</i> [<a class="resource-link" href="https://github.com/zywang0701/MaximinInfer/" aria-label="Code — Statistical Inference for Maximin Effects: Identifying Stable Associations across Multiple Studies">Code</a>]</p>
                     </li>
                 </ul>
                 <ul>
                     <li>
                         <p><b>Guo, Z.</b> (2023).<br>
                         <a href="https://zijguo.github.io/arxiv/2104.06911v5.pdf">Causal Inference with Invalid Instruments: Post-selection Problems and A Solution Using Searching and Sampling.</a><br>
-                        <i>Journal of the Royal Statistical Society: Series B (Statistical Methodology), 85(3), 959-985.</i> [<a class="resource-link" href="https://github.com/zijguo/RobustIV">Code</a>]</p>
+                        <i>Journal of the Royal Statistical Society: Series B (Statistical Methodology), 85(3), 959-985.</i> [<a class="resource-link" href="https://github.com/zijguo/RobustIV" aria-label="Code — Causal Inference with Invalid Instruments: Post-selection Problems and A Solution Using Searching and Sampling">Code</a>]</p>
                     </li>
                 </ul>
-                <div class="publication-legend" aria-label="Authorship notation">
-                    <strong>Authorship notation</strong>
-                    <span><u>Name</u> supervised student</span>
-                    <span><b>#</b> equal contribution</span>
-                    <span><b>*</b> alphabetical ordering</span>
-                    <span><b>✉</b> corresponding author</span>
-                </div>
     </div>
   </main>
 
