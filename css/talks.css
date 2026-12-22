@@ -14,6 +14,8 @@
 .talks-page #layout-content .talk-topic:first-of-type > h2 { margin-top: 0; }
 .talks-page #layout-content .talk-topic > h2,
 .talks-page .talk-entry,
+.talks-page .talk-entry h3[id],
+.talks-page .talk-entry h3 span[id],
 .talks-page #pku-2026 { scroll-margin-top: 110px; }
 
 .talks-page .talk-entry {
@@ -54,7 +56,16 @@
   font-weight: 600;
 }
 
-@media (max-width: 680px) {
+.talks-page #layout-content [aria-labelledby="short-courses"] .talk-resource {
+  font-size: max(.8rem, 15px) !important;
+  line-height: 1.4 !important;
+  letter-spacing: normal;
+  text-transform: none;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+  text-decoration-color: #96b9b7;
+}
+@media (max-width: 850px) {
   .talks-page .talk-topic-nav { gap: 10px 20px; }
   .talks-page .talk-entry { padding: 20px 0; }
   .talks-page .talk-entry-heading { display: block; }

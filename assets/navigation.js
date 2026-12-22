@@ -32,23 +32,7 @@
     window.addEventListener('hashchange', revealContribution);
   }
 
-  // Research and Publications are two destinations in the same document.
   if (document.body.classList.contains('publications-page')) {
-    // The single-file preview shortens same-page links to just the fragment.
-    const links = header.querySelectorAll('a[href$="/pub.html"], a[href$="#publications-heading"]');
-    const markSection = () => {
-      const inPublications = document.querySelector('.published-papers :target');
-      for (const link of links) {
-        const current = Boolean(link.hash) === Boolean(inPublications);
-        link.classList.toggle('active', current);
-        if (current) link.setAttribute('aria-current', inPublications ? 'location' : 'page');
-        else link.removeAttribute('aria-current');
-      }
-    };
-    markSection();
-    window.addEventListener('hashchange', markSection);
-    window.addEventListener('pageshow', markSection);
-
     // Share a permanent public URL, never a local file path or a preview address.
     const base = document.querySelector('link[rel="canonical"]')?.href
       || 'https://zijguo.github.io/research/pub.html';
