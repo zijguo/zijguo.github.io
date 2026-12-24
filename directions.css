@@ -1,4 +1,4 @@
-/* Shared topic links on the homepage and Research page. */
+/* Research directories on the homepage and Research page. */
 .home-topics .row-heading, #layout-content #research-topics-heading {
   margin-bottom: clamp(20px, 2vw, 28px);
 }
@@ -21,9 +21,10 @@
   position: relative;
   display: grid;
   grid-template-columns: clamp(46px, 4.2vw, 56px) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
   align-items: center;
-  column-gap: clamp(14px, 1.4vw, 20px);
-  padding: clamp(13px, 1.2vw, 17px) 0;
+  gap: 5px clamp(14px, 1.4vw, 20px);
+  padding: clamp(18px, 1.65vw, 24px) 0;
 }
 .direction + .direction { border-top: 1px solid var(--line); }
 .direction img {
@@ -46,6 +47,14 @@
   text-decoration: none;
 }
 .direction a::after { content: ""; position: absolute; inset: 0; }
+.direction .topic-summary, #layout-content .direction .topic-summary {
+  grid-column: 2;
+  align-self: start;
+  margin: 0;
+  color: #365460;
+  font: 400 max(18px, .9rem)/1.5 var(--sans);
+  text-wrap: pretty;
+}
 .direction a:is(:hover, :focus-visible), #layout-content .direction a:is(:hover, :focus-visible) {
   color: #113d48;
   text-decoration: underline 1px currentColor;
@@ -54,7 +63,7 @@
 .direction:has(a:focus-visible) { outline: 2px solid #136972; outline-offset: 3px; }
 .direction:has(a:focus-visible) a { outline: none; }
 
-/* Keep opposite rows aligned if a topic name wraps. */
+/* Keep opposite rows aligned even when summaries have different lengths. */
 @supports (grid-template-rows: subgrid) {
   @media (min-width: 861px) {
     #methods { grid-template-rows: auto repeat(4, auto); row-gap: 0; }
@@ -67,9 +76,22 @@
   #methods { grid-template-columns: minmax(0, 1fr); }
   .direction h4, #layout-content .direction h4 { font-size: 1.18rem !important; }
 }
+@media (max-width: 580px) {
+  .direction { row-gap: 9px; }
+  .direction .topic-summary, #layout-content .direction .topic-summary { grid-column: 1 / -1; }
+}
 @media (max-width: 480px) {
   .direction { grid-template-columns: clamp(38px, 11vw, 46px) minmax(0, 1fr); column-gap: 10px; }
   .direction h4, #layout-content .direction h4 {
     font-size: clamp(1.05rem, 5.6vw, 1.18rem) !important;
   }
+}
+
+/* The same summary introduces the papers on each individual topic page. */
+.research-topic-page #toptitle .topic-summary {
+  max-width: 72ch;
+  margin: 18px 0 0;
+  color: #365460;
+  font: 400 1rem/1.55 var(--sans);
+  text-wrap: pretty;
 }
