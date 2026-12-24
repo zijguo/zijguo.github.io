@@ -63,7 +63,7 @@
 .group-page #layout-content > h2[id], .group-page .student-card[id] { scroll-margin-top: 105px; }
 .group-page .student-card:target { outline: 2px solid var(--green); outline-offset: 4px; }
 .group-page .student-card:target .student-name { color: var(--green-2); }
-.group-page #phd-students + .student-grid .student-info { justify-content: flex-start; }
+.group-page :is(#phd-students, #alumni) + .student-grid .student-info { justify-content: flex-start; }
 .group-page #phd-students + .student-grid .student-desc { text-wrap: balance; }
 .student-projects { display: flex; flex-wrap: wrap; column-gap: 18px; justify-content: center; }
 .group-page .student-info .student-work {
