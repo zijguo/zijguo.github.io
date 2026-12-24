@@ -16,8 +16,8 @@
 }
 
 * { box-sizing: border-box; }
-/* 21px at the default browser size; scale with the reader's preferences. */
-html { font-size: 131.25%; scroll-behavior: smooth; }
+/* 23px on desktop and 21px on phones at the default browser text size. */
+html { font-size: 143.75%; scroll-behavior: smooth; }
 body {
   margin: 0;
   color: var(--ink);
@@ -43,12 +43,19 @@ img { display: block; max-width: 100%; }
 .site-header .wordmark {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   flex: none;
   color: #104c55;
   text-decoration: none;
   font: 600 1.4rem/1.1 var(--serif);
   letter-spacing: -.035em;
+}
+.lab-infinity {
+  flex: none;
+  color: #b5700d;
+  font: 400 66px/.52 "Times New Roman", Times, serif;
+  letter-spacing: 0;
+  padding-bottom: .12em;
 }
 .site-header .wordmark img { display: block; width: 176px; height: auto; }
 .site-header a:hover { border-bottom: 0; }
@@ -94,7 +101,8 @@ img { display: block; max-width: 100%; }
 .lab-heading h1 img { width: 4em; height: auto; margin-left: -.04em; }
 .lab-name { white-space: nowrap; }
 #opportunities-heading img { display: inline-block; width: 4em; height: auto; vertical-align: -.06em; }
-.site-footer .footer-name a { display: block; width: fit-content; }
+.site-footer .footer-name a { display: flex; align-items: center; gap: 9px; width: fit-content; text-decoration: none; }
+.site-footer .lab-infinity { font-size: 55px; color: #ffd182; }
 .site-footer .footer-name img { width: 146px; height: auto; }
 .site-footer .footer-name a:hover { opacity: .86; border: 0; }
 
@@ -127,7 +135,7 @@ img { display: block; max-width: 100%; }
 .campus span { display: inline-flex; align-items: center; gap: 12px; }
 .campus span::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: #efbf72; }
 .lab-stage h1 { margin: 24px 0; }
-.lab-stage h1 img { width: clamp(13rem, 69cqi, 17.5rem); height: auto; }
+.lab-stage h1 img { width: clamp(273px, 69cqi, 368px); height: auto; }
 .lab-tagline {
   margin: 0;
   color: #fff;
@@ -140,7 +148,7 @@ img { display: block; max-width: 100%; }
   max-width: 50ch;
   margin: 20px 0 0;
   color: #cfe1e5;
-  font: 400 clamp(.9rem, 1.41vw, .99rem)/1.52 var(--sans);
+  font: 400 clamp(.9rem, 1.55vw, .99rem)/1.52 var(--sans);
   text-wrap: pretty;
 }
 .lab-illustration {
@@ -421,7 +429,7 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
 }
 
 @media (max-width: 680px) {
-  html { font-size: 118.75%; }
+  html { font-size: 131.25%; }
   .shell { width: min(100% - 32px, 560px); }
   .header-inner { min-height: 66px; }
   h1 { font-size: clamp(4rem, 23vw, 6.8rem); }
@@ -481,7 +489,9 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
 
 }
 @media (max-width: 720px) {
-  .site-header .wordmark img { width: 145px; }
+  .site-header .wordmark { gap: 7px; min-height: 44px; }
+  .site-header .lab-infinity { font-size: clamp(46px, 14vw, 55px); }
+  .site-header .wordmark img { width: clamp(112px, 37vw, 145px); }
   .team-layout { gap: 20px; }
   .investigator-layout { grid-template-columns: min(31%, 145px) minmax(0, 1fr); gap: 22px 18px; }
   .investigator-photo { aspect-ratio: 2/3; }
@@ -508,7 +518,7 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
   .lab-stage { grid-template-columns: minmax(0, 1fr); padding-block: 38px 12px; row-gap: 20px; }
   .lab-copy { width: min(100%, 560px); justify-self: center; }
   .lab-stage h1 { margin-block: 20px; }
-  .lab-stage h1 img { width: min(68cqi, 16rem); }
+  .lab-stage h1 img { width: min(68cqi, 336px); }
   .lab-tagline { font-size: clamp(1.12rem, 7.47cqi, 1.8rem); }
   .lab-introduction { margin-top: 16px; font-size: max(.96rem, 17px); }
   .lab-illustration { width: min(100%, 490px); justify-self: center; }
@@ -517,6 +527,9 @@ h1 { margin: 0; color: var(--ink); font: 500 clamp(4.25rem, 8vw, 7.2rem)/.94 var
 }
 @media (max-width: 720px) {
   .row-heading { margin-bottom: 22px; }
+}
+@media (max-width: 680px) {
+  .lab-stage h1 img { max-width: 304px; }
 }
 @media (max-width: 480px) {
   .portraits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
