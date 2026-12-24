@@ -42,7 +42,7 @@
   letter-spacing: .1em;
   text-transform: uppercase;
 }
-#pi-role::after { display: none; }
+#layout-content #pi-role::after { display: none; }
 #layout-content #pi-name {
   margin: 0 0 9px;
   font: 500 1.6rem/1.16 var(--serif);
@@ -63,6 +63,9 @@
 .group-page #layout-content > h2[id], .group-page .student-card[id] { scroll-margin-top: 105px; }
 .group-page .student-card:target { outline: 2px solid var(--green); outline-offset: 4px; }
 .group-page .student-card:target .student-name { color: var(--green-2); }
+.group-page #phd-students + .student-grid .student-info { justify-content: flex-start; }
+.group-page #phd-students + .student-grid .student-desc { text-wrap: balance; }
+.student-projects { display: flex; flex-wrap: wrap; column-gap: 18px; justify-content: center; }
 .group-page .student-info .student-work {
   align-self: center;
   margin-top: 10px;

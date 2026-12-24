@@ -29,6 +29,7 @@
   <script src="../assets/navigation.js?v=96c1de27d6" defer></script>
 
     <link href="../subpage.css?v=35f0ad6f27" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="../software.css?v=b8f1f65be9">
 </head>
 <body class="software-page">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -71,314 +72,231 @@
   </header>
   <main id="main">
     <div id="layout-content">
-                <div id="toptitle">
-                    <h1>Software</h1>
-                </div>
-                <div class="infoblock">
-                    <div class="blockcontent">
-                        <p>This page includes the following Python and R packages</p>
-                        <ul>
-                            <li>
-                                <p><a href="#engression">engression: generalized distributional regression in Python.</a></p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p><a href="#GART">GART: guided adversarial robust transfer learning with source mixing.</a></p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p><a href="#robustiv">RobustIV: robust causal inference with Possibly Invalid Instruments.</a></p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p><a href="#SIHR">SIHR: statistical inference in high-dimensional regression.</a></p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p><a href="#TSCI">TSCI: two stage curvature identification with machine learning.</a></p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p><a href="#controlfunctionIV">controlfunctionIV: control function method with possibly invalid instruments.</a></p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p><a href="#MaximinInfer">MaximinInfer: inference for maximin effects in high-dimensional settings.</a></p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p><a href="#DLL">DLL: inference for function derivative in high-dimensional additive models.</a></p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p><a href="#DDL">DDL: inference for regression parameters in high-dimensional models with hidden confounders.</a></p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p><a href="#maczic">maczic: mediation analysis for count and zero-inflated count data.</a></p>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                <h2 id="engression">engression: Generalized Engression Models</h2>
-                <ul>
-                    <li>
-                        <p>Description: Generalized Engression Models estimate conditional distributions for continuous, binary, categorical, ordinal, ranking, and mixed-type outcomes. The method is implemented in the Python package engression.</p>
-                    </li>
-                    <li>
-                        <p>Python package and examples: <a href="https://github.com/xwshen51/engression" target="_blank" rel="noopener noreferrer">engression on GitHub</a>.</p>
-                    </li>
-                </ul>
-                <div class="software-references">
-                    <div class="software-reference">
-                        <p>Shen, X., <b>Guo, Z.</b>, and Bach, F. (2026).<br>
-                        <a href="https://arxiv.org/abs/2610.01823">Generalized Engression Models</a>.<br>
-                        Technical Report, arXiv:2610.01823. <a class="resource-link" href="pub.html#generalized-engression-models" aria-label="Paper details — Generalized Engression Models">Paper details</a></p>
-                    </div>
-                </div>
-                <h2 id="GART">GART: Guided Adversarial Robust Transfer Learning with Source Mixing</h2>
-                <ul>
-                    <li>
-                        <p>Description: GART learns prediction models from limited target data and multiple heterogeneous source populations using guided adversarial source mixing.</p>
-                    </li>
-                    <li>
-                        <p>R package and examples: <a href="https://github.com/celehs/GART" target="_blank" rel="noopener noreferrer">GART on GitHub</a>.</p>
-                    </li>
-                </ul>
-                <div class="software-references">
-                    <div class="software-reference">
-                        <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b><sup>✉</sup>, and Cai, T.<sup>✉</sup> (2026).<br>
-                        <a href="https://doi.org/10.1080/01621459.2026.2675620">Guided Adversarial Robust Transfer Learning with Source Mixing</a>.<br>
-                        <i>Journal of the American Statistical Association,</i> 1–14. Published online September 8, 2026. [<a class="resource-link" href="https://arxiv.org/abs/2309.06534" aria-label="arXiv — Guided Adversarial Robust Transfer Learning with Source Mixing">arXiv</a>] <a class="resource-link" href="pub.html#gart" aria-label="Paper details — Guided Adversarial Robust Transfer Learning with Source Mixing">Paper details</a></p>
-                    </div>
-                </div>
-                <h2 id="robustiv">RobustIV: Robust Instrumental Variable Methods in Linear Models</h2>
-                <ul>
-                    <li>
-                        <p>Description: RobustIV provides TSHT (Guo et al., 2018) and SearchingSampling (Guo, 2023) for estimating treatment effects with possibly invalid instruments. It also implements a test for endogeneity with high-dimensional covariates (Guo et al., 2018).</p>
-                    </li>
-                </ul>
-                <ul>
-                    <li>
-                        <p>GitHub repository: <a href="https://github.com/zijguo/RobustIV" target="_blank" rel="noopener noreferrer">RobustIV</a>, R package: <a href="https://cran.r-project.org/web/packages/RobustIV/index.html" target="_blank" rel="noopener noreferrer">RobustIV on CRAN</a>.<br></p>
-                    </li>
-                </ul>
-                <ul>
-                    <li>
-                        <p>Paper reference<br></p>
-                    </li>
-                </ul>
-                <div class="software-references">
-                    <div class="software-reference">
-                        <p><b>Guo, Z.</b>, Kang, H., Cai, T. T. and Small, D. S.<sup>✉</sup> (2018).<br>
-                        <a href="https://doi.org/10.1111/rssb.12275">Confidence Intervals for Causal Effects with Invalid Instruments by Using Two-Stage Hard Thresholding with Voting</a>.<br>
-                        <i>Journal of the Royal Statistical Society: Series B,</i> 80(4), 793-815. <a class="resource-link" href="pub.html#hard-thresholding-voting" aria-label="Paper details — Confidence Intervals for Causal Effects with Invalid Instruments by Using Two-Stage Hard Thresholding with Voting">Paper details</a></p>
-                    </div>
-                    <div class="software-reference">
-                        <p><b>Guo, Z.</b> (2023).<br>
-                        <a href="https://zijguo.github.io/arxiv/2104.06911v5.pdf">Causal Inference with Invalid Instruments: Post-selection Problems and A Solution Using Searching and Sampling.</a><br>
-                        <i>Journal of the Royal Statistical Society: Series B,</i> 85(3), 959–985. <a class="resource-link" href="pub.html#invalid-instruments-searching-sampling" aria-label="Paper details — Causal Inference with Invalid Instruments: Post-selection Problems and A Solution Using Searching and Sampling">Paper details</a></p>
-                    </div>
-                    <div class="software-reference">
-                        <p><b>Guo, Z.</b>, Kang, H., Cai, T. T. and Small, D. S. (2018).<br>
-                        <a href="https://zijguo.github.io/arxiv/1609.06713v3.pdf">Testing Endogeneity with High Dimensional Covariates</a>.<br>
-                        <i>The Journal of Econometrics,</i> 207(1), 175-187. <a class="resource-link" href="pub.html#testing-endogeneity" aria-label="Paper details — Testing Endogeneity with High Dimensional Covariates">Paper details</a></p>
-                    </div>
-                </div>
-                <h2 id="SIHR">SIHR: Statistical Inference in High Dimensional Regression</h2>
-                <ul>
-                    <li>
-                        <p>Description: Inference procedures in the high-dimensional setting for (1) linear functionals in generalized linear regression ('Cai et al.&rsquo; (2019), 'Guo et al.&rsquo; (2020) , 'Cai et al.&rsquo; (2021)), (2) individual treatment effects in generalized linear regression, (3) quadratic functionals in generalized linear regression ('Guo et al.&rsquo; (2019)).</p>
-                    </li>
-                </ul>
-                <ul>
-                    <li>
-                        <p>GitHub repository: <a href="https://github.com/prabrishar1/SIHR" target="_blank" rel="noopener noreferrer">SIHR</a>, R package: <a href="https://cran.r-project.org/web/packages/SIHR/index.html" target="_blank" rel="noopener noreferrer">SIHR on CRAN</a>.</p>
-                    </li>
-                </ul>
-                <ul>
-                    <li>
-                        <p>Paper reference<br></p>
-                    </li>
-                </ul>
-                <div class="software-references">
-                    <div class="software-reference">
-                        <p>* Cai, T.<sup>✉</sup>, Cai, T. T. and <b>Guo, Z.</b> (2021).<br>
-                        <a href="https://zijguo.github.io/arxiv/1904.12891v2.pdf">Optimal Statistical Inference for Individualized Treatment Effects in High-dimensional Models</a>.<br>
-                        <i>Journal of the Royal Statistical Society: Series B,</i> 2021, 83(4): 669-719. <a class="resource-link" href="pub.html#individualized-treatment-effects" aria-label="Paper details — Optimal Statistical Inference for Individualized Treatment Effects in High-dimensional Models">Paper details</a></p>
-                    </div>
-                </div>
-                <div class="software-references">
-                    <div class="software-reference">
-                        <p><b>Guo, Z.</b>, <u>Rakshit, P.</u><span class="sr-only"> (supervised student)</span>, Herman, D., and Chen, J. (2021).<br>
-                        <a href="https://zijguo.github.io/arxiv/2012.07133v3.pdf">Inference for the Case Probability in High-dimensional Logistic Regression</a>.<br>
-                        <i>Journal of Machine Learning Research,</i> 22(254), 1-54 <a class="resource-link" href="pub.html#logistic-case-probability" aria-label="Paper details — Inference for the Case Probability in High-dimensional Logistic Regression">Paper details</a></p>
-                    </div>
-                </div>
-                <div class="software-references">
-                    <div class="software-reference">
-                        <p><b>Guo, Z.</b>, Renaux, C., Bühlmann, P., and Cai, T. T. (2021).<br>
-                        <a href="https://zijguo.github.io/arxiv/1909.01503v3.pdf">Group Inference in High Dimensions with Applications to Hierarchical Testing</a>.<br>
-                        <i>Electronic Journal of Statistics,</i> 15(2), 6633-6676. <a class="resource-link" href="pub.html#group-inference" aria-label="Paper details — Group Inference in High Dimensions with Applications to Hierarchical Testing">Paper details</a></p>
-                    </div>
-                </div>
-                <div class="software-references">
-                    <div class="software-reference">
-                        <p>Ma, R., <b>Guo, Z.</b>, Cai, T. T., and Li, H.<sup>✉</sup> (2024).<br>
-                        <a href="https://doi.org/10.5705/ss.202021.0386">Statistical Inference for Genetic Relatedness Based on High-Dimensional Logistic Regression</a>.<br>
-                        <i>Statistica Sinica,</i> 34(2), 1023–1043. <a class="resource-link" href="pub.html#genetic-relatedness-inference" aria-label="Paper details — Statistical Inference for Genetic Relatedness Based on High-Dimensional Logistic Regression">Paper details</a></p>
-                    </div>
-                </div>
+        <header class="package-heading">
+          <h1>Software</h1>
+          <a href="#packages">Browse all packages <span aria-hidden="true">↓</span></a>
+        </header>
 
-                <h2 id="TSCI">TSCI: Tools for Causal Inference with Possibly Invalid Instrumental Variables</h2>
-                        <ul>
-                            <li>
-                                <p>Description: Two stage curvature identification with machine learning for causal inference with weak or possibly invalid instrumental variables. Based on Guo, Zheng, and Bühlmann (2026), &ldquo;<a href="https://jmlr.org/papers/v27/24-0515.html">Robustness Against Weak or Invalid Instruments: Exploring Nonlinear Treatment Models with Machine Learning</a>&rdquo;.</p>
-                            </li>
-                            <li>
-                                <p>GitHub repository: <a href="https://github.com/zijguo/TSCI" target="_blank" rel="noopener noreferrer">TSCI</a>, R package: <a href="https://cran.r-project.org/web/packages/TSCI/index.html" target="_blank" rel="noopener noreferrer">TSCI on CRAN</a>.</p>
-                            </li>
-                            <li>
-                                <p>Paper reference</p>
-                            </li>
-                        </ul>
-                        <div class="software-references">
-                            <div class="software-reference">
-                                <p><b>Guo, Z.</b>, <u>Zheng, M.</u><span class="sr-only"> (supervised student)</span>, and Bühlmann, P. (2026).<br>
-                                <a href="https://jmlr.org/papers/v27/24-0515.html">Robustness Against Weak or Invalid Instruments: Exploring Nonlinear Treatment Models with Machine Learning</a>.<br>
-                                <i>Journal of Machine Learning Research,</i> 27(198), 1–67. <a class="resource-link" href="pub.html#invalid-instruments-nonlinear-models" aria-label="Paper details — Robustness Against Weak or Invalid Instruments: Exploring Nonlinear Treatment Models with Machine Learning">Paper details</a></p>
-                            </div>
-                        </div>
-                        <h2 id="controlfunctionIV">controlfunctionIV: Control Function Methods with Possibly Invalid Instrumental Variables</h2>
-                        <ul>
-                            <li>
-                                <p>Description: Inference with control function methods for nonlinear outcome models when the model is known ('Guo and Small&rsquo; (2016)) and when unknown but semiparametric ('Li and Guo&rsquo; (2020)), using the Control Function method and the SpotIV method.</p>
-                            </li>
-                            <li>
-                                <p>GitHub repository: <a href="https://github.com/zijguo/controlfunctionIV" target="_blank" rel="noopener noreferrer">controlfunctionIV</a>, R package: <a href="https://cran.r-project.org/web/packages/controlfunctionIV/index.html" target="_blank" rel="noopener noreferrer">controlfunctionIV on CRAN</a> .</p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p>Paper reference</p>
-                            </li>
-                        </ul>
-                        <div class="software-references">
-                            <div class="software-reference">
-                                <p><b>Guo, Z.</b> and Small, D. S. (2016).<br>
-                                <a href="https://zijguo.github.io/arxiv/1602.01051v1.pdf">Control Function Instrumental Variable Estimation of Nonlinear Causal Effect Models</a>.<br>
-                                <i>Journal of Machine Learning Research,</i> 17(100):1-35, 2016. <a class="resource-link" href="pub.html#control-function-iv" aria-label="Paper details — Control Function Instrumental Variable Estimation of Nonlinear Causal Effect Models">Paper details</a></p>
-                            </div>
-                            <div class="software-reference">
-                                <p>Li, S. and <b>Guo, Z. (2020).</b><br>
-                                <a href="https://zijguo.github.io/arxiv/2010.09922v2.pdf">Causal Inference for Nonlinear Outcome Models with Possibly Invalid Instrumental Variables</a>.<br>
-                                Technical Report</p>
-                            </div>
-                        </div>
-                        <h2 id="MaximinInfer">MaximinInfer</h2>
-                        <ul>
-                            <li>
-                                <p>Description: MaximinInfer is a package that implements the sampling and aggregation method for the covariate shift maximin effect, which was proposed in Guo (2024). It constructs the confidence interval for any linear combination of the high-dimensional maximin effect.</p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p>GitHub repository: <a href="https://github.com/zywang0701/MaximinInfer" target="_blank" rel="noopener noreferrer">MaximinInfer</a>, R package: <a href="https://cran.r-project.org/web/packages/MaximinInfer/index.html" target="_blank" rel="noopener noreferrer">MaximinInfer on CRAN</a>.</p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p>Paper reference</p>
-                            </li>
-                        </ul>
-                        <div class="software-references">
-                            <div class="software-reference">
-                                <p><b>Guo, Z.</b> (2024).<br>
-                                <a href="https://zijguo.github.io/arxiv/2011.07568v4.pdf">Statistical Inference for Maximin Effects: Identifying Stable Associations across Multiple Studies</a> .<br>
-                                <i>Journal of the American Statistical Association,</i> 119(547), 1968–1984. <a class="resource-link" href="pub.html#maximin-effects" aria-label="Paper details — Statistical Inference for Maximin Effects: Identifying Stable Associations across Multiple Studies">Paper details</a></p>
-                            </div>
-                        </div>
-                        <h2 id="DLL">DLL: Decorrelated Local Linear Estimator</h2>
-                        <ul>
-                            <li>
-                                <p>Description: Implementation of the Decorrelated Local Linear estimator proposed in <a href="https://jmlr.org/papers/v27/22-1436.html" target="_blank" rel="noopener noreferrer">the JMLR article</a>. It constructs the confidence interval for the derivative of the function of interest under the high-dimensional sparse additive model.</p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p>GitHub repository: <a href="https://github.com/zijguo/HighDim-Additive-Inference" target="_blank" rel="noopener noreferrer">HighDim-Additive-Inference</a>, R package: <a href="https://cran.r-project.org/web/packages/DLL/index.html" target="_blank" rel="noopener noreferrer">DLL on CRAN</a></p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p>Paper reference</p>
-                            </li>
-                        </ul>
-                        <div class="software-references">
-                            <div class="software-reference">
-                                <p>*<b>Guo, Z.</b>, <u>Yuan, W.</u><span class="sr-only"> (supervised student)</span>, and Zhang, C. (2026).<br>
-                                <a href="https://jmlr.org/papers/v27/22-1436.html">Decorrelated Local Linear Estimator: Inference for Non-linear Effects in High-dimensional Additive Models</a>.<br>
-                                <i>Journal of Machine Learning Research,</i> 27(27), 1–79. <a class="resource-link" href="pub.html#decorrelated-local-linear" aria-label="Paper details — Decorrelated Local Linear Estimator: Inference for Non-linear Effects in High-dimensional Additive Models">Paper details</a></p>
-                            </div>
-                        </div>
-                        <h2 id="DDL">DDL: Doubly Debiased Lasso</h2>
-                        <ul>
-                            <li>
-                                <p>Description: DDL implements the Doubly Debiased Lasso estimator proposed in <a href="https://doi.org/10.1214/21-AOS2152" target="_blank" rel="noopener noreferrer">the Annals of Statistics article</a>. It computes the estimator and a confidence interval for a target regression coefficient in a high-dimensional linear model with hidden confounders.</p>
-                            </li>
-                            <li>
-                                <p>GitHub repository: <a href="https://github.com/zijguo/Doubly-Debiased-Lasso" target="_blank" rel="noopener noreferrer">Doubly-Debiased-Lasso</a>, R package: <a href="https://cran.r-project.org/web/packages/DDL/index.html" target="_blank" rel="noopener noreferrer">DDL on CRAN</a>.</p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p>Paper reference</p>
-                            </li>
-                        </ul>
-                        <div class="software-references">
-                            <div class="software-reference">
-                                <p><b>Guo, Z.</b><sup>#✉</sup>, Ćevid, D.<sup>#</sup>, and Bühlmann, P. (2022).<br>
-                                <a href="https://doi.org/10.1214/21-AOS2152">Doubly Debiased Lasso: High-Dimensional Inference under Hidden Confounding</a>.<br>
-                                <i>Annals of Statistics</i>, 50 (3), 1320 - 1347. <a class="resource-link" href="pub.html#doubly-debiased-lasso" aria-label="Paper details — Doubly Debiased Lasso: High-Dimensional Inference under Hidden Confounding">Paper details</a></p>
-                            </div>
-                        </div>
-                        <h2 id="maczic">maczic: Mediation Analysis for Count and Zero-Inflated Count Data</h2>
-                        <ul>
-                            <li>
-                                <p>Description: Performs causal mediation analysis for count and zero-inflated count data with or without a post-treatment confounder; calculates power for mediation, direct, and total effects; and supports sensitivity analysis. The methods are described by Cheng et al. (2018) <a href="https://journals.sagepub.com/doi/10.1177/0962280216686131" target="_blank" rel="noopener noreferrer">&lt;doi:10.1177/0962280216686131&gt;</a> and Guo et al. (2018) <a href="https://rss.onlinelibrary.wiley.com/doi/10.1111/rssc.12233" target="_blank" rel="noopener noreferrer">&lt;doi:10.1111/rssc.12233&gt;</a>. This software was supported by Grant R03DE028410 from the National Institute of Dental and Craniofacial Research, a component of the National Institutes of Health.</p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p>R package: <a href="https://cran.r-project.org/web/packages/maczic/index.html" target="_blank" rel="noopener noreferrer">maczic on CRAN</a>.</p>
-                            </li>
-                        </ul>
-                        <ul>
-                            <li>
-                                <p>Paper reference</p>
-                            </li>
-                        </ul>
-                        <div class="software-references">
-                            <div class="software-reference">
-                                <p>Cheng, J.<sup>✉</sup>, Cheng, N. F., <b>Guo, Z.</b>, Gregorich, S., Ismail, A. I. and Gansky, S. A. (2018).<br>
-                                <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5502001/">Mediation Analysis for Count and Zero-Inflated Count Data</a>.<br>
-                                <i>Statistical Methods in Medical Research,</i> 27(9), 2756-2774. <a class="resource-link" href="pub.html#count-mediation" aria-label="Paper details — Mediation Analysis for Count and Zero-Inflated Count Data">Paper details</a></p>
-                            </div>
-                            <div class="software-reference">
-                                <p><b>Guo, Z.</b>, Small, D. S., Gansky, S. A., and Cheng, J.<sup>✉</sup> (2018).<br>
-                                <a href="https://zijguo.github.io/arxiv/1601.06294v2.pdf">Mediation Analysis for Count and Zero-Inflated Count Data without Sequential Ignorability and its Application in Dental Studies</a>.<br>
-                                <i>Journal of the Royal Statistical Society: Series C,</i> 67(2), 371-394. <a class="resource-link" href="pub.html#mediation-dental-studies" aria-label="Paper details — Mediation Analysis for Count and Zero-Inflated Count Data without Sequential Ignorability and its Application in Dental Studies">Paper details</a></p>
-                            </div>
-                        </div>
+        <section id="tabcompass" class="tc-feature" aria-labelledby="tabcompass-title">
+          <div class="tc-intro">
+            <p class="tc-label">Featured software <span>Python &amp; R</span></p>
+            <h2 id="tabcompass-title"><a href="https://tabcompass.github.io/">TabCompass</a></h2>
+            <p class="tc-description">Compare tabular foundation models with traditional methods on your own computer. Inspect prediction errors and use <a href="pub.html#tabcuq">TabCUQ</a> to quantify uncertainty in conditional means.</p>
+            <div class="tc-actions">
+              <a class="tc-primary" href="https://tabcompass.github.io/">Visit TabCompass <span aria-hidden="true">↗</span></a>
+              <a class="tc-secondary" href="https://github.com/TabCompass/TabCompass/releases/latest">Downloads <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="tc-resources">
+              <a href="https://github.com/TabCompass/TabCompass">GitHub</a>
+              <a href="https://tabcompass.github.io/workbench.html">User guide</a>
+              <a href="https://tabcompass.github.io/zh/" lang="zh-Hans">中文主页</a>
+            </div>
+          </div>
+          <figure class="tc-study">
+            <figcaption>
+              <span>Airfoil noise prediction</span>
+              Test RMSE (dB) · Lower is better
+            </figcaption>
+            <!-- One held-out split from https://tabcompass.github.io/scores.csv (airfoil_hold).
+                 Bars share a zero baseline and a 6 dB scale. -->
+            <dl class="tc-chart">
+              <div><dt>TabICL v2</dt><dd style="--rmse: 2.198">2.198</dd></div>
+              <div><dt>K-nearest neighbors</dt><dd style="--rmse: 4.107">4.107</dd></div>
+              <div><dt>Decision tree</dt><dd style="--rmse: 4.505">4.505</dd></div>
+              <div><dt>Linear regression</dt><dd style="--rmse: 5.099">5.099</dd></div>
+            </dl>
+            <p class="tc-source">One split · 900 training and 180 test rows<br><a href="https://doi.org/10.24432/C5VW2C">Brooks, Pope &amp; Marcolini (1989)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+            <a class="tc-example" href="https://tabcompass.github.io/examples.html#air">Explore this comparison <span aria-hidden="true">→</span></a>
+          </figure>
+          <div class="tc-credits">
+            <p><span>Authors</span> <a href="../lab/index.html#qi-zhou">Qi Zhou</a>, <a href="../lab/index.html#yunhao-su">Yunhao Su</a>, <a href="../lab/index.html#yuebei-shi">Yuebei Shi</a>, <a href="../index.html#profile">Zijian Guo</a>, and Peter Bühlmann</p>
+            <a href="https://github.com/TabCompass/TabCompass/blob/main/CITATION.cff">Cite TabCompass <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+
+        <section id="packages" aria-labelledby="packages-title">
+          <h2 id="packages-title">Research packages</h2>
+          <article class="package" id="engression" aria-labelledby="engression-name">
+            <h3 id="engression-name">engression <span class="package-lang">Python</span></h3>
+            <p class="package-purpose">Estimate conditional distributions for continuous, categorical, ordinal, and mixed outcomes.</p>
+            <div class="package-links">
+                <a href="https://github.com/xwshen51/engression" aria-label="engression on GitHub">GitHub<span aria-hidden="true"> ↗</span></a>
+            </div>
+            <details class="package-papers">
+              <summary>Related paper<span class="sr-only"> for engression</span></summary>
+              <div class="package-citations">
+                <p>Shen, X., <b>Guo, Z.</b>, and Bach, F. (2026).<br>
+                  <a href="https://arxiv.org/abs/2610.01823">Generalized Engression Models</a>.<br>
+                  Technical Report, arXiv:2610.01823. <a class="resource-link" href="pub.html#generalized-engression-models" aria-label="Paper details — Generalized Engression Models">Paper details</a></p>
+              </div>
+            </details>
+          </article>
+          <article class="package" id="GART" aria-labelledby="GART-name">
+            <h3 id="GART-name">GART <span class="package-lang">R</span></h3>
+            <p class="package-purpose">Combine data from multiple populations to improve prediction when target data are scarce.</p>
+            <div class="package-links">
+                <a href="https://github.com/celehs/GART" aria-label="GART on GitHub">GitHub<span aria-hidden="true"> ↗</span></a>
+            </div>
+            <details class="package-papers">
+              <summary>Related paper<span class="sr-only"> for GART</span></summary>
+              <div class="package-citations">
+                <p><u>Xiong, X.</u><span class="sr-only"> (supervised student)</span>, <b>Guo, Z.</b><sup>✉</sup>, and Cai, T.<sup>✉</sup> (2026).<br>
+                  <a href="https://doi.org/10.1080/01621459.2026.2675620">Guided Adversarial Robust Transfer Learning with Source Mixing</a>.<br>
+                  <i>Journal of the American Statistical Association,</i> 1–14. Published online September 8, 2026. [<a class="resource-link" href="https://arxiv.org/abs/2309.06534" aria-label="arXiv — Guided Adversarial Robust Transfer Learning with Source Mixing">arXiv</a>] <a class="resource-link" href="pub.html#gart" aria-label="Paper details — Guided Adversarial Robust Transfer Learning with Source Mixing">Paper details</a></p>
+              </div>
+            </details>
+          </article>
+          <article class="package" id="robustiv" aria-labelledby="robustiv-name">
+            <h3 id="robustiv-name">RobustIV <span class="package-lang">R</span></h3>
+            <p class="package-purpose">Estimate treatment effects with potentially invalid instruments and test for endogeneity.</p>
+            <div class="package-links">
+                <a href="https://github.com/zijguo/RobustIV" aria-label="RobustIV on GitHub">GitHub<span aria-hidden="true"> ↗</span></a>
+                <a href="https://cran.r-project.org/web/packages/RobustIV/index.html" aria-label="RobustIV on CRAN">CRAN<span aria-hidden="true"> ↗</span></a>
+            </div>
+            <details class="package-papers">
+              <summary>Related papers (3)<span class="sr-only"> for RobustIV</span></summary>
+              <div class="package-citations">
+                <p><b>Guo, Z.</b>, Kang, H., Cai, T. T. and Small, D. S.<sup>✉</sup> (2018).<br>
+                  <a href="https://doi.org/10.1111/rssb.12275">Confidence Intervals for Causal Effects with Invalid Instruments by Using Two-Stage Hard Thresholding with Voting</a>.<br>
+                  <i>Journal of the Royal Statistical Society: Series B,</i> 80(4), 793-815. <a class="resource-link" href="pub.html#hard-thresholding-voting" aria-label="Paper details — Confidence Intervals for Causal Effects with Invalid Instruments by Using Two-Stage Hard Thresholding with Voting">Paper details</a></p>
+                <p><b>Guo, Z.</b> (2023).<br>
+                  <a href="https://zijguo.github.io/arxiv/2104.06911v5.pdf">Causal Inference with Invalid Instruments: Post-selection Problems and A Solution Using Searching and Sampling.</a><br>
+                  <i>Journal of the Royal Statistical Society: Series B,</i> 85(3), 959–985. <a class="resource-link" href="pub.html#invalid-instruments-searching-sampling" aria-label="Paper details — Causal Inference with Invalid Instruments: Post-selection Problems and A Solution Using Searching and Sampling">Paper details</a></p>
+                <p><b>Guo, Z.</b>, Kang, H., Cai, T. T. and Small, D. S. (2018).<br>
+                  <a href="https://zijguo.github.io/arxiv/1609.06713v3.pdf">Testing Endogeneity with High Dimensional Covariates</a>.<br>
+                  <i>The Journal of Econometrics,</i> 207(1), 175-187. <a class="resource-link" href="pub.html#testing-endogeneity" aria-label="Paper details — Testing Endogeneity with High Dimensional Covariates">Paper details</a></p>
+              </div>
+            </details>
+          </article>
+          <article class="package" id="SIHR" aria-labelledby="SIHR-name">
+            <h3 id="SIHR-name">SIHR <span class="package-lang">R</span></h3>
+            <p class="package-purpose">Construct confidence intervals for treatment effects and other quantities in high-dimensional regression.</p>
+            <div class="package-links">
+                <a href="https://github.com/prabrishar1/SIHR" aria-label="SIHR on GitHub">GitHub<span aria-hidden="true"> ↗</span></a>
+                <a href="https://cran.r-project.org/web/packages/SIHR/index.html" aria-label="SIHR on CRAN">CRAN<span aria-hidden="true"> ↗</span></a>
+            </div>
+            <details class="package-papers">
+              <summary>Related papers (4)<span class="sr-only"> for SIHR</span></summary>
+              <div class="package-citations">
+                <p>* Cai, T.<sup>✉</sup>, Cai, T. T. and <b>Guo, Z.</b> (2021).<br>
+                  <a href="https://zijguo.github.io/arxiv/1904.12891v2.pdf">Optimal Statistical Inference for Individualized Treatment Effects in High-dimensional Models</a>.<br>
+                  <i>Journal of the Royal Statistical Society: Series B,</i> 2021, 83(4): 669-719. <a class="resource-link" href="pub.html#individualized-treatment-effects" aria-label="Paper details — Optimal Statistical Inference for Individualized Treatment Effects in High-dimensional Models">Paper details</a></p>
+                <p><b>Guo, Z.</b>, <u>Rakshit, P.</u><span class="sr-only"> (supervised student)</span>, Herman, D., and Chen, J. (2021).<br>
+                  <a href="https://zijguo.github.io/arxiv/2012.07133v3.pdf">Inference for the Case Probability in High-dimensional Logistic Regression</a>.<br>
+                  <i>Journal of Machine Learning Research,</i> 22(254), 1-54 <a class="resource-link" href="pub.html#logistic-case-probability" aria-label="Paper details — Inference for the Case Probability in High-dimensional Logistic Regression">Paper details</a></p>
+                <p><b>Guo, Z.</b>, Renaux, C., Bühlmann, P., and Cai, T. T. (2021).<br>
+                  <a href="https://zijguo.github.io/arxiv/1909.01503v3.pdf">Group Inference in High Dimensions with Applications to Hierarchical Testing</a>.<br>
+                  <i>Electronic Journal of Statistics,</i> 15(2), 6633-6676. <a class="resource-link" href="pub.html#group-inference" aria-label="Paper details — Group Inference in High Dimensions with Applications to Hierarchical Testing">Paper details</a></p>
+                <p>Ma, R., <b>Guo, Z.</b>, Cai, T. T., and Li, H.<sup>✉</sup> (2024).<br>
+                  <a href="https://doi.org/10.5705/ss.202021.0386">Statistical Inference for Genetic Relatedness Based on High-Dimensional Logistic Regression</a>.<br>
+                  <i>Statistica Sinica,</i> 34(2), 1023–1043. <a class="resource-link" href="pub.html#genetic-relatedness-inference" aria-label="Paper details — Statistical Inference for Genetic Relatedness Based on High-Dimensional Logistic Regression">Paper details</a></p>
+              </div>
+            </details>
+          </article>
+          <article class="package" id="TSCI" aria-labelledby="TSCI-name">
+            <h3 id="TSCI-name">TSCI <span class="package-lang">R</span></h3>
+            <p class="package-purpose">Use two-stage curvature identification and machine learning to estimate causal effects with weak or invalid instruments.</p>
+            <div class="package-links">
+                <a href="https://github.com/zijguo/TSCI" aria-label="TSCI on GitHub">GitHub<span aria-hidden="true"> ↗</span></a>
+                <a href="https://cran.r-project.org/web/packages/TSCI/index.html" aria-label="TSCI on CRAN">CRAN<span aria-hidden="true"> ↗</span></a>
+            </div>
+            <details class="package-papers">
+              <summary>Related paper<span class="sr-only"> for TSCI</span></summary>
+              <div class="package-citations">
+                <p><b>Guo, Z.</b>, <u>Zheng, M.</u><span class="sr-only"> (supervised student)</span>, and Bühlmann, P. (2026).<br>
+                  <a href="https://jmlr.org/papers/v27/24-0515.html">Robustness Against Weak or Invalid Instruments: Exploring Nonlinear Treatment Models with Machine Learning</a>.<br>
+                  <i>Journal of Machine Learning Research,</i> 27(198), 1–67. <a class="resource-link" href="pub.html#invalid-instruments-nonlinear-models" aria-label="Paper details — Robustness Against Weak or Invalid Instruments: Exploring Nonlinear Treatment Models with Machine Learning">Paper details</a></p>
+              </div>
+            </details>
+          </article>
+          <article class="package" id="controlfunctionIV" aria-labelledby="controlfunctionIV-name">
+            <h3 id="controlfunctionIV-name">controlfunctionIV <span class="package-lang">R</span></h3>
+            <p class="package-purpose">Estimate causal effects in nonlinear and semiparametric models using control functions and SpotIV.</p>
+            <div class="package-links">
+                <a href="https://github.com/zijguo/controlfunctionIV" aria-label="controlfunctionIV on GitHub">GitHub<span aria-hidden="true"> ↗</span></a>
+                <a href="https://cran.r-project.org/web/packages/controlfunctionIV/index.html" aria-label="controlfunctionIV on CRAN">CRAN<span aria-hidden="true"> ↗</span></a>
+            </div>
+            <details class="package-papers">
+              <summary>Related papers (2)<span class="sr-only"> for controlfunctionIV</span></summary>
+              <div class="package-citations">
+                <p><b>Guo, Z.</b> and Small, D. S. (2016).<br>
+                  <a href="https://zijguo.github.io/arxiv/1602.01051v1.pdf">Control Function Instrumental Variable Estimation of Nonlinear Causal Effect Models</a>.<br>
+                  <i>Journal of Machine Learning Research,</i> 17(100):1-35, 2016. <a class="resource-link" href="pub.html#control-function-iv" aria-label="Paper details — Control Function Instrumental Variable Estimation of Nonlinear Causal Effect Models">Paper details</a></p>
+                <p>Li, S. and <b>Guo, Z. (2020).</b><br>
+                  <a href="https://zijguo.github.io/arxiv/2010.09922v2.pdf">Causal Inference for Nonlinear Outcome Models with Possibly Invalid Instrumental Variables</a>.<br>
+                  Technical Report</p>
+              </div>
+            </details>
+          </article>
+          <article class="package" id="MaximinInfer" aria-labelledby="MaximinInfer-name">
+            <h3 id="MaximinInfer-name">MaximinInfer <span class="package-lang">R</span></h3>
+            <p class="package-purpose">Construct confidence intervals for linear combinations of maximin effects across populations.</p>
+            <div class="package-links">
+                <a href="https://github.com/zywang0701/MaximinInfer" aria-label="MaximinInfer on GitHub">GitHub<span aria-hidden="true"> ↗</span></a>
+                <a href="https://cran.r-project.org/web/packages/MaximinInfer/index.html" aria-label="MaximinInfer on CRAN">CRAN<span aria-hidden="true"> ↗</span></a>
+            </div>
+            <details class="package-papers">
+              <summary>Related paper<span class="sr-only"> for MaximinInfer</span></summary>
+              <div class="package-citations">
+                <p><b>Guo, Z.</b> (2024).<br>
+                  <a href="https://zijguo.github.io/arxiv/2011.07568v4.pdf">Statistical Inference for Maximin Effects: Identifying Stable Associations across Multiple Studies</a> .<br>
+                  <i>Journal of the American Statistical Association,</i> 119(547), 1968–1984. <a class="resource-link" href="pub.html#maximin-effects" aria-label="Paper details — Statistical Inference for Maximin Effects: Identifying Stable Associations across Multiple Studies">Paper details</a></p>
+              </div>
+            </details>
+          </article>
+          <article class="package" id="DLL" aria-labelledby="DLL-name">
+            <h3 id="DLL-name">DLL <span class="package-lang">R</span></h3>
+            <p class="package-purpose">Estimate derivatives and their confidence intervals in high-dimensional sparse additive models.</p>
+            <div class="package-links">
+                <a href="https://github.com/zijguo/HighDim-Additive-Inference" aria-label="DLL on GitHub">GitHub<span aria-hidden="true"> ↗</span></a>
+                <a href="https://cran.r-project.org/web/packages/DLL/index.html" aria-label="DLL on CRAN">CRAN<span aria-hidden="true"> ↗</span></a>
+            </div>
+            <details class="package-papers">
+              <summary>Related paper<span class="sr-only"> for DLL</span></summary>
+              <div class="package-citations">
+                <p>*<b>Guo, Z.</b>, <u>Yuan, W.</u><span class="sr-only"> (supervised student)</span>, and Zhang, C. (2026).<br>
+                  <a href="https://jmlr.org/papers/v27/22-1436.html">Decorrelated Local Linear Estimator: Inference for Non-linear Effects in High-dimensional Additive Models</a>.<br>
+                  <i>Journal of Machine Learning Research,</i> 27(27), 1–79. <a class="resource-link" href="pub.html#decorrelated-local-linear" aria-label="Paper details — Decorrelated Local Linear Estimator: Inference for Non-linear Effects in High-dimensional Additive Models">Paper details</a></p>
+              </div>
+            </details>
+          </article>
+          <article class="package" id="DDL" aria-labelledby="DDL-name">
+            <h3 id="DDL-name">DDL <span class="package-lang">R</span></h3>
+            <p class="package-purpose">Estimate regression coefficients and their uncertainty in high-dimensional models with hidden confounding.</p>
+            <div class="package-links">
+                <a href="https://github.com/zijguo/Doubly-Debiased-Lasso" aria-label="DDL on GitHub">GitHub<span aria-hidden="true"> ↗</span></a>
+                <a href="https://cran.r-project.org/web/packages/DDL/index.html" aria-label="DDL on CRAN">CRAN<span aria-hidden="true"> ↗</span></a>
+            </div>
+            <details class="package-papers">
+              <summary>Related paper<span class="sr-only"> for DDL</span></summary>
+              <div class="package-citations">
+                <p><b>Guo, Z.</b><sup>#✉</sup>, Ćevid, D.<sup>#</sup>, and Bühlmann, P. (2022).<br>
+                  <a href="https://doi.org/10.1214/21-AOS2152">Doubly Debiased Lasso: High-Dimensional Inference under Hidden Confounding</a>.<br>
+                  <i>Annals of Statistics</i>, 50 (3), 1320 - 1347. <a class="resource-link" href="pub.html#doubly-debiased-lasso" aria-label="Paper details — Doubly Debiased Lasso: High-Dimensional Inference under Hidden Confounding">Paper details</a></p>
+              </div>
+            </details>
+          </article>
+          <article class="package" id="maczic" aria-labelledby="maczic-name">
+            <h3 id="maczic-name">maczic <span class="package-lang">R</span></h3>
+            <p class="package-purpose">Analyze mediation in count and zero-inflated outcomes, with tools for power and sensitivity analysis.</p>
+            <div class="package-links">
+                <a href="https://cran.r-project.org/web/packages/maczic/index.html" aria-label="maczic on CRAN">CRAN<span aria-hidden="true"> ↗</span></a>
+            </div>
+            <details class="package-papers">
+              <summary>Related papers (2)<span class="sr-only"> for maczic</span></summary>
+              <div class="package-citations">
+                <p>Cheng, J.<sup>✉</sup>, Cheng, N. F., <b>Guo, Z.</b>, Gregorich, S., Ismail, A. I. and Gansky, S. A. (2018).<br>
+                  <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5502001/">Mediation Analysis for Count and Zero-Inflated Count Data</a>.<br>
+                  <i>Statistical Methods in Medical Research,</i> 27(9), 2756-2774. <a class="resource-link" href="pub.html#count-mediation" aria-label="Paper details — Mediation Analysis for Count and Zero-Inflated Count Data">Paper details</a></p>
+                <p><b>Guo, Z.</b>, Small, D. S., Gansky, S. A., and Cheng, J.<sup>✉</sup> (2018).<br>
+                  <a href="https://zijguo.github.io/arxiv/1601.06294v2.pdf">Mediation Analysis for Count and Zero-Inflated Count Data without Sequential Ignorability and its Application in Dental Studies</a>.<br>
+                  <i>Journal of the Royal Statistical Society: Series C,</i> 67(2), 371-394. <a class="resource-link" href="pub.html#mediation-dental-studies" aria-label="Paper details — Mediation Analysis for Count and Zero-Inflated Count Data without Sequential Ignorability and its Application in Dental Studies">Paper details</a></p>
+                <p class="package-funding">This software was supported by Grant R03DE028410 from the National Institute of Dental and Craniofacial Research, a component of the National Institutes of Health.</p>
+                <p class="package-publishers">Publisher links: <a href="https://journals.sagepub.com/doi/10.1177/0962280216686131">Cheng et al. (2018)</a> · <a href="https://rss.onlinelibrary.wiley.com/doi/10.1111/rssc.12233">Guo et al. (2018)</a></p>
+              </div>
+            </details>
+          </article>
+        </section>
     </div>
   </main>
 
